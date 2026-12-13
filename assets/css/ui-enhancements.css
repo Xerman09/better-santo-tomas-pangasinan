@@ -10110,3 +10110,24 @@ body.gis-fs-lock {
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   QA Fix #9: Sibling Card Vertical Symmetry & Bottom-Anchored CTAs
+   ========================================================================== */
+.svc-gateway-card,
+.office-dir-card,
+.brgy-dir-card,
+.budget-kpi-card,
+.landmark-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.svc-gateway-cta,
+.office-card-footer,
+.brgy-card-foot,
+.landmark-foot {
+  margin-top: auto;
+  padding-top: 12px;
+}

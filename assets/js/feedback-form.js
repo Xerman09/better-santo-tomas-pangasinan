@@ -7,9 +7,9 @@
   'use strict';
 
   const CONFIG = {
-    TARGET_EMAIL: 'volunteer@bettervillasis.org',
+    TARGET_EMAIL: 'volunteer@bettersantotomas.org',
     // FormSubmit AJAX endpoint (sends activation email on first submission)
-    ENDPOINT: 'https://formsubmit.co/ajax/volunteer@bettervillasis.org'
+    ENDPOINT: 'https://formsubmit.co/ajax/volunteer@bettersantotomas.org'
   };
 
   function buildPlainTextSummary(data) {
@@ -85,7 +85,7 @@
           '<i class="bi bi-hourglass-split" aria-hidden="true"></i> Submitting...';
       }
 
-      const subject = `[BetterVillasis ${data.type}] ${data.section}`;
+      const subject = `[BetterSantoTomas ${data.type}] ${data.section}`;
       const plainSummary = buildPlainTextSummary(data);
       const mailtoHref = `mailto:${CONFIG.TARGET_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(plainSummary)}`;
 
@@ -211,10 +211,10 @@
 
     let pending = null;
     try {
-      const raw = sessionStorage.getItem('bettervillasis_pending_report');
+      const raw = sessionStorage.getItem('bettersantotomas_pending_report');
       if (raw) {
         pending = JSON.parse(raw);
-        sessionStorage.removeItem('bettervillasis_pending_report');
+        sessionStorage.removeItem('bettersantotomas_pending_report');
       }
     } catch (_) {
       /* ignore storage errors */

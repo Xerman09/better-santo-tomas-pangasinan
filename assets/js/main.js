@@ -1,4 +1,4 @@
-/* BetterVillasis - Main JavaScript */
+/* BetterSantoTomas - Main JavaScript */
 
 // ─── PWA Install Prompt ─────────────────────────────────────────────────────
 var deferredInstallPrompt = null;
@@ -32,10 +32,10 @@ function showInstallBanner() {
   banner.innerHTML =
     '<div class="pwa-install-content">' +
     '<i class="bi bi-download" aria-hidden="true"></i>' +
-    '<span>Install BetterVillasis for quick access to services.</span>' +
+    '<span>Install BetterSantoTomas for quick access to services.</span>' +
     '</div>' +
     '<div class="pwa-install-actions">' +
-    '<button class="pwa-install-btn" aria-label="Install BetterVillasis app">Install</button>' +
+    '<button class="pwa-install-btn" aria-label="Install BetterSantoTomas app">Install</button>' +
     '<button class="pwa-install-dismiss" aria-label="Dismiss install prompt">&times;</button>' +
     '</div>';
 
@@ -636,7 +636,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // correction or addition directly to #feedback-form.
 // ============================================================================
 document.addEventListener('DOMContentLoaded', () => {
-    const STORAGE_KEY = 'bettervillasis_pending_report';
+    const STORAGE_KEY = 'bettersantotomas_pending_report';
     const MIN_LENGTH = 3;
     const MAX_QUOTE_LENGTH = 500;
 
@@ -870,7 +870,7 @@ document.addEventListener('DOMContentLoaded', () => {
 // PWA Install Prompt Banner (suppresses for 14 days if dismissed)
 // ============================================================================
 (function () {
-    const DISMISS_KEY = 'bettervillasis_pwa_dismissed_at';
+    const DISMISS_KEY = 'bettersantotomas_pwa_dismissed_at';
     const FOURTEEN_DAYS = 14 * 24 * 60 * 60 * 1000;
     let deferredPrompt = null;
 
@@ -897,10 +897,10 @@ document.addEventListener('DOMContentLoaded', () => {
         banner.id = 'pwa-install-banner';
         banner.className = 'pwa-install-banner';
         banner.setAttribute('role', 'region');
-        banner.setAttribute('aria-label', 'Install BetterVillasis App');
+        banner.setAttribute('aria-label', 'Install BetterSantoTomas App');
         banner.innerHTML =
             '<div class="pwa-install-text">' +
-            '<strong><i class="bi bi-phone-fill" aria-hidden="true"></i> Install BetterVillasis</strong>' +
+            '<strong><i class="bi bi-phone-fill" aria-hidden="true"></i> Install BetterSantoTomas</strong>' +
             '<span>Save offline emergency hotlines &amp; LGU checklists on your home screen.</span>' +
             '</div>' +
             '<div class="pwa-install-actions">' +
@@ -975,7 +975,7 @@ document.addEventListener('DOMContentLoaded', () => {
 })();
 
 // ============================================================================
-// Auto-load Top-of-Site Collapsible Villasis Civic Advisory Banner
+// Auto-load Top-of-Site Collapsible Santo Tomas Civic Advisory Banner
 // ============================================================================
 (function () {
     if (document.querySelector('script[src*="assets/js/advisory-banner.js"]')) return;

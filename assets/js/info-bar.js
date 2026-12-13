@@ -220,12 +220,12 @@ const CONFIG = {
   EXCHANGE_RATE_TTL: 30 * 60 * 1000, // 30 minutes
   WEATHER_TTL: 15 * 60 * 1000, // 15 minutes
   TIME_UPDATE_INTERVAL: 1000, // 1 second
-  VILLASIS_LAT: 15.9015,
-  VILLASIS_LON: 120.5883,
+  SANTOTOMAS_LAT: 15.8792,
+  SANTOTOMAS_LON: 120.5883,
   CURRENCIES: ['USD', 'GBP', 'SAR', 'AED', 'JPY', 'CAD', 'AUD'],
   CACHE_KEYS: {
-    EXCHANGE_RATES: 'infobar_exchange_rates_villasis',
-    WEATHER: 'infobar_weather_villasis',
+    EXCHANGE_RATES: 'infobar_exchange_rates_santotomas',
+    WEATHER: 'infobar_weather_santotomas',
   },
 };
 
@@ -374,7 +374,7 @@ const WeatherService = {
   async fetchWeather() {
     try {
       const response = await fetch(
-        `https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.VILLASIS_LAT}&longitude=${CONFIG.VILLASIS_LON}&current_weather=true`
+        `https://api.open-meteo.com/v1/forecast?latitude=${CONFIG.SANTOTOMAS_LAT}&longitude=${CONFIG.SANTOTOMAS_LON}&current_weather=true`
       );
 
       if (!response.ok) {
@@ -388,9 +388,9 @@ const WeatherService = {
           temperature: data.current_weather.temperature,
           timestamp: Date.now(),
           location: {
-            lat: CONFIG.VILLASIS_LAT,
-            lon: CONFIG.VILLASIS_LON,
-            name: 'Villasis, Pangasinan',
+            lat: CONFIG.SANTOTOMAS_LAT,
+            lon: CONFIG.SANTOTOMAS_LON,
+            name: 'Santo Tomas, Pangasinan',
           },
         };
       }
@@ -445,9 +445,9 @@ const WeatherService = {
       temperature: null,
       timestamp: Date.now(),
       location: {
-        lat: CONFIG.VILLASIS_LAT,
-        lon: CONFIG.VILLASIS_LON,
-        name: 'Villasis, Pangasinan',
+        lat: CONFIG.SANTOTOMAS_LAT,
+        lon: CONFIG.SANTOTOMAS_LON,
+        name: 'Santo Tomas, Pangasinan',
       },
     };
   },

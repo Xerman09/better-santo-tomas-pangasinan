@@ -21,7 +21,7 @@
     });
     if (items.length === 0) return;
 
-    const storageKey = `bettervillasis_checklist:${window.location.pathname.replace(/\.html$/, '')}`;
+    const storageKey = `bettersantotomas_checklist:${window.location.pathname.replace(/\.html$/, '')}`;
     let saved = {};
     try {
       saved = JSON.parse(localStorage.getItem(storageKey) || '{}') || {};

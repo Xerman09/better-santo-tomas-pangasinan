@@ -1,7 +1,7 @@
 /**
- * BetterVillasis "What Do I Need?" Guided Citizen Service Finder
- * Maps common Villasis, Pangasinan citizen goals directly to verified offices at
- * Villasis Municipal Hall (Mon-Fri 8:00 AM - 5:00 PM, (075) 632-2152), checklists, and tools.
+ * BetterSantoTomas "What Do I Need?" Guided Citizen Service Finder
+ * Maps common Santo Tomas, Pangasinan citizen goals directly to verified offices at
+ * Santo Tomas Municipal Hall (Mon-Fri 8:00 AM - 5:00 PM, ZIP 2426), checklists, and tools.
  */
 (function () {
   'use strict';
@@ -12,9 +12,9 @@
       icon: 'bi-file-earmark-text-fill',
       label: 'Birth, Marriage or Death Certificate',
       office: 'Local Civil Registry Office (LCRO)',
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
-        'Request local civil registry copies, marriage licenses, or late registration at Villasis LCRO, or order PSA-authenticated copies online via PSAHelpline.',
+        'Request local civil registry copies, marriage licenses, or late registration at Santo Tomas LCRO, or order PSA-authenticated copies online via PSAHelpline.',
       links: [
         { text: 'Birth Certificate Checklist', href: '../service-details/birth-certificate.html', primary: true },
         { text: 'Marriage Checklist', href: '../service-details/marriage-certificate.html' },
@@ -26,9 +26,9 @@
       icon: 'bi-shop-window',
       label: 'Open or Renew a Business',
       office: 'Business Permits & Licensing Office (BPLO)',
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
-        'Secure your Barangay Clearance and DTI/SEC registration first, estimate your Local Business Tax bracket (RA 7160 Sec. 143), then file at Villasis BPLO.',
+        'Secure your Barangay Clearance and DTI/SEC registration first, estimate your Local Business Tax bracket (RA 7160 Sec. 143), then file at Santo Tomas BPLO.',
       links: [
         { text: 'BPLO Permit Checklist', href: '../service-details/business-permits-licensing.html', primary: true },
         { text: 'Business Tax Estimator', href: 'business-tax-estimator.html' },
@@ -40,7 +40,7 @@
       icon: 'bi-cash-coin',
       label: 'Pay Amilyar (RPT) or Get a Cedula',
       office: "Municipal Assessor & Treasurer's Offices (MTO)",
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
         'Estimate your annual or quarterly Real Property Tax (Amilyar) and Individual/Corporate Community Tax Certificate (Cedula) before heading to MTO.',
       links: [
@@ -54,7 +54,7 @@
       icon: 'bi-people-fill',
       label: 'Senior, PWD, Solo Parent ID or Aid',
       office: 'Municipal Social Welfare & Development Office (MSWDO)',
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
         'Apply for Senior Citizen (OSCA), PWD (PDAO), or Solo Parent IDs, request AICS medical/burial assistance, or calculate your 20% + VAT-exempt discount.',
       links: [
@@ -67,12 +67,12 @@
       id: 'emergency',
       icon: 'bi-cloud-lightning-rain-fill',
       label: 'Typhoon, Flood or Emergency Help',
-      office: 'Villasis MDRRMO · PNP · BFP · RHU',
+      office: 'Santo Tomas MDRRMO · RHU · Pangasinan PDRRMO / PPO / BFP',
       where: '24/7 Dispatch · Hall (075) 632-2152 · PNP (075) 632-7566 · BFP (075) 632-2105 · 911',
       summary:
-        'Check official PAGASA wind & rainfall warnings, Agno River flood portals, pack your 72-Hour Go-Bag, and dial verified Villasis emergency & utility hotlines.',
+        'Check official PAGASA wind & rainfall warnings, Pangasinan monsoon flood advisories, pack your 72-Hour Go-Bag, and dial verified Santo Tomas emergency & utility hotlines.',
       links: [
-        { text: 'Villasis Emergency Hub', href: 'emergency-guide.html', primary: true },
+        { text: 'Santo Tomas Emergency Hub', href: 'emergency-guide.html', primary: true },
         { text: 'Offline Emergency Card', href: '../offline.html' },
         { text: 'Public Safety', href: 'public-safety.html' },
       ],
@@ -82,7 +82,7 @@
       icon: 'bi-building-fill-gear',
       label: 'Building Permit or Zoning Clearance',
       office: 'Municipal Engineering (MEO) & Planning (MPDO)',
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
         'Secure locational/zoning clearance from MPDO first, then submit architectural/structural plans to MEO (Engr. Jonathan B. Ramos) for your building permit.',
       links: [
@@ -95,9 +95,9 @@
       icon: 'bi-tree-fill',
       label: 'RSBSA Farmer & Agriculture Support',
       office: 'Municipal Agriculture Office (MAO)',
-      where: 'Villasis Municipal Hall, Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM · (075) 632-2152',
+      where: 'Santo Tomas Municipal Hall, Poblacion (ZIP 2426) · Mon–Fri 8:00 AM – 5:00 PM',
       summary:
-        'Register in RSBSA, request certified seeds/fertilizer subsidies, or coordinate livestock and crop insurance across Villasis agricultural barangays.',
+        'Register in RSBSA, request certified seeds/fertilizer subsidies, or coordinate livestock and crop insurance across Santo Tomas agricultural barangays.',
       links: [
         { text: 'MAO Requirements Checklist', href: '../service-details/municipal-agriculture.html', primary: true },
         { text: 'Agriculture Services', href: 'agriculture.html' },
@@ -106,7 +106,7 @@
   ];
 
   function init() {
-    const root = document.getElementById('villasis-service-wizard');
+    const root = document.getElementById('santotomas-service-wizard');
     if (!root) return;
 
     root.className = 'wiz-box';
@@ -114,9 +114,9 @@
       '<div class="wiz-head">' +
       '<div>' +
       '<span class="wiz-eyebrow"><i class="bi bi-signpost-split-fill" aria-hidden="true"></i> Quick Service Finder</span>' +
-      '<h2>What do you need in Villasis today?</h2>' +
+      '<h2>What do you need in Santo Tomas today?</h2>' +
       '</div>' +
-      '<span class="wiz-sub">Select a goal to jump straight to the right Villasis Municipal Hall office, checklist, or tool.</span>' +
+      '<span class="wiz-sub">Select a goal to jump straight to the right Santo Tomas Municipal Hall office, checklist, or tool.</span>' +
       '</div>' +
       '<div class="wiz-pills" role="tablist" aria-label="Citizen service goals">' +
       GOALS.map(

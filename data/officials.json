@@ -1,0 +1,69 @@
+{
+  "mayor": {
+    "name": "Hon. Libradita \"Dita\" G. Abrenica",
+    "title": "Municipal Mayor",
+    "image": "assets/images/officials/mayor-libradita-abrenica.png"
+  },
+  "vice_mayor": {
+    "name": "Hon. Cheryll Z. Tan",
+    "title": "Municipal Vice Mayor",
+    "image": "assets/images/officials/vice-mayor-cheryll-tan.jpg"
+  },
+  "representative": {
+    "name": "Hon. Ramon N. Guico Jr.",
+    "title": "5th Congressional District Representative",
+    "image": "assets/images/officials/rep-ramon-guico-jr.svg"
+  },
+  "councilors": [
+    {
+      "name": "Hon. Paz S. Rafanan",
+      "title": "SB Member · Seat 01",
+      "image": "assets/images/officials/sb-paz-rafanan.svg"
+    },
+    {
+      "name": "Hon. Nicumar Leo \"Nico\" D. Blanco",
+      "title": "SB Member · Seat 02",
+      "image": "assets/images/officials/sb-nicumar-blanco.svg"
+    },
+    {
+      "name": "Hon. Domingo R. Rafanan",
+      "title": "SB Member · Seat 03",
+      "image": "assets/images/officials/sb-domingo-rafanan.svg"
+    },
+    {
+      "name": "Hon. Nydia V. Cacapit",
+      "title": "SB Member · Seat 04",
+      "image": "assets/images/officials/sb-nydia-cacapit.svg"
+    },
+    {
+      "name": "Hon. Judith M. Morden",
+      "title": "SB Member · Seat 05",
+      "image": "assets/images/officials/sb-judith-morden.svg"
+    },
+    {
+      "name": "Hon. Chrisanto Asenafe \"Chris\" D. Balila",
+      "title": "SB Member · Seat 06",
+      "image": "assets/images/officials/sb-chrisanto-balila.svg"
+    },
+    {
+      "name": "Hon. Rolando \"Rolly\" B. Morden",
+      "title": "SB Member · Seat 07",
+      "image": "assets/images/officials/sb-rolando-morden.svg"
+    },
+    {
+      "name": "Hon. Jamille R. Sison",
+      "title": "SB Member · Seat 08",
+      "image": "assets/images/officials/sb-jamille-sison.svg"
+    },
+    {
+      "name": "ABC President (Ex-Officio)",
+      "title": "Liga ng mga Barangay · Seat 09",
+      "image": "assets/images/officials/sb-abc-president.svg"
+    },
+    {
+      "name": "SK Federation President (Ex-Officio)",
+      "title": "Sangguniang Kabataan · Seat 10",
+      "image": "assets/images/officials/sb-sk-president.svg"
+    }
+  ]
+}

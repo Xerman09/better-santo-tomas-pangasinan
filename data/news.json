@@ -1,0 +1,31 @@
+{
+  "news": [
+    {
+      "id": "cy-2026-annual-budget",
+      "title": "CY 2026 Annual Budget Approved (₱383,241,179.00)",
+      "date": "2026-01-19",
+      "category": "Transparency",
+      "badge": "info",
+      "summary": "Pangasinan Sangguniang Panlalawigan Resolution No. 40-2026 declared the CY 2026 Annual Budget of the Municipality of Villasis operative in its entirety.",
+      "url": "https://pangasinan.gov.ph/"
+    },
+    {
+      "id": "talong-festival-fiesta",
+      "title": "Annual Talong Festival & St. Anthony Abbot Town Fiesta",
+      "date": "2026-01-17",
+      "category": "Culture",
+      "badge": "success",
+      "summary": "Villasis celebrates its patronal fiesta every January 17 alongside the Talong Festival, showcasing Pinakbet sa Kawa, Talong Bumbong, and agricultural harvests.",
+      "url": "https://villasis.gov.ph/"
+    },
+    {
+      "id": "villasis-bagsakan-market",
+      "title": "Villasis Bagsakan Market & Public Market Operations",
+      "date": "2026-01-05",
+      "category": "Agriculture",
+      "badge": "info",
+      "summary": "Wholesale vegetable trading continues along MacArthur Highway under the Updated Villasis Market Code of 2022 (Mun. Ord. 168-050922).",
+      "url": "https://villasis.gov.ph/"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "implementingOffice": "DPWH Pangasinan 3rd District Engineering Office",
+  "congressionalDistrict": "5th Congressional District of Pangasinan",
+  "municipality": "Villasis, Pangasinan",
+  "projects": [
+    {
+      "contractId": "24AI0078",
+      "title": "Improvement of Road, Villasis, Pangasinan",
+      "category": "Roadways",
+      "amount": "₱19,305,948.43",
+      "lat": 15.9015,
+      "lon": 120.5883
+    },
+    {
+      "contractId": "DPWH-3DEO-MPB-BARANGOBONG",
+      "title": "Construction of Multi-Purpose Building, Brgy. Barangobong, Villasis",
+      "category": "Buildings",
+      "amount": "₱7,500,000.00",
+      "lat": 15.881198,
+      "lon": 120.562118
+    },
+    {
+      "contractId": "DPWH-3DEO-AGNO-FC",
+      "title": "Agno River Flood-Control & Dike Protection Works, Villasis",
+      "category": "Flood Control",
+      "amount": "Verified via DPWH Portal",
+      "lat": 15.8962,
+      "lon": 120.5945
+    }
+  ]
+}

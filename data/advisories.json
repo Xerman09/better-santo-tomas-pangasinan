@@ -1,0 +1,21 @@
+{
+  "municipality": "Villasis, Pangasinan",
+  "advisories": [
+    {
+      "id": "villasis-cy2026-budget",
+      "title": "CY 2026 Annual Budget Approved (₱383,241,179.00)",
+      "category": "Transparency",
+      "date": "2026-01-19",
+      "summary": "Pangasinan Sangguniang Panlalawigan Resolution No. 40-2026 declared the CY 2026 Annual Budget of the Municipality of Villasis operative in its entirety.",
+      "source": "pangasinan.gov.ph"
+    },
+    {
+      "id": "villasis-hotlines",
+      "title": "24/7 Villasis Emergency & Municipal Hotlines",
+      "category": "Public Safety",
+      "date": "2026-01-01",
+      "summary": "PNP Villasis: (075) 632-7566 · BFP Villasis: (075) 632-2105 · Villasis RHU: (075) 632-2099 · Municipal Hall: (075) 632-2152 · Emergency: 911.",
+      "source": "villasis.gov.ph"
+    }
+  ]
+}

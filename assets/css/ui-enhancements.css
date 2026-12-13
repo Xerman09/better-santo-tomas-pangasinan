@@ -10092,3 +10092,20 @@ body.gis-fs-lock {
   height: 0;
   width: 0;
 }
+
+/* ==========================================================================
+   QA Fix #3: WCAG 2.5.5 Mobile Touch Targets (>= 44x44px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .td-pill,
+  .brgy-alpha-btn,
+  .hotline-num-pill,
+  .lang-btn {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 10px 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

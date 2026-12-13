@@ -1,5 +1,5 @@
 /**
- * BetterVillasis Municipal Geospatial Directory ("Explore Villasis, Pangasinan")
+ * BetterSantoTomas Municipal Geospatial Directory ("Explore Santo Tomas, Pangasinan")
  * Interactive Leaflet GIS Explorer with verified OpenStreetMap boundary & POIs,
  * live search, category filters, layer toggles, map legend, and Google Maps directions.
  */
@@ -7,7 +7,7 @@
   'use strict';
 
   const CAT_META = {
-    municipal_gov: { label: 'Municipal Gov', color: '#146c43', icon: 'bi-bank2' },
+    municipal_gov: { label: 'Municipal Gov', color: '#157347', icon: 'bi-bank2' },
     barangay: { label: 'Barangay', color: '#0e7490', icon: 'bi-geo-alt-fill' },
     health: { label: 'Health / Clinic', color: '#059669', icon: 'bi-hospital-fill' },
     school: { label: 'Schools', color: '#d97706', icon: 'bi-mortarboard-fill' },
@@ -47,7 +47,7 @@
 
     let data;
     try {
-      const res = await fetch('data/villasis-gis.json');
+      const res = await fetch('data/santotomas-gis.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
     } catch {
@@ -71,8 +71,8 @@
     const fullBtns = root.querySelectorAll('[data-gis-fullscreen]');
 
     const map = L.map(mapEl, {
-      center: data.center || [15.9015, 120.5883],
-      zoom: data.zoom || 13,
+      center: data.center || [15.8792, 120.5883],
+      zoom: data.zoom || 14,
       zoomControl: false,
       scrollWheelZoom: false,
     });
@@ -97,10 +97,10 @@
     if (data.boundary) {
       boundaryLayer = L.geoJSON(data.boundary, {
         style: {
-          color: '#146c43',
+          color: '#157347',
           weight: 2.5,
           opacity: 0.9,
-          fillColor: '#146c43',
+          fillColor: '#157347',
           fillOpacity: 0.06,
         },
       }).addTo(map);

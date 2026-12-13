@@ -1,0 +1,537 @@
+{
+  "municipality": "Santo Tomas, Pangasinan",
+  "psgc": "0105540000",
+  "center": [
+    15.8792,
+    120.5883
+  ],
+  "zoom": 14,
+  "source": "OpenStreetMap Official Boundary (PSGC 0105540000) & Verified Santo Tomas POIs",
+  "boundary": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          120.5567325,
+          15.8693447
+        ],
+        [
+          120.5724469,
+          15.8235795
+        ],
+        [
+          120.5725908,
+          15.8248538
+        ],
+        [
+          120.5735242,
+          15.8280949
+        ],
+        [
+          120.5741105,
+          15.8294759
+        ],
+        [
+          120.5746968,
+          15.8308569
+        ],
+        [
+          120.5759892,
+          15.833901
+        ],
+        [
+          120.5785131,
+          15.8394901
+        ],
+        [
+          120.5785212,
+          15.8395514
+        ],
+        [
+          120.5790335,
+          15.8434045
+        ],
+        [
+          120.5794358,
+          15.8474065
+        ],
+        [
+          120.582344,
+          15.8573615
+        ],
+        [
+          120.5851214,
+          15.8668686
+        ],
+        [
+          120.5858454,
+          15.8693469
+        ],
+        [
+          120.5865277,
+          15.8716822
+        ],
+        [
+          120.5872365,
+          15.8741082
+        ],
+        [
+          120.5874181,
+          15.8747297
+        ],
+        [
+          120.5880499,
+          15.877316
+        ],
+        [
+          120.5881101,
+          15.8775624
+        ],
+        [
+          120.5881608,
+          15.8781185
+        ],
+        [
+          120.58822,
+          15.8789836
+        ],
+        [
+          120.5946254,
+          15.8801203
+        ],
+        [
+          120.594136,
+          15.8818795
+        ],
+        [
+          120.5930453,
+          15.8865247
+        ],
+        [
+          120.5912751,
+          15.886535
+        ],
+        [
+          120.5896443,
+          15.8866227
+        ],
+        [
+          120.5886784,
+          15.8865274
+        ],
+        [
+          120.5885982,
+          15.8865195
+        ],
+        [
+          120.5870104,
+          15.8861068
+        ],
+        [
+          120.5838829,
+          15.8847446
+        ],
+        [
+          120.5822146,
+          15.8840017
+        ],
+        [
+          120.5817369,
+          15.8837751
+        ],
+        [
+          120.5806482,
+          15.8832587
+        ],
+        [
+          120.5793822,
+          15.8825828
+        ],
+        [
+          120.5783898,
+          15.8818707
+        ],
+        [
+          120.5778801,
+          15.8814219
+        ],
+        [
+          120.5774671,
+          15.880813
+        ],
+        [
+          120.577274,
+          15.8803951
+        ],
+        [
+          120.5769682,
+          15.8796624
+        ],
+        [
+          120.5767161,
+          15.8791774
+        ],
+        [
+          120.5755895,
+          15.8778926
+        ],
+        [
+          120.5745166,
+          15.8767214
+        ],
+        [
+          120.5731916,
+          15.8751373
+        ],
+        [
+          120.5725908,
+          15.8744304
+        ],
+        [
+          120.5719846,
+          15.8739247
+        ],
+        [
+          120.5712712,
+          15.8735016
+        ],
+        [
+          120.570091,
+          15.872934
+        ],
+        [
+          120.5687499,
+          15.8723458
+        ],
+        [
+          120.5661925,
+          15.8715367
+        ],
+        [
+          120.5658397,
+          15.8714764
+        ],
+        [
+          120.5656171,
+          15.8714893
+        ],
+        [
+          120.5649358,
+          15.8715563
+        ],
+        [
+          120.5646381,
+          15.8715331
+        ],
+        [
+          120.5644423,
+          15.8714893
+        ],
+        [
+          120.563246,
+          15.8710713
+        ],
+        [
+          120.562275,
+          15.8708004
+        ],
+        [
+          120.5610144,
+          15.8703128
+        ],
+        [
+          120.5598664,
+          15.8698742
+        ],
+        [
+          120.5580881,
+          15.869415
+        ],
+        [
+          120.5576482,
+          15.8693582
+        ],
+        [
+          120.557034,
+          15.8693402
+        ],
+        [
+          120.5567325,
+          15.8693447
+        ]
+      ]
+    ]
+  },
+  "records": [
+    {
+      "id": "gis-1",
+      "name": "Santo Tomas Municipal Hall",
+      "category": "municipal_gov",
+      "categoryLabel": "Municipal Gov",
+      "subtitle": "Seat of LGU Santo Tomas · Poblacion East/West, Santo Tomas 2426 · santotomas-pangasinan.com",
+      "lat": 15.87852,
+      "lon": 120.58313
+    },
+    {
+      "id": "gis-2",
+      "name": "Santo Tomas Public Order & Safety Office (POSO)",
+      "category": "municipal_gov",
+      "categoryLabel": "Municipal Gov",
+      "subtitle": "Traffic & Public Safety Coordination (Mr. Carlo L. Quitan) · Municipal Hall Complex",
+      "lat": 15.8794,
+      "lon": 120.5886
+    },
+    {
+      "id": "gis-3",
+      "name": "Santo Tomas MDRRMO Operations Center",
+      "category": "municipal_gov",
+      "categoryLabel": "Municipal Gov",
+      "subtitle": "Disaster Risk Reduction & Management · Municipal Hall, Poblacion · Emergency: 911",
+      "lat": 15.879,
+      "lon": 120.588
+    },
+    {
+      "id": "gis-4",
+      "name": "Santo Tomas Municipal Police & Fire Coordination",
+      "category": "municipal_gov",
+      "categoryLabel": "Municipal Gov",
+      "subtitle": "Pangasinan PPO: 0998-598-5092 · BFP Pangasinan: (075) 569-5387 · National Emergency: 911",
+      "lat": 15.8796,
+      "lon": 120.5881
+    },
+    {
+      "id": "gis-5",
+      "name": "Santo Tomas Rural Health Unit (RHU) & TB DOTS Clinic",
+      "category": "health",
+      "categoryLabel": "Health / Clinic",
+      "subtitle": "PhilHealth CY 2026 Accredited Primary Care · 0916-705-8480 · santotomasrhu@gmail.com",
+      "lat": 15.8789,
+      "lon": 120.5877
+    },
+    {
+      "id": "gis-6",
+      "name": "Saint Thomas Aquinas Parish Church",
+      "category": "landmark",
+      "categoryLabel": "Landmarks",
+      "subtitle": "Historic Catholic Parish Church (Patronal Fiesta & Corn Festival) · Poblacion West",
+      "lat": 15.87406,
+      "lon": 120.57487
+    },
+    {
+      "id": "gis-7",
+      "name": "Santo Tomas Municipal Auditorium & Corn Festival Grounds",
+      "category": "landmark",
+      "categoryLabel": "Landmarks",
+      "subtitle": "Civic Auditorium & Annual Corn Festival Venue · Poblacion, Santo Tomas",
+      "lat": 15.8798,
+      "lon": 120.5879
+    },
+    {
+      "id": "gis-8",
+      "name": "Santo Tomas Town Plaza",
+      "category": "landmark",
+      "categoryLabel": "Landmarks",
+      "subtitle": "Municipal Heritage Plaza & Community Gathering Grounds · Poblacion East/West",
+      "lat": 15.8791,
+      "lon": 120.5875
+    },
+    {
+      "id": "gis-9",
+      "name": "Santo Tomas Municipal Public Market",
+      "category": "landmark",
+      "categoryLabel": "Landmarks",
+      "subtitle": "Local Agricultural & Commercial Market · Poblacion, Santo Tomas 2426",
+      "lat": 15.8785,
+      "lon": 120.5892
+    },
+    {
+      "id": "gis-10",
+      "name": "Antonio P. Villar National High School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd SDO Pangasinan II Public Secondary · Poblacion · Dr. Marlon R. Lipa (0917-899-9007)",
+      "lat": 15.87788,
+      "lon": 120.58169
+    },
+    {
+      "id": "gis-11",
+      "name": "San Antonio National High School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd SDO Pangasinan II Public Secondary · Brgy. San Antonio, Santo Tomas",
+      "lat": 15.8732,
+      "lon": 120.5764
+    },
+    {
+      "id": "gis-12",
+      "name": "Santo Tomas Central School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District Central Elementary School · Poblacion",
+      "lat": 15.8795,
+      "lon": 120.5864
+    },
+    {
+      "id": "gis-13",
+      "name": "Salvacion Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District (School ID 102059) · Brgy. Salvacion",
+      "lat": 15.88128,
+      "lon": 120.59224
+    },
+    {
+      "id": "gis-14",
+      "name": "San Jose Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District (Est. 1948) · Brgy. San Jose",
+      "lat": 15.87102,
+      "lon": 120.56921
+    },
+    {
+      "id": "gis-15",
+      "name": "La Luna Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. La Luna",
+      "lat": 15.8738,
+      "lon": 120.5948
+    },
+    {
+      "id": "gis-16",
+      "name": "San Agustin Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. San Agustin",
+      "lat": 15.8742,
+      "lon": 120.5846
+    },
+    {
+      "id": "gis-17",
+      "name": "San Antonio Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. San Antonio",
+      "lat": 15.8726,
+      "lon": 120.5752
+    },
+    {
+      "id": "gis-18",
+      "name": "San Marcos Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. San Marcos",
+      "lat": 15.884,
+      "lon": 120.5872
+    },
+    {
+      "id": "gis-19",
+      "name": "Santo Domingo Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. Santo Domingo",
+      "lat": 15.8695,
+      "lon": 120.5882
+    },
+    {
+      "id": "gis-20",
+      "name": "Santo Niño Elementary School",
+      "category": "school",
+      "categoryLabel": "Schools",
+      "subtitle": "DepEd Santo Tomas District · Brgy. Santo Niño",
+      "lat": 15.8765,
+      "lon": 120.5985
+    },
+    {
+      "id": "gis-21",
+      "name": "Barangay Poblacion East Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Urban (Poblacion) · PSGC 0105540002 · PSA 2024 Pop: 1,074 · Municipal Hall Vicinity",
+      "lat": 15.87798,
+      "lon": 120.58461
+    },
+    {
+      "id": "gis-22",
+      "name": "Barangay Poblacion West Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Urban (Poblacion) · PSGC 0105540003 · PSA 2024 Pop: 593 · Parish Church Vicinity",
+      "lat": 15.8736,
+      "lon": 120.57511
+    },
+    {
+      "id": "gis-23",
+      "name": "Barangay La Luna Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540001 · PSA 2024 Pop: 903 · Area ~0.727 km²",
+      "lat": 15.874,
+      "lon": 120.5952
+    },
+    {
+      "id": "gis-24",
+      "name": "Barangay Salvacion Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540004 · PSA 2024 Pop: 1,445 · Salvacion ES",
+      "lat": 15.88138,
+      "lon": 120.59196
+    },
+    {
+      "id": "gis-25",
+      "name": "Barangay San Agustin Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540005 · PSA 2020 Pop: 1,570 · Santo Tomas 2426",
+      "lat": 15.8745,
+      "lon": 120.585
+    },
+    {
+      "id": "gis-26",
+      "name": "Barangay San Antonio Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540006 · PSA 2024 Pop: 4,365 (Largest Barangay, 1,207 HH)",
+      "lat": 15.86175,
+      "lon": 120.56352
+    },
+    {
+      "id": "gis-27",
+      "name": "Barangay San Jose Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540007 · PSA 2024 Pop: 1,267 · San Jose ES (est. 1948)",
+      "lat": 15.87026,
+      "lon": 120.56899
+    },
+    {
+      "id": "gis-28",
+      "name": "Barangay San Marcos Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540008 · PSA 2024 Pop: 893 · Agricultural Barangay",
+      "lat": 15.8844,
+      "lon": 120.5876
+    },
+    {
+      "id": "gis-29",
+      "name": "Barangay Santo Domingo Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540009 · PSA 2020 Pop: 1,584 · Santo Tomas 2426",
+      "lat": 15.8698,
+      "lon": 120.5885
+    },
+    {
+      "id": "gis-30",
+      "name": "Barangay Santo Niño Hall",
+      "category": "barangay",
+      "categoryLabel": "Barangay",
+      "subtitle": "Rural Barangay · PSGC 0105540010 · PSA 2024 Pop: 1,250 · Agricultural Barangay",
+      "lat": 15.8768,
+      "lon": 120.5988
+    }
+  ]
+}

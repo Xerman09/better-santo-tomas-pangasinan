@@ -1,0 +1,279 @@
+{
+  "municipality": "Santo Tomas, Pangasinan",
+  "psgc": "0105540000",
+  "source": "PSA PSGC 0105540000 · 10 Official Barangays of Santo Tomas, Pangasinan",
+  "viewBox": "0 0 620 460",
+  "boundaryPath": "",
+  "barangays": [
+    {
+      "id": "poblacion-east",
+      "name": "Poblacion East",
+      "shortLabel": "Pob. East",
+      "path": "M310,175 L410,175 L410,250 L310,250 Z",
+      "cx": 360,
+      "cy": 212,
+      "lat": 15.8794,
+      "lon": 120.5895,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Santo Tomas Municipal Hall & Town Plaza",
+          "category": "Civic Center",
+          "subtitle": "Seat of LGU Santo Tomas · Poblacion East · PSA 2024 Pop: 1,074",
+          "lat": 15.8792,
+          "lon": 120.5883
+        },
+        {
+          "name": "Santo Tomas Municipal Public Market",
+          "category": "Commerce",
+          "subtitle": "Municipal Public Market · Poblacion, Santo Tomas 2426",
+          "lat": 15.8785,
+          "lon": 120.5892
+        }
+      ]
+    },
+    {
+      "id": "poblacion-west",
+      "name": "Poblacion West",
+      "shortLabel": "Pob. West",
+      "path": "M210,175 L310,175 L310,250 L210,250 Z",
+      "cx": 260,
+      "cy": 212,
+      "lat": 15.8789,
+      "lon": 120.5858,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Saint Thomas Aquinas Parish Church",
+          "category": "Heritage",
+          "subtitle": "Patronal Fiesta & Corn Festival · Poblacion West · PSA 2024 Pop: 593",
+          "lat": 15.8788,
+          "lon": 120.5869
+        },
+        {
+          "name": "Santo Tomas RHU & Antonio P. Villar NHS",
+          "category": "Health & Education",
+          "subtitle": "RHU: 0916-705-8480 · DepEd SDO Pangasinan II",
+          "lat": 15.87788,
+          "lon": 120.58169
+        }
+      ]
+    },
+    {
+      "id": "san-jose",
+      "name": "San Jose",
+      "shortLabel": "San Jose",
+      "path": "M70,75 L245,75 L245,175 L120,175 L70,130 Z",
+      "cx": 160,
+      "cy": 125,
+      "lat": 15.8832,
+      "lon": 120.5782,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay San Jose Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540007 · PSA 2024 Pop: 1,267 · Santo Tomas 2426",
+          "lat": 15.8832,
+          "lon": 120.5782
+        },
+        {
+          "name": "San Jose Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District (Est. 1948) · Brgy. San Jose",
+          "lat": 15.8828,
+          "lon": 120.5778
+        }
+      ]
+    },
+    {
+      "id": "san-marcos",
+      "name": "San Marcos",
+      "shortLabel": "San Marcos",
+      "path": "M245,60 L395,60 L395,175 L245,175 Z",
+      "cx": 320,
+      "cy": 118,
+      "lat": 15.8844,
+      "lon": 120.5876,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay San Marcos Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540008 · PSA 2024 Pop: 893 · Agricultural Barangay",
+          "lat": 15.8844,
+          "lon": 120.5876
+        },
+        {
+          "name": "San Marcos Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. San Marcos",
+          "lat": 15.884,
+          "lon": 120.5872
+        }
+      ]
+    },
+    {
+      "id": "salvacion",
+      "name": "Salvacion",
+      "shortLabel": "Salvacion",
+      "path": "M395,60 L545,85 L525,175 L395,175 Z",
+      "cx": 468,
+      "cy": 122,
+      "lat": 15.8856,
+      "lon": 120.594,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay Salvacion Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540004 · PSA 2024 Pop: 1,445 · Santo Tomas 2426",
+          "lat": 15.8856,
+          "lon": 120.594
+        },
+        {
+          "name": "Salvacion Elementary School (ID 102059)",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. Salvacion",
+          "lat": 15.8852,
+          "lon": 120.5936
+        }
+      ]
+    },
+    {
+      "id": "san-antonio",
+      "name": "San Antonio",
+      "shortLabel": "San Antonio",
+      "path": "M45,175 L210,175 L210,335 L95,345 L45,270 Z",
+      "cx": 132,
+      "cy": 260,
+      "lat": 15.873,
+      "lon": 120.576,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay San Antonio Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540006 · PSA 2024 Pop: 4,365 (Largest Barangay, 1,207 HH)",
+          "lat": 15.873,
+          "lon": 120.576
+        },
+        {
+          "name": "San Antonio National High School & ES",
+          "category": "Schools",
+          "subtitle": "DepEd SDO Pangasinan II · Brgy. San Antonio",
+          "lat": 15.8732,
+          "lon": 120.5764
+        }
+      ]
+    },
+    {
+      "id": "san-agustin",
+      "name": "San Agustin",
+      "shortLabel": "San Agustin",
+      "path": "M210,250 L335,250 L335,345 L210,345 Z",
+      "cx": 272,
+      "cy": 298,
+      "lat": 15.8745,
+      "lon": 120.585,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay San Agustin Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540005 · PSA 2020 Pop: 1,570 · Santo Tomas 2426",
+          "lat": 15.8745,
+          "lon": 120.585
+        },
+        {
+          "name": "San Agustin Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. San Agustin",
+          "lat": 15.8742,
+          "lon": 120.5846
+        }
+      ]
+    },
+    {
+      "id": "la-luna",
+      "name": "La Luna",
+      "shortLabel": "La Luna",
+      "path": "M335,250 L460,250 L460,345 L335,345 Z",
+      "cx": 398,
+      "cy": 298,
+      "lat": 15.874,
+      "lon": 120.5952,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay La Luna Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540001 · PSA 2024 Pop: 903 · Land Area ~0.727 km²",
+          "lat": 15.874,
+          "lon": 120.5952
+        },
+        {
+          "name": "La Luna Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. La Luna",
+          "lat": 15.8738,
+          "lon": 120.5948
+        }
+      ]
+    },
+    {
+      "id": "santo-nino",
+      "name": "Santo Niño",
+      "shortLabel": "Sto. Niño",
+      "path": "M410,175 L565,175 L565,320 L460,345 L460,250 L410,250 Z",
+      "cx": 500,
+      "cy": 245,
+      "lat": 15.8768,
+      "lon": 120.5988,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay Santo Niño Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540010 · PSA 2024 Pop: 1,250 · Agricultural Barangay",
+          "lat": 15.8768,
+          "lon": 120.5988
+        },
+        {
+          "name": "Santo Niño Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. Santo Niño",
+          "lat": 15.8765,
+          "lon": 120.5985
+        }
+      ]
+    },
+    {
+      "id": "santo-domingo",
+      "name": "Santo Domingo",
+      "shortLabel": "Sto. Domingo",
+      "path": "M180,345 L460,345 L420,420 L220,420 Z",
+      "cx": 320,
+      "cy": 382,
+      "lat": 15.8698,
+      "lon": 120.5885,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "destinations": [
+        {
+          "name": "Barangay Santo Domingo Hall",
+          "category": "Barangay",
+          "subtitle": "PSGC 0105540009 · PSA 2020 Pop: 1,584 · Santo Tomas 2426",
+          "lat": 15.8698,
+          "lon": 120.5885
+        },
+        {
+          "name": "Santo Domingo Elementary School",
+          "category": "Schools",
+          "subtitle": "DepEd Santo Tomas District · Brgy. Santo Domingo",
+          "lat": 15.8695,
+          "lon": 120.5882
+        }
+      ]
+    }
+  ]
+}

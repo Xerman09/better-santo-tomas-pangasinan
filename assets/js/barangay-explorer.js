@@ -1,7 +1,7 @@
 /**
- * BetterVillasis "Explore by Barangay" Interactive 21-Barangay Official SVG Map
- * Renders official PSA / NAMRIA ADM4 barangay boundary polygons from
- * data/villasis-barangays-map.json and links each barangay to its verified
+ * BetterSantoTomas "Explore by Barangay" Interactive 10-Barangay Official SVG Map
+ * Renders official PSA / NAMRIA barangay layout from
+ * data/santotomas-barangays-map.json and links each barangay to its verified
  * local landmarks, schools, health stations, and Google Maps directions.
  */
 (function () {
@@ -16,7 +16,7 @@
 
     let data;
     try {
-      const res = await fetch('data/villasis-barangays-map.json');
+      const res = await fetch('data/santotomas-barangays-map.json');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
     } catch {
@@ -43,7 +43,7 @@
     const cellNodes = new Map();
     const labelNodes = new Map();
     const activeBrgy =
-      barangays.find((b) => /^Zone I\b/i.test(b.name)) ||
+      barangays.find((b) => /^Poblacion East\b/i.test(b.name)) ||
       barangays[0];
 
     function selectDestination(brgy, idx) {
@@ -52,10 +52,10 @@
       if (!dest) return;
 
       catEl.textContent = dest.category || 'Barangay';
-      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, VILLASIS · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
+      locEl.textContent = `BRGY. ${brgy.name.toUpperCase()}, SANTO TOMAS · ${Number(dest.lat).toFixed(4)}°N, ${Number(dest.lon).toFixed(4)}°E`;
       destTitleEl.textContent = dest.name;
       destDescEl.textContent =
-        dest.subtitle || `Verified facility in Barangay ${brgy.name}, Villasis, Pangasinan.`;
+        dest.subtitle || `Verified facility in Barangay ${brgy.name}, Santo Tomas, Pangasinan.`;
       destLinkEl.href = `https://www.google.com/maps/dir/?api=1&destination=${dest.lat},${dest.lon}`;
 
       listEl.querySelectorAll('.brgy-dest-row').forEach((row, i) => {

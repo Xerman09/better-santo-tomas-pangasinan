@@ -1,5 +1,8 @@
 # Changelog — BetterSantoTomas.org
 
+## [1.0.1] - 2026-12-13
+- Fixed 12 UI/UX & accessibility QA issues in atomic commits: `.about-fact-pill` radius distortion, interactive `.td-pill` vs static `.entity-chip` affordance, 44×44px mobile touch targets, WCAG AA `.lang-btn` contrast, sequential footer heading hierarchy (`h2.footer-heading`), tablet 2-column grid reflow, mobile `.main-nav.active` dynamic viewport scroll bounds, Law of Proximity form spacing, sibling card vertical symmetry, Business Tax Estimator `₱` currency prefix + formatted preview, explicit verb-object CTA microcopy, and CSS line-clamp/overflow-wrap guards.
+
 ## [1.0.0] - 2026-12-13
 - Initialized BetterSantoTomas.org civic portal for the Municipality of Santo Tomas, Pangasinan (PSGC 0105540000, ZIP 2426) across 31 atomic sub-phases (Phase 0.1 – Phase 7.4).
 - Created original Corn Festival & agricultural heritage geometric emblem, wordmarks, and multi-resolution favicons.

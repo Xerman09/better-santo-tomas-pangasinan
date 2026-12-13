@@ -10173,3 +10173,24 @@ body.gis-fs-lock {
   color: #475569;
   font-variant-numeric: tabular-nums;
 }
+
+/* ==========================================================================
+   QA Fix #12: CSS Line-Clamp & Overflow-Wrap Guards for Dynamic Strings
+   ========================================================================== */
+.gs-item-title,
+.gs-item-sub,
+.dpwh-proj-name,
+.office-desc,
+.brgy-meta,
+.landmark-desc {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.gs-item-sub,
+.dpwh-proj-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

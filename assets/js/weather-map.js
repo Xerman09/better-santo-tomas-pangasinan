@@ -336,7 +336,7 @@
                     <i class="bi bi-cloud-slash" aria-hidden="true"></i>
                     <p>Weather data unavailable</p>
                     <button type="button" class="btn btn-sm btn-primary weather-retry-btn" onclick="window.WeatherMapInit && window.WeatherMapInit()">
-                        <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Retry
+                        <i class="bi bi-arrow-clockwise" aria-hidden="true"></i> Reload Weather
                     </button>
                 </div>
             </div>

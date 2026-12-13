@@ -1,6 +1,6 @@
 /**
  * Statistics Page - Scroll Animations & Counter Utility
- * BetterVillasis Portal - Verified Municipal Baseline Data Only
+ * BetterSantoTomas Portal - Verified Municipal Baseline Data Only
  */
 
 function animateCount(element, target, duration = 1200) {

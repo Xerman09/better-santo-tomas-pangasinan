@@ -1,55 +1,45 @@
 {
   "_schema_version": "1.0",
   "_status": "verified",
-  "_source": "Bureau of Local Government Finance (DOF-BLGF) / Pangasinan Sangguniang Panlalawigan / COA",
-  "_note": "Verified Villasis, Pangasinan municipal budgets and 2024 BLGF Statement of Receipts and Expenditures",
-  "municipality": "Villasis",
+  "_source": "Bureau of Local Government Finance (DOF-BLGF CY 2024 SRE) / Pangasinan Sangguniang Panlalawigan / COA Region I",
+  "_note": "Verified Santo Tomas, Pangasinan municipal appropriations and CY 2024 BLGF Statement of Receipts and Expenditures",
+  "municipality": "Santo Tomas",
   "province": "Pangasinan",
-  "income_class": "1st Class",
+  "income_class": "4th Class",
   "financial_summary": {
     "fiscal_year": 2024,
-    "total_revenue": 407900000,
-    "total_expenditure": 261100000,
-    "total_assets": 1249000000,
-    "total_liabilities": 106100000,
+    "total_revenue": 104122907.82,
+    "total_expenditure": 96669961.69,
+    "total_assets": 312322634.34,
+    "total_liabilities": 32129551.64,
     "currency": "PHP",
-    "source": "DOF-BLGF 2024 Outturn"
+    "source": "DOF-BLGF CY 2024 SRE"
   },
   "approved_budgets": [
     {
       "year": 2026,
-      "type": "Annual Budget",
-      "amount": 383241179.00,
-      "resolution": "Pangasinan SP Res. 40-2026",
-      "date": "2026-01-19"
-    },
-    {
-      "year": 2025,
-      "type": "Supplemental Budget No. 2",
-      "amount": 4235000.00,
-      "resolution": "Pangasinan SP Res. 796-2025",
-      "date": "2025-09-29"
+      "type": "Supplemental Budget No. 01",
+      "amount": 6892705.12,
+      "ordinance": "Appro. Ord. No. 01, S-2026",
+      "resolution": "Pangasinan SP Res. No. 1225-2026",
+      "date": "2026-11-09"
     },
     {
       "year": 2025,
       "type": "Annual Budget",
-      "amount": 336811892.00,
-      "resolution": "Pangasinan SP Res. 1075-2024",
-      "date": "2024-12-02"
-    },
-    {
-      "year": 2024,
-      "type": "Annual Budget",
-      "amount": 286401328.00,
-      "resolution": "Pangasinan SP Res. 974-2023",
-      "date": "2023-11-06"
+      "amount": 108776697,
+      "nta_share": 103566697,
+      "development_fund_20pct": 20113339.4,
+      "ordinance": "Appro. Ord. No. 04, S-2024",
+      "resolution": "Pangasinan SP Res. No. 298-2025",
+      "date": "2025-03-03"
     }
   ],
   "revenue_legislation": [
     {
-      "ordinance_no": "Mun. Ord. 168-050922",
-      "title": "Updated Villasis Market Code of 2022 (SP Res. 903-2022)",
-      "status": "Enacted"
+      "ordinance_no": "Mun. Ord. No. 01-SS-2024",
+      "title": "Updated Revenue Code of the Municipality of Santo Tomas, Pangasinan (SP Res. 577-2025)",
+      "status": "Declared Valid"
     }
   ],
   "data_portals": [
@@ -59,11 +49,15 @@
     },
     {
       "name": "Commission on Audit (COA) Annual Audit Reports",
-      "url": "https://www.coa.gov.ph"
+      "url": "https://www.coa.gov.ph/reports/annual-audit-reports/"
     },
     {
-      "name": "Department of Budget and Management (DBM) Open Data",
+      "name": "Department of Budget and Management (DBM)",
       "url": "https://www.dbm.gov.ph"
+    },
+    {
+      "name": "PhilGEPS Open Procurement",
+      "url": "https://notices.philgeps.gov.ph/"
     },
     {
       "name": "Province of Pangasinan SP Resolutions",

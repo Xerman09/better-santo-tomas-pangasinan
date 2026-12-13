@@ -1,54 +1,107 @@
 {
   "_schema_version": "1.0",
   "_status": "verified",
-  "_source": "Philippine Statistics Authority (PSA 2024 POPCEN & 2020 Census) / COMELEC 2025 / LGU Villasis",
-  "_note": "Verified public demographic baseline for the Municipality of Villasis, Pangasinan (PSGC 0105547000)",
-  "municipality": "Villasis",
+  "_source": "Philippine Statistics Authority (PSA 2024 POPCEN & 1903-2020 Censuses) / COMELEC May 12, 2025 / DOF-BLGF",
+  "_note": "Verified public demographic baseline for the Municipality of Santo Tomas, Pangasinan (PSGC 0105540000)",
+  "municipality": "Santo Tomas",
   "province": "Pangasinan",
   "region": "Region I - Ilocos Region",
   "congressional_district": "5th Congressional District of Pangasinan",
-  "psgc_code": "0105547000",
-  "zip_code": "2427",
-  "income_class": "1st Class",
-  "founded": "1748-03-04",
-  "land_area_km2": 75.83,
-  "elevation_m": 28,
+  "psgc_code": "0105540000",
+  "zip_code": "2426",
+  "income_class": "4th Class",
+  "founded": "1908-02-10",
+  "land_area_km2": 12.99,
+  "elevation_m": 29,
   "coordinates": {
-    "lat": 15.9015,
+    "lat": 15.8792,
     "lon": 120.5883
   },
   "population": {
-    "total": 65086,
+    "total": 14894,
     "year": 2024,
-    "households": 16612,
-    "census_2020": 65047,
-    "density_per_km2": 858.3,
-    "poverty_incidence_2023_pct": 10.81,
-    "registered_voters_2025": 44707,
-    "source": "PSA 2024 POPCEN / PSA 2020 Census / COMELEC May 12, 2025"
+    "households": 4121,
+    "census_2020": 14878,
+    "census_2015": 15022,
+    "density_per_km2": 1147,
+    "poverty_incidence_2023_pct": 11.86,
+    "registered_voters_2025": 9945,
+    "registered_voters_2019": 8592,
+    "historical": [
+      {
+        "year": 1903,
+        "population": 3085
+      },
+      {
+        "year": 1918,
+        "population": 2760
+      },
+      {
+        "year": 1939,
+        "population": 3147
+      },
+      {
+        "year": 1948,
+        "population": 4294
+      },
+      {
+        "year": 1960,
+        "population": 5235
+      },
+      {
+        "year": 1970,
+        "population": 7562
+      },
+      {
+        "year": 1975,
+        "population": 8615
+      },
+      {
+        "year": 1980,
+        "population": 8946
+      },
+      {
+        "year": 1990,
+        "population": 10253
+      },
+      {
+        "year": 1995,
+        "population": 11397
+      },
+      {
+        "year": 2007,
+        "population": 13706
+      },
+      {
+        "year": 2010,
+        "population": 14406
+      },
+      {
+        "year": 2015,
+        "population": 15022
+      },
+      {
+        "year": 2020,
+        "population": 14878
+      },
+      {
+        "year": 2024,
+        "population": 14894
+      }
+    ],
+    "source": "PSA 2024 POPCEN / PSA Historical Censuses / COMELEC May 12, 2025"
   },
-  "barangay_count": 21,
+  "barangay_count": 10,
   "barangays": [
-    "Amamperez",
-    "Bacag",
-    "Barangobong",
-    "Barraca",
-    "Capulaan",
-    "Caramutan",
-    "La Paz",
-    "Labit",
-    "Lipay",
-    "Lomboy",
-    "Piaz (Poblacion)",
-    "Puelay",
-    "San Blas",
-    "San Nicolas",
-    "Tombod",
-    "Unzad",
-    "Zone I (Poblacion)",
-    "Zone II (Poblacion)",
-    "Zone III (Poblacion)",
-    "Zone IV (Poblacion)",
-    "Zone V (Poblacion)"
+    "Poblacion East",
+    "Poblacion West",
+    "La Luna",
+    "Salvacion",
+    "San Agustin",
+    "San Antonio",
+    "San Jose",
+    "San Marcos",
+    "Santo Domingo",
+    "Santo Niño"
   ]
 }

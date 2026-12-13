@@ -1,31 +1,36 @@
 {
-  "implementingOffice": "DPWH Pangasinan 3rd District Engineering Office",
-  "congressionalDistrict": "5th Congressional District of Pangasinan",
-  "municipality": "Villasis, Pangasinan",
-  "projects": [
+  "_status": "verified",
+  "_source": "DPWH Pangasinan 3rd District Engineering Office (5th Legislative District)",
+  "municipality": "Santo Tomas, Pangasinan",
+  "deo": "DPWH Pangasinan 3rd DEO",
+  "center": [
+    15.8792,
+    120.5883
+  ],
+  "corridors": [
     {
-      "contractId": "24AI0078",
-      "title": "Improvement of Road, Villasis, Pangasinan",
+      "id": "road-poblacion",
+      "name": "Poblacion East & West Road Concreting & Upgrading Corridor",
       "category": "Roadways",
-      "amount": "₱19,305,948.43",
-      "lat": 15.9015,
-      "lon": 120.5883
+      "location": "Poblacion, Santo Tomas"
     },
     {
-      "contractId": "DPWH-3DEO-MPB-BARANGOBONG",
-      "title": "Construction of Multi-Purpose Building, Brgy. Barangobong, Villasis",
+      "id": "bldg-mpb",
+      "name": "Barangay Multi-Purpose Buildings & Civic Facilities",
       "category": "Buildings",
-      "amount": "₱7,500,000.00",
-      "lat": 15.881198,
-      "lon": 120.562118
+      "location": "Santo Tomas, Pangasinan"
     },
     {
-      "contractId": "DPWH-3DEO-AGNO-FC",
-      "title": "Agno River Flood-Control & Dike Protection Works, Villasis",
+      "id": "flood-drainage",
+      "name": "Monsoon Drainage & Flood Mitigation Works",
       "category": "Flood Control",
-      "amount": "Verified via DPWH Portal",
-      "lat": 15.8962,
-      "lon": 120.5945
+      "location": "Low-lying Agricultural Corridors, Santo Tomas"
+    },
+    {
+      "id": "road-fmr",
+      "name": "San Antonio – Salvacion – San Jose Farm-to-Market Roads",
+      "category": "Roadways",
+      "location": "Agricultural Corn Plains, Santo Tomas"
     }
   ]
 }

@@ -1,174 +1,46 @@
 {
-  "municipality": "Villasis, Pangasinan",
-  "tagline": "The Vegetable Bowl of Pangasinan",
-  "categories": [
-    {
-      "id": "heritage",
-      "title": "Cultural & Heritage Sites",
-      "subtitle": "Visit Villasis Municipal Hall, Saint Anthony Abbot Parish Church (Fiesta Jan. 17), and the Town Plaza.",
-      "icon": "bi-bank2",
-      "color": "#146c43",
-      "bg": "#e9f5ee"
-    },
-    {
-      "id": "shopping",
-      "title": "Markets & Agricultural Hubs",
-      "subtitle": "Explore the famous Villasis Bagsakan Vegetable Trading Post along MacArthur Highway.",
-      "icon": "bi-shop",
-      "color": "#0e7490",
-      "bg": "#cffafe"
-    },
-    {
-      "id": "resorts",
-      "title": "Resorts & Eco-Tourism",
-      "subtitle": "Discover Reotutar's Garden and Resort and the Minuyungan Butterfly Sanctuary in Brgy. Lipay.",
-      "icon": "bi-water",
-      "color": "#059669",
-      "bg": "#d1fae5"
-    },
-    {
-      "id": "activities",
-      "title": "Festivals & Civic Landmarks",
-      "subtitle": "Experience the annual Talong Festival (every January) and scenic Agno River viewpoints.",
-      "icon": "bi-stars",
-      "color": "#d97706",
-      "bg": "#fef3c7"
-    },
-    {
-      "id": "products",
-      "title": "Delicacies & Local Produce",
-      "subtitle": "Taste Villasis's prized talong (eggplant), Pinakbet sa Kawa, Talong Bumbong, and fresh Bagsakan vegetables.",
-      "icon": "bi-basket2-fill",
-      "color": "#b45309",
-      "bg": "#fef9e6"
-    }
-  ],
+  "municipality": "Santo Tomas, Pangasinan",
+  "tagline": "Home of the Annual Corn Festival & Patronal Fiesta of St. Thomas Aquinas",
   "places": [
     {
-      "id": "villasis-municipal-hall",
-      "name": "Villasis Municipal Hall & Town Plaza",
-      "category": "heritage",
-      "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Zone I (Poblacion)",
-      "description": "The civic heart of Villasis along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza and public service offices.",
-      "details": "Located directly along MacArthur Highway in Zone I (Poblacion), Villasis Municipal Hall serves as the seat of local governance for the 1st-class municipality of 21 barangays and 65,086 residents. Adjacent to the hall is the Villasis Town Plaza, which hosts civic gatherings, flag ceremonies, and annual Talong Festival celebrations.",
-      "highlights": [
-        "Seat of LGU Villasis executive, legislative, and citizen service offices",
-        "Directly adjacent to the Villasis Town Plaza along MacArthur Highway",
-        "Accessible daily for civic visits (office hours Mon–Fri, 8:00 AM – 5:00 PM)"
-      ],
-      "gettingThere": "Located right along MacArthur Highway in Zone I, Poblacion, Villasis, Pangasinan (ZIP 2427).",
-      "source": "LGU Villasis / Wikimedia Commons",
-      "image": "../assets/images/banners/villasis-municipal-hall.jpg",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Municipal+Hall+Pangasinan"
+      "id": "municipal-hall-plaza",
+      "name": "Santo Tomas Municipal Hall & Town Plaza",
+      "category": "Historical & Civic",
+      "barangay": "Poblacion East / West",
+      "lat": 15.87852,
+      "lon": 120.58313,
+      "image": "assets/images/banners/santotomas-municipal-hall.jpg",
+      "summary": "Seat of local governance for the Municipality of Santo Tomas (founded February 10, 1908), surrounded by the Town Plaza and civic service offices."
     },
     {
-      "id": "saint-anthony-abbot-parish",
-      "name": "Saint Anthony Abbot Parish Church",
-      "category": "heritage",
-      "categoryLabel": "Cultural & Heritage Sites",
-      "barangay": "Zone I (Poblacion)",
-      "description": "Historic Roman Catholic parish church honoring Saint Anthony the Abbot, patron saint of Villasis (Fiesta every January 17).",
-      "details": "Standing in the heart of Poblacion near the Town Plaza, Saint Anthony Abbot Parish Church is the spiritual center of Villasis. Every January 17, parishioners and visitors gather to celebrate the Feast of Saint Anthony the Abbot alongside the municipality's signature Talong Festival.",
-      "highlights": [
-        "Spiritual center of Villasis under the patronage of Saint Anthony the Abbot",
-        "Annual Town Fiesta celebrated every January 17",
-        "Centrally situated beside the Villasis Town Plaza in Zone I, Poblacion"
-      ],
-      "gettingThere": "Walkable from Villasis Municipal Hall along MacArthur Highway in Zone I, Poblacion.",
-      "source": "LGU Villasis / ParishPH / Pangasinan Tourism",
-      "image": "../assets/images/landmarks/st-anthony-abbot-parish.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Saint+Anthony+Abbot+Parish+Church+Villasis+Pangasinan"
+      "id": "st-thomas-aquinas-parish",
+      "name": "Saint Thomas Aquinas Parish Church",
+      "category": "Heritage & Faith",
+      "barangay": "Poblacion West",
+      "lat": 15.87406,
+      "lon": 120.57487,
+      "image": "assets/images/landmarks/st-thomas-aquinas-parish.svg",
+      "summary": "Historic Catholic parish dedicated to St. Thomas Aquinas, anchoring the town’s annual patronal fiesta and religious heritage."
     },
     {
-      "id": "villasis-bagsakan-market",
-      "name": "Villasis Vegetable Trading Post (Bagsakan)",
-      "category": "shopping",
-      "categoryLabel": "Markets & Agricultural Hubs",
-      "barangay": "Poblacion / MacArthur Hwy",
-      "description": "Northern Luzon's bustling wholesale agricultural trading post opened in 2012, supplying fresh vegetables across Pangasinan and Metro Manila.",
-      "details": "Opened in 2012 along MacArthur Highway, the Villasis Vegetable Trading Post—popularly known as the 'Bagsakan'—cemented Villasis's reputation as the Vegetable Bowl of Pangasinan. Farmers bring truckloads of freshly harvested eggplants (talong), tomatoes, bitter gourds (ampalaya), okra, squash, and corn daily for wholesale and retail trading under the Updated Villasis Market Code of 2022 (Mun. Ord. 168-050922).",
-      "highlights": [
-        "Major wholesale drop-off hub for fresh Pangasinan vegetables",
-        "Opened in 2012 alongside the launch of the Talong Festival",
-        "Regulated under Mun. Ord. 168-050922 (Updated Villasis Market Code of 2022)"
-      ],
-      "gettingThere": "Directly accessible along MacArthur Highway in Villasis, Pangasinan.",
-      "source": "Province of Pangasinan / LGU Villasis",
-      "image": "../assets/images/landmarks/villasis-bagsakan-market.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Bagsakan+Market+Pangasinan"
+      "id": "auditorium-corn-festival",
+      "name": "Santo Tomas Municipal Auditorium & Corn Festival Grounds",
+      "category": "Festivals & Culture",
+      "barangay": "Poblacion",
+      "lat": 15.8798,
+      "lon": 120.5879,
+      "image": "assets/images/landmarks/santotomas-auditorium-corn-festival.svg",
+      "summary": "Premier civic venue for the annual Corn Festival, agricultural showcases, and community gatherings supported by Mun. Ord. No. 03, S-2024."
     },
     {
-      "id": "villasis-park",
-      "name": "Villasis Park & Town Plaza",
-      "category": "activities",
-      "categoryLabel": "Parks & Civic Landmarks",
-      "barangay": "Zone I (Poblacion)",
-      "description": "Villasis's landscaped civic park and town plaza fronting Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and community gathering spaces.",
-      "details": "Located directly across from Villasis Municipal Hall in Zone I (Poblacion), Villasis Park serves as the town's favorite open-air promenade and evening gathering place. Families and visitors enjoy the illuminated dancing fountain, landscaped gardens, and annual fiesta activities.",
-      "highlights": [
-        "Illuminated evening fountain and palm-lined public walkways",
-        "Directly fronting Villasis Municipal Hall in Zone I, Poblacion",
-        "Open daily for families, leisure walks, and community gatherings"
-      ],
-      "gettingThere": "Located at the Villasis Town Plaza along MacArthur Highway in Zone I, Poblacion.",
-      "source": "LGU Villasis / Local Community Photography",
-      "image": "../assets/images/landmarks/villasis-park.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Town+Plaza+Pangasinan"
-    },
-    {
-      "id": "reotutar-garden-resort",
-      "name": "Reotutar's Garden and Resort",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Tourism",
-      "barangay": "Brgy. Lipay",
-      "description": "Popular family garden resort in Barangay Lipay featuring swimming pools, water slides, function halls, and landscaped grounds.",
-      "details": "Situated in Barangay Lipay, Reotutar's Garden and Resort is one of Villasis's best-known local leisure destinations. It offers swimming pools, water slides, event pavilions, and wellness amenities surrounded by lush garden landscaping, making it a favorite venue for family outings and celebrations.",
-      "highlights": [
-        "Swimming pools, water slides, and event function halls",
-        "Lush landscaped garden grounds in Barangay Lipay",
-        "Home to the adjacent Minuyungan Butterfly Sanctuary"
-      ],
-      "gettingThere": "From MacArthur Highway in Villasis Poblacion, head northeast toward Barangay Lipay.",
-      "source": "I Love Pangasinan / Local Tourism Listings",
-      "image": "../assets/images/landmarks/villasis-park.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Reotutar+Garden+and+Resort+Villasis+Pangasinan"
-    },
-    {
-      "id": "minuyungan-butterfly-sanctuary",
-      "name": "Minuyungan Butterfly Sanctuary",
-      "category": "resorts",
-      "categoryLabel": "Resorts & Eco-Tourism",
-      "barangay": "Brgy. Lipay",
-      "description": "A 2,000-square-meter butterfly garden and aviary inside Reotutar's Garden and Resort housing around 20 butterfly species and ornamental plants.",
-      "details": "Nestled within the grounds of Reotutar's Garden and Resort in Barangay Lipay, the Minuyungan Butterfly Sanctuary spans roughly 2,000 square meters of ornamental flora, an aviary, and a butterfly enclosure home to around 20 species of butterflies—offering an educational eco-tourism stop for students and families.",
-      "highlights": [
-        "2,000-square-meter landscaped butterfly garden and aviary",
-        "Houses approximately 20 species of butterflies and ornamental plants",
-        "Educational nature stop for families and school visits in Brgy. Lipay"
-      ],
-      "gettingThere": "Located inside Reotutar's Garden and Resort in Barangay Lipay, Villasis, Pangasinan.",
-      "source": "I Love Pangasinan / Pangasinan Eco-Tourism",
-      "image": "../assets/images/landmarks/villasis-park.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Minuyungan+Butterfly+Sanctuary+Villasis+Pangasinan"
-    },
-    {
-      "id": "villasis-talong-pinakbet",
-      "name": "Villasis Talong, Pinakbet sa Kawa & Talong Bumbong",
-      "category": "products",
-      "categoryLabel": "Delicacies & Local Produce",
-      "barangay": "Municipality-Wide / Bagsakan",
-      "description": "Signature eggplant (talong) harvests and culinary specialties showcased during the annual Talong Festival and sold fresh at the Bagsakan.",
-      "details": "As the Vegetable Bowl of Pangasinan, Villasis is famous for its abundant harvests of glossy purple eggplant (talong) and pinakbet vegetables (ampalaya, okra, tomatoes, string beans, squash). During the annual January Talong Festival, local cooks showcase creative dishes including giant Pinakbet sa Kawa and Talong Bumbong.",
-      "highlights": [
-        "Fresh farm-gate talong and pinakbet vegetables available daily at the Bagsakan",
-        "Signature festival dishes include Pinakbet sa Kawa and Talong Bumbong",
-        "Primary agricultural livelihood across Villasis's 15 rural barangays"
-      ],
-      "gettingThere": "Available daily at the Villasis Bagsakan Market and Public Market along MacArthur Highway.",
-      "source": "Province of Pangasinan / LGU Villasis",
-      "image": "../assets/images/landmarks/villasis-bagsakan-market.png",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Villasis+Bagsakan+Market+Pangasinan"
+      "id": "san-antonio-corn-plains",
+      "name": "Brgy. San Antonio & Agricultural Corn Plains",
+      "category": "Agriculture & Nature",
+      "barangay": "San Antonio",
+      "lat": 15.86175,
+      "lon": 120.56352,
+      "image": "assets/images/landmarks/san-antonio-corn-plains.svg",
+      "summary": "Santo Tomas’s largest barangay (4,365 residents, PSA 2024 POPCEN) and fertile corn-producing plains."
     }
   ]
 }

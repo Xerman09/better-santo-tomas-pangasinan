@@ -1,5 +1,5 @@
 #!/bin/bash
-# BetterVillasis — cPanel release packager
+# BetterSantoTomas — cPanel release packager
 #
 # Packages dist/ into a single archive whose contents sit at the archive ROOT,
 # so extracting it inside public_html/ drops the site straight into place with
@@ -26,7 +26,7 @@ done
 
 echo ""
 echo "╔══════════════════════════════════════════╗"
-echo "║   BetterVillasis — cPanel Release Package  ║"
+echo "║   BetterSantoTomas — cPanel Release Package  ║"
 echo "╚══════════════════════════════════════════╝"
 
 if [ "$RUN_BUILD" = true ]; then
@@ -42,7 +42,7 @@ fi
 
 VERSION=$(node -e "console.log(require('./version.json').version)")
 STAMP=$(date +%Y%m%d)
-ARCHIVE="bettervillasis-v${VERSION}-cpanel-${STAMP}.zip"
+ARCHIVE="bettersantotomas-v${VERSION}-cpanel-${STAMP}.zip"
 
 # ── 1. Scrub OS and editor droppings ─────────────────────────────────────────
 echo ""

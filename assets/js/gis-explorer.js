@@ -191,7 +191,7 @@
           if (boundaryLayer) {
             map.fitBounds(boundaryLayer.getBounds(), { padding: [20, 20] });
           } else {
-            map.setView(data.center || [15.9015, 120.5883], data.zoom || 13);
+            map.setView(data.center || [15.8792, 120.5883], data.zoom || 13);
           }
         } else if (filtered.length === 1) {
           map.flyTo([filtered[0].lat, filtered[0].lon], 15, { duration: 0.5 });
@@ -319,7 +319,7 @@
       if (boundaryLayer) {
         map.fitBounds(boundaryLayer.getBounds(), { padding: [24, 24] });
       } else {
-        map.setView(data.center || [15.9015, 120.5883], data.zoom || 13);
+        map.setView(data.center || [15.8792, 120.5883], data.zoom || 13);
       }
       map.closePopup();
     });

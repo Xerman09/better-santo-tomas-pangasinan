@@ -1,4 +1,4 @@
-/* BetterVillasis - Enhanced Search Functionality */
+/* BetterSantoTomas - Enhanced Search Functionality */
 /* Updated: 2025-12-05 */
 
 (function () {
@@ -10,8 +10,8 @@
   let searchIndex = null;
 
   // Search analytics storage
-  const ANALYTICS_KEY = 'bettervillasis_search_analytics';
-  const RECENT_SEARCHES_KEY = 'bettervillasis_recent_searches';
+  const ANALYTICS_KEY = 'bettersantotomas_search_analytics';
+  const RECENT_SEARCHES_KEY = 'bettersantotomas_recent_searches';
   const MAX_RECENT_SEARCHES = 10;
   const MAX_ANALYTICS_ENTRIES = 100;
 
@@ -1308,7 +1308,7 @@
   }
 
   if (typeof window !== 'undefined') {
-    window.BetterVillasisSearch = {
+    window.BetterSantoTomasSearch = {
       searchServices,
       getSuggestions,
       getPopularSearches,

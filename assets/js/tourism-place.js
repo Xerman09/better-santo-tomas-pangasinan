@@ -1,6 +1,6 @@
 /**
- * BetterVillasis.org — Tourist Spot Detail Page
- * Loads a single verified Villasis destination from data/tourism.json
+ * BetterSantoTomas.org — Tourist Spot Detail Page
+ * Loads a single verified Santo Tomas destination from data/tourism.json
  * based on ?id=<place-id> and displays full overview, highlights, access guide,
  * Google Maps link, and related destinations in the same category.
  */
@@ -21,7 +21,7 @@
       `<div class="tour-detail-notfound">` +
         `<i class="bi bi-geo-alt" aria-hidden="true"></i>` +
         `<h1>Destination Not Found</h1>` +
-        `<p>We couldn't find the requested Villasis destination. Browse all verified spots in our Tourism Directory.</p>` +
+        `<p>We couldn't find the requested Santo Tomas destination. Browse all verified spots in our Tourism Directory.</p>` +
         `<a href="./" class="quiz-btn-cta"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Tourism Directory</a>` +
       `</div>`
     );
@@ -54,7 +54,7 @@
           title: place.categoryLabel
         };
 
-        document.title = `${place.name} | Villasis Tourism — BetterVillasis.org`;
+        document.title = `${place.name} | Santo Tomas Tourism — BetterSantoTomas.org`;
         if (crumbEl) crumbEl.textContent = place.name;
 
         const mediaHtml = place.image
@@ -138,13 +138,13 @@
                   `<h2><i class="bi bi-signpost-split" aria-hidden="true"></i> Visitor Guide</h2>` +
                   `<dl class="tour-visitor-dl">` +
                     `<dt>Location</dt>` +
-                    `<dd>${escapeHtml(place.barangay)}, Villasis, Pangasinan</dd>` +
+                    `<dd>${escapeHtml(place.barangay)}, Santo Tomas, Pangasinan</dd>` +
                     `<dt>Category</dt>` +
                     `<dd>${escapeHtml(place.categoryLabel)}</dd>` +
                     `<dt>Getting There</dt>` +
-                    `<dd>${escapeHtml(place.gettingThere || 'Accessible via MacArthur Highway and local Villasis roads.')}</dd>` +
+                    `<dd>${escapeHtml(place.gettingThere || 'Accessible via MacArthur Highway and local Santo Tomas roads.')}</dd>` +
                     `<dt>Reference Source</dt>` +
-                    `<dd>${escapeHtml(place.source || 'BetterVillasis Verified Municipal Directory')}</dd>` +
+                    `<dd>${escapeHtml(place.source || 'BetterSantoTomas Verified Municipal Directory')}</dd>` +
                   `</dl>` +
                   `<a href="${escapeHtml(place.mapsUrl)}" target="_blank" rel="noopener noreferrer" class="quiz-btn-cta tour-detail-maps-btn">` +
                     `<i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Open in Google Maps` +

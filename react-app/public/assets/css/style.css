@@ -1,4 +1,4 @@
-/* BetterVillasis - Complete Main Stylesheet */
+/* BetterSantoTomas - Complete Main Stylesheet */
 :root {
   --color-primary: #146c43;
   --color-primary-dark: #002170;
@@ -2560,7 +2560,7 @@ h6 {
 }
 
 .cost-badge::before {
-  content: 'Cost to the People of Villasis';
+  content: 'Cost to the People of Santo Tomas';
   font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -6399,7 +6399,7 @@ cklist with Icons - Proper Indentation */
   }
 }
 
-/* Villasis Quiz CTA */
+/* Santo Tomas Quiz CTA */
 .quiz-cta-section {
   background:
     radial-gradient(circle, rgba(0, 50, 160, 0.1) 1px, transparent 1px),

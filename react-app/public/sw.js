@@ -271,11 +271,11 @@ self.addEventListener('push', function (event) {
   if (!event.data) return;
   var data = event.data.json();
   event.waitUntil(
-    self.registration.showNotification(data.title || 'BetterVillasis', {
+    self.registration.showNotification(data.title || 'BetterSantoTomas', {
       body: data.body || '',
       icon: '/assets/images/logo/favicon.svg',
       badge: '/assets/images/logo/favicon.svg',
-      tag: data.tag || 'bettervillasis-notification',
+      tag: data.tag || 'bettersantotomas-notification',
       data: { url: data.url || '/' },
     })
   );

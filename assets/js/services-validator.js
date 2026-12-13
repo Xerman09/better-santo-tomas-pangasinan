@@ -1,5 +1,5 @@
 /**
- * BetterVillasis - Services Data Validator
+ * BetterSantoTomas - Services Data Validator
  * Validates the structure and content of services.json
  */
 

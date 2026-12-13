@@ -68,7 +68,7 @@
       icon: 'bi-cloud-lightning-rain-fill',
       label: 'Typhoon, Flood or Emergency Help',
       office: 'Santo Tomas MDRRMO · RHU · Pangasinan PDRRMO / PPO / BFP',
-      where: '24/7 Dispatch · Hall (075) 632-2152 · PNP (075) 632-7566 · BFP (075) 632-2105 · 911',
+      where: '24/7 Dispatch · Hall 0916-705-8480 (RHU) · PNP (075) 0998-598-5092 · BFP (075) 632-2105 · 911',
       summary:
         'Check official PAGASA wind & rainfall warnings, Pangasinan monsoon flood advisories, pack your 72-Hour Go-Bag, and dial verified Santo Tomas emergency & utility hotlines.',
       links: [

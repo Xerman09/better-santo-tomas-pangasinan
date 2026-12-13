@@ -1,14 +1,14 @@
 /**
- * BetterVillasis Live Weather & Typhoon Radar (Windy.com)
+ * BetterSantoTomas Live Weather & Typhoon Radar (Windy.com)
  * Supports:
  *   1. Dedicated Windy Radar panel on services/emergency-guide.html (#windy-radar-iframe)
  *   2. Street Map / Live Typhoon Radar switcher inside index.html (.map-card)
- * Centered on Villasis, Pangasinan (15.9015°N, 120.5883°E).
+ * Centered on Santo Tomas, Pangasinan (15.8792°N, 120.5883°E).
  */
 (function () {
   'use strict';
 
-  const LAT = 15.9015;
+  const LAT = 15.8792;
   const LON = 120.5883;
 
   function buildWindyUrl(overlay, zoom) {
@@ -70,8 +70,8 @@
       }
       if (attrText) {
         attrText.textContent = isWindy
-          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Villasis 15.9015°N, 120.5883°E'
-          : 'Villasis Municipal Hall, Pangasinan 2427';
+          ? 'Live Wind & Typhoon Radar (Windy / ECMWF) · Santo Tomas 15.8792°N, 120.5883°E'
+          : 'Santo Tomas Municipal Hall, Pangasinan 2426';
       }
       modeBtns.forEach((b) => {
         const on = b.getAttribute('data-wx-mode') === mode;

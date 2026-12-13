@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Cross-platform version bump script for BetterVillasis.
+ * Cross-platform version bump script for BetterSantoTomas.
  *
  * Usage:
  *   node scripts/bump-version.js patch   (default)

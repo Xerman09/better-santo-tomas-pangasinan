@@ -780,7 +780,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   8. Villasis at a Glance Stat Cards
+   8. Santo Tomas at a Glance Stat Cards
    -------------------------------------------------------------------------- */
 .home-stats-v2 {
   background: #f8fafc !important;
@@ -1249,22 +1249,22 @@
 }
 
 /* --------------------------------------------------------------------------
-   Section 1: About / Introduction (Villasis Split Layout)
+   Section 1: About / Introduction (Santo Tomas Split Layout)
    -------------------------------------------------------------------------- */
-.about-villasis-section {
+.about-santotomas-section {
   padding: 56px 0;
   background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
   border-bottom: 1px solid #e2e8f0;
 }
 
-.about-villasis-grid {
+.about-santotomas-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: 40px;
   align-items: center;
 }
 
-.about-villasis-eyebrow {
+.about-santotomas-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -1279,7 +1279,7 @@
   margin-bottom: 14px;
 }
 
-.about-villasis-content h2 {
+.about-santotomas-content h2 {
   font-size: clamp(1.625rem, 2.5vw, 2.125rem);
   font-weight: 800;
   color: #0f172a;
@@ -1287,14 +1287,14 @@
   margin-bottom: 16px;
 }
 
-.about-villasis-content p {
+.about-santotomas-content p {
   font-size: 1.025rem;
   line-height: 1.7;
   color: #475569;
   margin: 0;
 }
 
-.about-villasis-highlights {
+.about-santotomas-highlights {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 14px;
@@ -1402,18 +1402,18 @@
 }
 
 @media (max-width: 960px) {
-  .about-villasis-grid {
+  .about-santotomas-grid {
     grid-template-columns: 1fr;
     gap: 28px;
   }
 }
 
 @media (max-width: 520px) {
-  .about-villasis-section {
+  .about-santotomas-section {
     padding: 36px 0;
   }
 
-  .about-villasis-highlights {
+  .about-santotomas-highlights {
     grid-template-columns: 1fr;
   }
 
@@ -2271,7 +2271,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Section 5: Government Leadership (Villasis Officials)
+   Section 5: Government Leadership (Santo Tomas Officials)
    -------------------------------------------------------------------------- */
 .leadership-header {
   display: flex;
@@ -2653,7 +2653,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Government Directory Department Cards (Villasis Offices)
+   Government Directory Department Cards (Santo Tomas Offices)
    -------------------------------------------------------------------------- */
 .dept-card-head-person {
   display: inline-flex;
@@ -3039,7 +3039,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   37 Barangays Directory Grid (Villasis, Pangasinan)
+   37 Barangays Directory Grid (Santo Tomas, Pangasinan)
    -------------------------------------------------------------------------- */
 .brgy-controls-bar {
   display: flex;
@@ -3570,7 +3570,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Hero Villasis Architectural Landmark Backdrop
+   Hero Santo Tomas Architectural Landmark Backdrop
    -------------------------------------------------------------------------- */
 .home-hero-v2 {
   position: relative;
@@ -3600,7 +3600,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Mayors Historical Timeline (Brief History of Villasis)
+   Mayors Historical Timeline (Brief History of Santo Tomas)
    -------------------------------------------------------------------------- */
 .mayors-timeline-block {
   margin-top: 44px;
@@ -3768,7 +3768,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Villasis Landmarks & Points of Interest Section
+   Santo Tomas Landmarks & Points of Interest Section
    -------------------------------------------------------------------------- */
 .landmarks-section {
   background: #f8fafc;
@@ -5807,7 +5807,7 @@
 }
 
 /* ==========================================================================
-   Villasis Typhoon, Flood & Emergency Preparedness Hub (services/emergency-guide.html)
+   Santo Tomas Typhoon, Flood & Emergency Preparedness Hub (services/emergency-guide.html)
    ========================================================================== */
 .emg-corridor-banner {
   display: flex;
@@ -6237,7 +6237,7 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 /* ==========================================================================
-   Villasis "What Do I Need?" Service Finder Wizard (services/index.html)
+   Santo Tomas "What Do I Need?" Service Finder Wizard (services/index.html)
    ========================================================================== */
 .wiz-box {
   background: #ffffff;
@@ -6367,7 +6367,7 @@ html.a11y-high-contrast *:focus-visible {
 }
 
 /* ==========================================================================
-   Municipal Geospatial Directory ("Explore Villasis, Pangasinan")
+   Municipal Geospatial Directory ("Explore Santo Tomas, Pangasinan")
    ========================================================================== */
 .gis-section {
   background: #f8fafc;
@@ -7716,7 +7716,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   About Villasis Page (about/index.html)
+   About Santo Tomas Page (about/index.html)
    ========================================================================== */
 .about-kpi-grid {
   display: grid;
@@ -8177,7 +8177,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Top-of-Site Collapsible Villasis Civic Advisory Banner (#villasis-advisory-banner)
+   Top-of-Site Collapsible Santo Tomas Civic Advisory Banner (#santotomas-advisory-banner)
    ========================================================================== */
 .adv-banner {
   background: #ea580c;
@@ -8346,7 +8346,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Google News Villasis Headlines Grid (#villasis-news-section)
+   Google News Santo Tomas Headlines Grid (#santotomas-news-section)
    ========================================================================== */
 .gnews-section {
   background: #ffffff;
@@ -8454,7 +8454,7 @@ body.gis-fs-lock {
 }
 
 /* ==========================================================================
-   Built by Volunteers Banner ("Cost to the people of Villasis: ₱0")
+   Built by Volunteers Banner ("Cost to the people of Santo Tomas: ₱0")
    ========================================================================== */
 .vol-zero-section {
   background: #ffffff;
@@ -8916,7 +8916,7 @@ body.gis-fs-lock {
 }
 
 /* ============================================================================
-   VILLASIS HERITAGE QUIZ & CTA BUTTON
+   SANTO TOMAS HERITAGE QUIZ & CTA BUTTON
    ============================================================================ */
 .quiz-btn-cta {
   display: inline-flex;

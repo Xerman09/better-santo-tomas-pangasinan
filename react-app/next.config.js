@@ -30,7 +30,7 @@ const nextConfig = {
 
   // Environment variables
   env: {
-    SITE_URL: process.env.SITE_URL || 'https://bettervillasis.org',
+    SITE_URL: process.env.SITE_URL || 'https://bettersantotomas.org',
   },
 };
 

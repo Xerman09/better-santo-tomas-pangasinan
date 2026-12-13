@@ -1,5 +1,5 @@
 /**
- * BetterVillasis - Validation Utilities
+ * BetterSantoTomas - Validation Utilities
  * Utility functions for validating service pages, links, and data
  */
 

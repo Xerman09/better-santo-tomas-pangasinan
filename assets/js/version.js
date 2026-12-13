@@ -1,4 +1,4 @@
-// Version loader for BetterVillasis
+// Version loader for BetterSantoTomas
 // Dynamically updates version display across all pages
 
 (function () {
@@ -15,7 +15,7 @@
       updateVersionDisplay(data.version);
 
       // Store in window for programmatic access
-      window.BETTERVILLASIS_VERSION = data;
+      window.BETTERSANTOTOMAS_VERSION = data;
     } catch (error) {
       console.warn('Could not load version:', error.message);
     }

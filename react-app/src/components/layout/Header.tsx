@@ -123,8 +123,8 @@ export default function Header() {
         <div className="logo-container">
           <Link href="/">
             <img
-              src="/assets/images/logo/better-solano-logo.svg"
-              alt="Better Rosales Logo"
+              src="/assets/images/logo/better-santotomas-logo.svg"
+              alt="Better Santo Tomas Logo"
               className="logo-img"
             />
           </Link>

@@ -1,6 +1,6 @@
 # LGU Synchronization Protocol
 
-**LGU Name:** Municipality of Villasis, Pangasinan
+**LGU Name:** Municipality of Santo Tomas, Pangasinan
 **Last Sync Date:** 2026-02-03
 
 ## Roles & Responsibilities
@@ -29,12 +29,12 @@ The following hotlines must be verified monthly against official LGU records:
 
 | Service                 | Number         | Source                    |
 | ----------------------- | -------------- | ------------------------- |
-| Police (PNP)            | 0927 400 8033  | LGU Villasis Municipal Hall |
-| MSWDO                   | 0916 284 0885  | LGU Villasis Municipal Hall |
-| Fire (BFP)              | 0936 062 0305  | LGU Villasis Municipal Hall |
-| DILG                    | 0906 188 086   | LGU Villasis Municipal Hall |
-| MDRRMO                  | 0926 383 3744  | LGU Villasis Municipal Hall |
-| R2TMC                   | 0906 819 5569  | LGU Villasis Municipal Hall |
+| Police (PNP)            | 0927 400 8033  | LGU Santo Tomas Municipal Hall |
+| MSWDO                   | 0916 284 0885  | LGU Santo Tomas Municipal Hall |
+| Fire (BFP)              | 0936 062 0305  | LGU Santo Tomas Municipal Hall |
+| DILG                    | 0906 188 086   | LGU Santo Tomas Municipal Hall |
+| MDRRMO                  | 0926 383 3744  | LGU Santo Tomas Municipal Hall |
+| R2TMC                   | 0906 819 5569  | LGU Santo Tomas Municipal Hall |
 | Municipal Hall Landline | (075) 805-3581 | Official records          |
 
 **Last Verified:** [DATE]
@@ -45,7 +45,7 @@ The following hotlines must be verified monthly against official LGU records:
 
 ### Officials Directory
 
-- **Source:** LGU Villasis Human Resources / Election results
+- **Source:** LGU Santo Tomas Human Resources / Election results
 - **Frequency:** After every election cycle, or when appointments change
 - **File to update:** `data/officials.json`
 - **Approver:** Information Officer

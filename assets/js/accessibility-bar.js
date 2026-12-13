@@ -1,12 +1,12 @@
 /**
- * BetterVillasis Site-Wide Accessibility Toolbar
+ * BetterSantoTomas Site-Wide Accessibility Toolbar
  * Provides persistent Text Size scaling (A- / A / A+ / A++) and High-Contrast Mode
  * across all portal pages for senior citizens and low-vision residents.
  */
 (function () {
   'use strict';
 
-  const STORAGE_KEY = 'bettervillasis_a11y_v1';
+  const STORAGE_KEY = 'bettersantotomas_a11y_v1';
   const SCALES = [
     { id: 'sm', label: 'A−', pct: 94 },
     { id: 'md', label: 'A', pct: 100 },

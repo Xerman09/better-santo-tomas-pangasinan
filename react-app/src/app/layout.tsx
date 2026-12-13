@@ -12,20 +12,20 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: { default: 'BetterRosales.org | Official Portal', template: '%s | BetterRosales.org' },
-  description: 'BetterRosales.org - Your digital gateway to LGU Rosales services.',
-  keywords: ['BetterRosales', 'Rosales Pangasinan', 'LGU Rosales', 'municipal services'],
+  title: { default: 'BetterSantoTomas.org | Official Portal', template: '%s | BetterSantoTomas.org' },
+  description: 'BetterSantoTomas.org - Your digital gateway to LGU Santo Tomas services.',
+  keywords: ['BetterSantoTomas', 'Santo Tomas Pangasinan', 'LGU Santo Tomas', 'municipal services'],
   authors: [{ name: 'Ramon Logan Jr.' }],
   openGraph: {
     type: 'website',
     locale: 'en_PH',
-    url: 'https://betterrosales.org/',
-    siteName: 'BetterRosales.org',
-    title: 'BetterRosales.org | Official Portal',
-    description: 'Empowering the people of Rosales with transparent access to services.',
+    url: 'https://bettersantotomas.org/',
+    siteName: 'BetterSantoTomas.org',
+    title: 'BetterSantoTomas.org | Official Portal',
+    description: 'Empowering the people of Santo Tomas with transparent access to services.',
     images: [
       {
-        url: 'https://betterrosales.org/assets/images/banners/opengraph.png',
+        url: 'https://bettersantotomas.org/assets/images/banners/opengraph.png',
         width: 1200,
         height: 630,
       },
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'BetterRosales',
+    title: 'BetterSantoTomas',
   },
 };
 

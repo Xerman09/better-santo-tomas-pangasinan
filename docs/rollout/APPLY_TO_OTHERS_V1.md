@@ -1,6 +1,6 @@
 # Apply to Others — v1 Feature & Rollout Playbook
 
-Reusable **v1** civic portal improvements first built and verified on **BetterVillasis.org** (`Municipality of Villasis, Pangasinan`) and ready to replicate across other **BetterLGU Pangasinan** portals (e.g., BetterRosales, BetterUrdaneta, etc.).
+Reusable **v1** civic portal improvements first built and verified on **BetterSantoTomas.org** (`Municipality of Santo Tomas, Pangasinan`) and ready to replicate across other **BetterLGU Pangasinan** portals (e.g., BetterSantoTomas, BetterUrdaneta, etc.).
 
 ---
 

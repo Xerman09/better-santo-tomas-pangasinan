@@ -200,7 +200,7 @@
             cat: 'ordinances',
             title: num || title,
             sub: title.slice(0, 110),
-            keywords: `executive order mayor abrenica ${eo.issuedDate || ''}`,
+            keywords: `executive order mayor Villar ${eo.issuedDate || ''}`,
             url: 'legislative/#executive-orders',
           });
         });

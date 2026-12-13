@@ -1,6 +1,6 @@
 /**
- * BetterVillasis Google News Headlines Grid
- * Renders verified Villasis, Pangasinan news headlines from data/news-headlines.json
+ * BetterSantoTomas Google News Headlines Grid
+ * Renders verified Santo Tomas, Pangasinan news headlines from data/news-headlines.json
  * with source badges, dates, and external links (safe textContent DOM creation).
  */
 (function () {
@@ -57,7 +57,7 @@
         grid.appendChild(card);
       });
     } catch {
-      grid.textContent = 'Unable to load Villasis news headlines right now.';
+      grid.textContent = 'Unable to load Santo Tomas news headlines right now.';
     }
   }
 

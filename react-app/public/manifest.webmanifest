@@ -1,7 +1,7 @@
 {
-  "name": "BetterVillasis.org - LGU Villasis Portal",
-  "short_name": "BetterVillasis",
-  "description": "Access government services, emergency hotlines, and transparency data for Villasis, Pangasinan.",
+  "name": "BetterSantoTomas.org - LGU Santo Tomas Portal",
+  "short_name": "BetterSantoTomas",
+  "description": "Access government services, emergency hotlines, and transparency data for Santo Tomas, Pangasinan.",
   "start_url": "/?source=pwa",
   "scope": "/",
   "display": "standalone",

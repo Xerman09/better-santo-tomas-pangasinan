@@ -185,7 +185,7 @@ for (const fullPath of walk(ROOT).sort()) {
   // Rewrite <head> origin references (bettersantotomas.org or previous vercel origin -> TARGET_ORIGIN)
   html = html.replace(/<head>([\s\S]*?)<\/head>/i, (headBlock) => {
     let h = headBlock.replace(
-      /https:\/\/(?:bettervillasis\.org|bettervillasis\.vercel\.app)/g,
+      /https:\/\/(?:bettersantotomas\.org|bettersantotomas\.vercel\.app)/g,
       TARGET_ORIGIN
     );
 

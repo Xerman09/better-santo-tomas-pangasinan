@@ -23,14 +23,14 @@ export default function Footer() {
         <div className="footer-main-new">
           <div className="footer-brand">
             <img
-              src="/assets/images/logo/better-solano-logo-white.svg"
-              alt="Better Rosales logo"
+              src="/assets/images/logo/better-santotomas-logo-white.svg"
+              alt="Better Santo Tomas logo"
               className="footer-logo"
             />
             <p className="footer-tagline">{t('footer-tagline')}</p>
             <div className="footer-social-new">
               <a
-                href="https://www.facebook.com/betterrosales.org"
+                href="https://www.facebook.com/bettersantotomas.org"
                 className="footer-social-btn"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -39,7 +39,7 @@ export default function Footer() {
                 <i className="bi bi-facebook"></i>
               </a>
               <a
-                href="https://www.linkedin.com/company/betterrosales/"
+                href="https://www.linkedin.com/company/bettersantotomas/"
                 className="footer-social-btn"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -62,8 +62,8 @@ export default function Footer() {
             <h4>{t('footer-quick-links')}</h4>
             <ul className="footer-links-new">
               <li>
-                <a href="https://quiz.betterrosales.org/" target="_blank" rel="noopener noreferrer">
-                  {t('footer-solano-quiz')}
+                <a href="https://quiz.bettersantotomas.org/" target="_blank" rel="noopener noreferrer">
+                  {t('footer-santotomas-quiz')}
                 </a>
               </li>
               <li>
@@ -71,7 +71,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://rosales.gov.ph/wp-content/uploads/2025/10/As-of-October-21-2025-2.pdf"
+                  href="https://santotomas-pangasinan.com/wp-content/uploads/2025/10/As-of-October-21-2025-2.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -106,7 +106,7 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="https://rosales.gov.ph/" target="_blank" rel="noopener noreferrer">
+                <a href="https://santotomas-pangasinan.com/" target="_blank" rel="noopener noreferrer">
                   {t('footer-lgu-portal')}
                 </a>
               </li>
@@ -121,7 +121,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.facebook.com/OfficialLguRosalesFanpage/"
+                  href="https://www.facebook.com/OfficialLguSanto TomasFanpage/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
@@ -144,15 +144,15 @@ export default function Footer() {
             <div
               className="footer-cost"
               role="status"
-              aria-label="Cost to the People of Rosales: Zero Pesos"
+              aria-label="Cost to the People of Santo Tomas: Zero Pesos"
             >
               {t('footer-cost')} <span className="footer-cost-value">₱0</span>
             </div>
-            <a href="mailto:volunteer@betterrosales.org" className="footer-contribute">
+            <a href="mailto:volunteer@bettersantotomas.org" className="footer-contribute">
               <i className="bi bi-envelope-heart"></i> {t('footer-volunteer')}
             </a>
             <a
-              href="https://github.com/Xerman09/betterrosales"
+              href="https://github.com/Xerman09/bettersantotomas"
               className="footer-contribute"
               target="_blank"
               rel="noopener noreferrer"

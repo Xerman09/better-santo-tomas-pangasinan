@@ -1,6 +1,6 @@
 /**
  * Transparency Page - Charts & Animations
- * BetterVillasis Portal
+ * BetterSantoTomas Portal
  */
 
 // Brand colors

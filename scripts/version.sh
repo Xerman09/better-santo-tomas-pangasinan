@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Version Management Script for BetterVillasis
+# Version Management Script for BetterSantoTomas
 # Delegates to the cross-platform Node.js script which handles:
 #   - version.json (master source of truth)
 #   - package.json sync

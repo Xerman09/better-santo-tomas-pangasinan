@@ -1,7 +1,7 @@
 /**
- * BetterVillasis.org — Tourism Directory
+ * BetterSantoTomas.org — Tourism Directory
  * Renders the 6-category Browse by Category grid and filterable 3-column
- * Villasis, Pangasinan places & landmarks directory from data/tourism.json.
+ * Santo Tomas, Pangasinan places & landmarks directory from data/tourism.json.
  */
 (function () {
   'use strict';
@@ -79,12 +79,12 @@
     function renderPlaces() {
       const catMeta = data.categories.find((c) => c.id === activeCategory);
       if (activeHeading) {
-        activeHeading.textContent = catMeta ? catMeta.title : 'All Places in Villasis';
+        activeHeading.textContent = catMeta ? catMeta.title : 'All Places in Santo Tomas';
       }
       if (activeSub) {
         activeSub.textContent = catMeta
           ? catMeta.subtitle
-          : 'Verified resorts, dining spots, lodging, heritage landmarks, retail hubs, and recreation in Villasis, Pangasinan.';
+          : 'Verified resorts, dining spots, lodging, heritage landmarks, retail hubs, and recreation in Santo Tomas, Pangasinan.';
       }
 
       const q = query.trim().toLowerCase();
@@ -104,7 +104,7 @@
         placesGrid.innerHTML = (
           `<div class="tour-empty-state">` +
             `<i class="bi bi-compass" aria-hidden="true"></i>` +
-            `<p>No matching Villasis spots found. Try clearing your filter or search query.</p>` +
+            `<p>No matching Santo Tomas spots found. Try clearing your filter or search query.</p>` +
           `</div>`
         );
         return;
@@ -170,7 +170,7 @@
         syncState();
       })
       .catch(() => {
-        placesGrid.innerHTML = '<div class="tour-empty-state"><p>Unable to load Villasis tourism directory right now.</p></div>';
+        placesGrid.innerHTML = '<div class="tour-empty-state"><p>Unable to load Santo Tomas tourism directory right now.</p></div>';
       });
   }
 

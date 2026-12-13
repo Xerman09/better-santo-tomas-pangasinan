@@ -100,8 +100,11 @@
   }
 
   .main-nav.active {
-    max-height: 80vh;
+    max-height: calc(100dvh - var(--site-header-h, 76px));
     overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 16px;
     opacity: 1;
     visibility: visible;
     transition:

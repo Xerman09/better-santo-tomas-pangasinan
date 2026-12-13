@@ -4554,18 +4554,20 @@
   align-items: center;
   gap: 6px;
   padding: 6px 12px;
-  background: #f8fafc;
+  background: #f1f5f9;
   border: 1px solid #e2e8f0;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 0.8125rem;
   font-weight: 500;
+  line-height: 1.35;
   color: #1e293b;
   font-variant-numeric: tabular-nums;
 }
 
 .about-fact-pill i {
-  color: #146c43;
+  color: #157347;
   font-size: 0.85rem;
+  flex-shrink: 0;
 }
 
 .about-stats-link {

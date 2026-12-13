@@ -1,10 +1,10 @@
 /**
- * BetterVillasis Pull Request Quality & Security Gate
+ * BetterSantoTomas Pull Request Quality & Security Gate
  * Fast, zero-dependency verification run on every Pull Request before merge:
  *   1. Validates JSON syntax across data/, vercel.json, and package.json
  *   2. Validates JS syntax (node --check) across sw.js, assets/js/*.js, and scripts/*.js
  *   3. Scans HTML/JS/JSON for accidental secret tokens and unsafe target="_blank" links
- *   4. Verifies CNAME integrity (bettervillasis.org)
+ *   4. Verifies CNAME integrity (bettersantotomas.org)
  */
 'use strict';
 
@@ -99,12 +99,12 @@ for (const file of scanFiles) {
   }
 }
 
-// 4. Verify CNAME points to bettervillasis.org
+// 4. Verify CNAME points to bettersantotomas.org
 const cnamePath = path.join(ROOT, 'CNAME');
 if (fs.existsSync(cnamePath)) {
   const cname = fs.readFileSync(cnamePath, 'utf8').trim();
-  if (cname !== 'bettervillasis.org') {
-    errors.push(`Unexpected CNAME value "${cname}" (expected "bettervillasis.org")`);
+  if (cname !== 'bettersantotomas.org') {
+    errors.push(`Unexpected CNAME value "${cname}" (expected "bettersantotomas.org")`);
   }
 }
 

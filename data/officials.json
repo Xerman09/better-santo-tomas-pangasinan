@@ -1,13 +1,17 @@
 {
+  "municipality": "Municipality of Santo Tomas, Pangasinan",
+  "term": "2025–2028",
+  "source": "COMELEC May 12, 2025 National and Local Elections",
   "mayor": {
-    "name": "Hon. Libradita \"Dita\" G. Abrenica",
+    "name": "Hon. Dickerson D. Villar",
     "title": "Municipal Mayor",
-    "image": "assets/images/officials/mayor-libradita-abrenica.png"
+    "votes": "4,580 votes (46.05%)",
+    "image": "assets/images/officials/mayor-dickerson-villar.svg"
   },
   "vice_mayor": {
-    "name": "Hon. Cheryll Z. Tan",
-    "title": "Municipal Vice Mayor",
-    "image": "assets/images/officials/vice-mayor-cheryll-tan.jpg"
+    "name": "Hon. Timoteo \"Dick\" S. Villar III",
+    "title": "Municipal Vice Mayor · Presiding Officer, SB",
+    "image": "assets/images/officials/vice-mayor-timoteo-villar-iii.svg"
   },
   "representative": {
     "name": "Hon. Ramon N. Guico Jr.",
@@ -16,53 +20,73 @@
   },
   "councilors": [
     {
-      "name": "Hon. Paz S. Rafanan",
+      "name": "Hon. Jonathan Q. Castañaga",
       "title": "SB Member · Seat 01",
-      "image": "assets/images/officials/sb-paz-rafanan.svg"
+      "group": "regular",
+      "meta": "4,603 votes (Rank 1) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-jonathan-castanaga.svg"
     },
     {
-      "name": "Hon. Nicumar Leo \"Nico\" D. Blanco",
+      "name": "Hon. Jenny T. Toquero",
       "title": "SB Member · Seat 02",
-      "image": "assets/images/officials/sb-nicumar-blanco.svg"
+      "group": "regular",
+      "meta": "4,447 votes (Rank 2) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-jenny-toquero.svg"
     },
     {
-      "name": "Hon. Domingo R. Rafanan",
+      "name": "Hon. Ely A. Ramos",
       "title": "SB Member · Seat 03",
-      "image": "assets/images/officials/sb-domingo-rafanan.svg"
+      "group": "regular",
+      "meta": "4,324 votes (Rank 3) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-ely-ramos.svg"
     },
     {
-      "name": "Hon. Nydia V. Cacapit",
+      "name": "Hon. Heidiliz S. Ordoño",
       "title": "SB Member · Seat 04",
-      "image": "assets/images/officials/sb-nydia-cacapit.svg"
+      "group": "regular",
+      "meta": "4,252 votes (Rank 4) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-heidiliz-ordono.svg"
     },
     {
-      "name": "Hon. Judith M. Morden",
+      "name": "Hon. Winifred \"Gwin\" C. Pescador",
       "title": "SB Member · Seat 05",
-      "image": "assets/images/officials/sb-judith-morden.svg"
+      "group": "regular",
+      "meta": "4,212 votes (Rank 5) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-winifred-pescador.svg"
     },
     {
-      "name": "Hon. Chrisanto Asenafe \"Chris\" D. Balila",
+      "name": "Hon. Robert L. Bravo",
       "title": "SB Member · Seat 06",
-      "image": "assets/images/officials/sb-chrisanto-balila.svg"
+      "group": "regular",
+      "meta": "4,179 votes (Rank 6) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-robert-bravo.svg"
     },
     {
-      "name": "Hon. Rolando \"Rolly\" B. Morden",
+      "name": "Hon. Benigno G. Pasig Jr.",
       "title": "SB Member · Seat 07",
-      "image": "assets/images/officials/sb-rolando-morden.svg"
+      "group": "regular",
+      "meta": "3,992 votes (Rank 7) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-benigno-pasig-jr.svg"
     },
     {
-      "name": "Hon. Jamille R. Sison",
+      "name": "Hon. Mary Jane \"Mae\" V. Saavedra",
       "title": "SB Member · Seat 08",
-      "image": "assets/images/officials/sb-jamille-sison.svg"
+      "group": "regular",
+      "meta": "3,823 votes (Rank 8) · COMELEC May 12, 2025",
+      "image": "assets/images/officials/sb-mary-jane-saavedra.svg"
     },
     {
       "name": "ABC President (Ex-Officio)",
-      "title": "Liga ng mga Barangay · Seat 09",
+      "title": "SB Member · Seat 09",
+      "group": "exofficio",
+      "meta": "Incumbent verified via DILG MLGOO Santo Tomas",
       "image": "assets/images/officials/sb-abc-president.svg"
     },
     {
       "name": "SK Federation President (Ex-Officio)",
-      "title": "Sangguniang Kabataan · Seat 10",
+      "title": "SB Member · Seat 10",
+      "group": "exofficio",
+      "meta": "Incumbent verified via DILG MLGOO Santo Tomas",
       "image": "assets/images/officials/sb-sk-president.svg"
     }
   ]

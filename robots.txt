@@ -1,5 +1,5 @@
-# BetterVillasis — Robots.txt
-# Citizen-first civic portal for LGU Villasis, Pangasinan
+# BetterSantoTomas — Robots.txt
+# Citizen-first civic portal for LGU Santo Tomas, Pangasinan
 
 User-agent: *
 Allow: /
@@ -9,4 +9,4 @@ Disallow: /403.html
 Disallow: /404.html
 Disallow: /500.html
 
-Sitemap: https://bettervillasis.vercel.app/sitemap.xml
+Sitemap: https://bettersantotomas.org/sitemap.xml

@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /**
- * Synchronizes the canonical production origin, LGU Villasis keyword-targeted
+ * Synchronizes the canonical production origin, LGU Santo Tomas keyword-targeted
  * titles/descriptions, Open Graph/Twitter URLs, Schema.org JSON-LD, robots.txt,
  * and sitemap.xml across all HTML pages.
  *
  * Usage:
- *   node scripts/sync-seo-domain.js [https://bettervillasis.org]
+ *   node scripts/sync-seo-domain.js [https://bettersantotomas.org]
  */
 
 const fs = require('fs');
@@ -13,7 +13,7 @@ const path = require('path');
 const { execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
-const TARGET_ORIGIN = (process.argv[2] || 'https://bettervillasis.org').replace(/\/+$/, '');
+const TARGET_ORIGIN = (process.argv[2] || 'https://bettersantotomas.org').replace(/\/+$/, '');
 const OG_IMAGE = `${TARGET_ORIGIN}/assets/images/banners/opengraph.png`;
 
 const NON_INDEXABLE = new Set([
@@ -26,64 +26,64 @@ const NON_INDEXABLE = new Set([
 
 const HIGH_INTENT_META = {
   'index.html': {
-    title: 'LGU Villasis, Pangasinan — Services & Portal | BetterVillasis',
+    title: 'BetterSantoTomas | Civic Portal of Santo Tomas, Pangasinan',
     description:
-      'LGU Villasis, Pangasinan civic portal—access 50+ municipal services, 21 barangays, ordinances, FY 2026 budget transparency, and 24/7 emergency hotlines.',
+      'Official-source civic portal for Santo Tomas, Pangasinan—municipal services, 10 barangays, ordinances, budget transparency, and 24/7 emergency hotlines.',
   },
   'services/index.html': {
-    title: 'LGU Villasis Services Directory | BetterVillasis',
+    title: 'LGU Santo Tomas Services Directory | BetterSantoTomas',
     description:
-      'Search 50+ LGU Villasis municipal services in Pangasinan—birth, marriage, and death certificates, business permits, real property tax, and MSWDO programs.',
+      'Search 50+ LGU Santo Tomas municipal services in Pangasinan—birth, marriage, and death certificates, business permits, real property tax, and MSWDO programs.',
   },
   'government/index.html': {
-    title: 'LGU Villasis Officials & 21 Barangays | BetterVillasis',
+    title: 'LGU Santo Tomas Officials & 10 Barangays | BetterSantoTomas',
     description:
-      'LGU Villasis, Pangasinan government directory: Mayor Libradita G. Abrenica, Vice Mayor Cheryll Z. Tan, Sangguniang Bayan, department heads, and 21 barangays.',
+      'LGU Santo Tomas, Pangasinan government directory: Mayor Dickerson D. Villar, Vice Mayor Timoteo S. Villar III, Sangguniang Bayan, department heads, and 10 barangays.',
   },
   'government/officials.html': {
-    title: 'Elected Officials — LGU Villasis | BetterVillasis',
+    title: 'Elected Officials — LGU Santo Tomas | BetterSantoTomas',
     description:
-      'Meet the elected officials of LGU Villasis, Pangasinan, led by Mayor Libradita G. Abrenica, Vice Mayor Cheryll Z. Tan, and the Sangguniang Bayan council.',
+      'Meet the elected officials of LGU Santo Tomas, Pangasinan, led by Mayor Dickerson D. Villar, Vice Mayor Timoteo S. Villar III, and the Sangguniang Bayan council.',
   },
   'budget/index.html': {
-    title: 'LGU Villasis Budget & Transparency | BetterVillasis',
+    title: 'LGU Santo Tomas Budget & Transparency | BetterSantoTomas',
     description:
-      'Explore LGU Villasis FY 2026 municipal budget appropriations, statutory funds, COA audit disclosures, and DPWH infrastructure records in Pangasinan.',
+      'Explore LGU Santo Tomas FY 2026 municipal budget appropriations, statutory funds, COA audit disclosures, and DPWH infrastructure records in Pangasinan.',
   },
   'legislative/index.html': {
-    title: 'LGU Villasis Ordinances & Resolutions | BetterVillasis',
+    title: 'LGU Santo Tomas Ordinances & Resolutions | BetterSantoTomas',
     description:
-      'Browse municipal ordinances, Sangguniang Bayan resolutions, and legislative records enacted by LGU Villasis, Pangasinan (2023–2026).',
+      'Browse municipal ordinances, Sangguniang Bayan resolutions, and legislative records enacted by LGU Santo Tomas, Pangasinan (2024–2026).',
   },
   'legislative/ordinance-framework.html': {
-    title: 'Municipal Ordinances — LGU Villasis | BetterVillasis',
+    title: 'Municipal Ordinances — LGU Santo Tomas | BetterSantoTomas',
     description:
-      'Search verified Municipal Ordinances enacted by the Sangguniang Bayan of LGU Villasis, Pangasinan from 2023 to 2026.',
+      'Search verified Municipal Ordinances enacted by the Sangguniang Bayan of LGU Santo Tomas, Pangasinan from 2024–2026.',
   },
   'legislative/resolution-framework.html': {
-    title: 'SB Resolutions — LGU Villasis | BetterVillasis',
+    title: 'SB Resolutions — LGU Santo Tomas | BetterSantoTomas',
     description:
-      'Review Sangguniang Bayan resolutions of LGU Villasis, Pangasinan, including annual investment plan approvals and municipal council measures.',
+      'Review Sangguniang Bayan resolutions of LGU Santo Tomas, Pangasinan, including annual investment plan approvals and municipal council measures.',
   },
   'statistics/index.html': {
-    title: 'Villasis, Pangasinan Statistics & Data | BetterVillasis',
+    title: 'Santo Tomas, Pangasinan Statistics & Data | BetterSantoTomas',
     description:
-      'Verified LGU Villasis, Pangasinan statistics: 65,086 residents (PSA 2024), 21 barangays, 75.83 km² land area, 1st Class income, and DTI CMCI data.',
+      'Verified LGU Santo Tomas, Pangasinan statistics: 14,894 residents (PSA 2024 POPCEN), 10 barangays, 12.99 km² land area, 4th Class income, and DTI CMCI data.',
   },
   'news/index.html': {
-    title: 'LGU Villasis News & Announcements | BetterVillasis',
+    title: 'LGU Santo Tomas News & Announcements | BetterSantoTomas',
     description:
-      'Latest municipal advisories, public announcements, community updates, and official social feeds for LGU Villasis, Pangasinan.',
+      'Latest municipal advisories, public announcements, community updates, and official social feeds for LGU Santo Tomas, Pangasinan.',
   },
   'contact/index.html': {
-    title: 'LGU Villasis Contact & Hotlines | BetterVillasis',
+    title: 'LGU Santo Tomas Contact & Hotlines | BetterSantoTomas',
     description:
-      'Contact LGU Villasis Municipal Hall at (075) 632-2152. Access 24/7 emergency hotlines for Police, BFP Fire, MDRRMO, RHU, office hours, and feedback.',
+      'Contact LGU Santo Tomas Municipal Hall at 0916-705-8480 (RHU). Access 24/7 emergency hotlines for Police, BFP Fire, MDRRMO, RHU, office hours, and feedback.',
   },
   'faq/index.html': {
-    title: 'LGU Villasis Services FAQ | BetterVillasis',
+    title: 'LGU Santo Tomas Services FAQ | BetterSantoTomas',
     description:
-      'Frequently asked questions on LGU Villasis municipal hall hours, civil registry certificates, business permits, property tax, and senior citizen IDs.',
+      'Frequently asked questions on LGU Santo Tomas municipal hall hours, civil registry certificates, business permits, property tax, and senior citizen IDs.',
   },
 };
 
@@ -179,10 +179,10 @@ for (const fullPath of walk(ROOT).sort()) {
   // Ensure accessible aria-label on logo-container link so link crawlers/auditors see zero unnamed links
   html = html.replace(
     /(<div class="logo-container">\s*<a\s+href="[^"]+")(\s*>)/g,
-    '$1 aria-label="BetterVillasis — LGU Villasis Civic Portal Home"$2'
+    '$1 aria-label="BetterSantoTomas — LGU Santo Tomas Civic Portal Home"$2'
   );
 
-  // Rewrite <head> origin references (bettervillasis.org or previous vercel origin -> TARGET_ORIGIN)
+  // Rewrite <head> origin references (bettersantotomas.org or previous vercel origin -> TARGET_ORIGIN)
   html = html.replace(/<head>([\s\S]*?)<\/head>/i, (headBlock) => {
     let h = headBlock.replace(
       /https:\/\/(?:bettervillasis\.org|bettervillasis\.vercel\.app)/g,
@@ -191,7 +191,7 @@ for (const fullPath of walk(ROOT).sort()) {
 
     const ov = HIGH_INTENT_META[rel];
     if (ov) {
-      const ogAlt = `${ov.title.replace(/\s*\|\s*BetterVillasis(?:\.org)?$/i, '')} — BetterVillasis`;
+      const ogAlt = `${ov.title.replace(/\s*\|\s*BetterSantoTomas(?:\.org)?$/i, '')} — BetterSantoTomas`;
       h = h
         .replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeAttr(ov.title)}</title>`)
         .replace(
@@ -233,11 +233,11 @@ for (const fullPath of walk(ROOT).sort()) {
             for (const node of obj['@graph'] || []) {
               if (node['@type'] === 'GovernmentOrganization' && node['@id']?.endsWith('#organization')) {
                 node.alternateName = [
-                  'LGU Villasis',
-                  'Villasis LGU',
-                  'Municipality of Villasis',
-                  'Bayan ng Villasis',
-                  'Villasis Municipal Hall',
+                  'LGU Santo Tomas',
+                  'Santo Tomas LGU',
+                  'Municipality of Santo Tomas',
+                  'Bayan ng Santo Tomas',
+                  'Santo Tomas Municipal Hall',
                 ];
                 node.image = OG_IMAGE;
               }
@@ -302,8 +302,8 @@ xmlLines.push('</urlset>', '');
 fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xmlLines.join('\n'), 'utf8');
 
 const robotsTxt = [
-  '# BetterVillasis — Robots.txt',
-  '# Citizen-first civic portal for LGU Villasis, Pangasinan',
+  '# BetterSantoTomas — Robots.txt',
+  '# Citizen-first civic portal for LGU Santo Tomas, Pangasinan',
   '',
   'User-agent: *',
   'Allow: /',

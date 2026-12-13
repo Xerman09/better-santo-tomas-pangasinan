@@ -666,3 +666,24 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ==========================================================================
+   QA Fix #6: Tablet 2-Column & Mobile 1-Column Grid Reflow (No Card Squishing)
+   ========================================================================== */
+@media (max-width: 1023px) and (min-width: 768px) {
+  .grid-3,
+  .landmarks-grid,
+  .hotlines-directory-grid,
+  .home-services-gateway-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .grid-3,
+  .landmarks-grid,
+  .hotlines-directory-grid,
+  .home-services-gateway-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}

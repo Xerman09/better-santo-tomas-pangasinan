@@ -1,7 +1,7 @@
 /**
- * BetterVillasis Global Site-Wide Search Modal (Ctrl+K)
+ * BetterSantoTomas Global Site-Wide Search Modal (Ctrl+K)
  * Searches Pages, Services, 17 Municipal Offices, 13 Elected Officials,
- * Verified Emergency Hotlines, 21 Barangays, and Municipal Ordinances.
+ * Verified Emergency Hotlines, 10 Barangays, and Municipal Ordinances.
  */
 (function () {
   'use strict';
@@ -20,83 +20,85 @@
     return ROOT + rel.replace(/^\/+/, '');
   };
 
-  const STATIC_ITEMS = [
+    const STATIC_ITEMS = [
     // Core Pages
-    { cat: 'pages', title: 'Home — LGU Villasis Civic Portal', sub: 'Services, transparency, weather, landmarks & hotlines', url: '' },
-    { cat: 'pages', title: 'About Villasis, Pangasinan', sub: 'History (March 4, 1748), Vegetable Bowl, 21 barangays & landmarks', url: 'about/' },
-    { cat: 'pages', title: 'Tourism in Villasis, Pangasinan', sub: 'Villasis Bagsakan Market, Talong Festival, St. Anthony Abbot Parish & Agno River', url: 'tourism/' },
-    { cat: 'pages', title: 'Villasis Heritage Quiz', sub: 'Interactive civic quiz on Villasis history, barangays & landmarks', url: 'quiz/' },
+    { cat: 'pages', title: 'Home — LGU Santo Tomas Civic Portal', sub: 'Services, transparency, weather, landmarks & hotlines', url: '' },
+    { cat: 'pages', title: 'About Santo Tomas, Pangasinan', sub: 'Founded Feb. 10, 1908, Corn Festival, 10 barangays & landmarks', url: 'about/' },
+    { cat: 'pages', title: 'Tourism in Santo Tomas, Pangasinan', sub: 'Corn Festival, St. Thomas Aquinas Parish, Municipal Auditorium & Corn Plains', url: 'tourism/' },
+    { cat: 'pages', title: 'Santo Tomas Heritage Quiz', sub: 'Interactive civic quiz on Santo Tomas history, barangays & landmarks', url: 'quiz/' },
     { cat: 'pages', title: 'Services Directory (Municipal Services)', sub: 'Search certificates, permits, tax, MSWDO & health guides', url: 'services/' },
-    { cat: 'pages', title: 'Business Tax Estimator (RA 7160)', sub: 'Estimate annual & quarterly Local Business Tax brackets', url: 'services/business-tax-estimator.html' },
+    { cat: 'pages', title: 'Business Tax Estimator (RA 7160 & Mun. Ord. 01-SS-2024)', sub: 'Estimate annual & quarterly Local Business Tax brackets', url: 'services/business-tax-estimator.html' },
     { cat: 'pages', title: 'Real Property Tax (Amilyar) & Cedula Estimator', sub: 'Estimate annual/quarterly RPT & Community Tax Certificate fees', url: 'services/rpt-estimator.html' },
     { cat: 'pages', title: 'Official Forms & National Portals Hub', sub: 'Verified PSA, DTI BNRS, BIR, PhilHealth, Pag-IBIG, SSS & FOI links', url: 'services/forms.html' },
-    { cat: 'pages', title: 'Villasis Typhoon, Flood & Emergency Hub', sub: 'Agno River flood alerts, PAGASA signals, Go-Bag checklist & 24/7 hotlines', url: 'services/emergency-guide.html' },
-    { cat: 'pages', title: 'Senior Citizen, PWD & Solo Parent Benefits Calculator', sub: 'RA 9994 / RA 10754 20% discount + 12% VAT exemption & Villasis MSWDO IDs', url: 'services/benefits-guide.html' },
-    { cat: 'pages', title: 'Explore Villasis, Pangasinan — GIS Map Directory', sub: 'Interactive map of 21 barangays, municipal hall, schools, RHU & landmarks', url: '#gis-directory' },
-    { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 21 Barangays', url: 'government/' },
-    { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'CY 2026 Budget (₱383.24M), 2024 BLGF Outturn, COA & DPWH 3rd DEO records', url: 'budget/' },
+    { cat: 'pages', title: 'Santo Tomas Typhoon, Flood & Emergency Hub', sub: 'Monsoon flood advisories, PAGASA signals, Go-Bag checklist & 24/7 hotlines', url: 'services/emergency-guide.html' },
+    { cat: 'pages', title: 'Senior Citizen, PWD & Solo Parent Benefits Calculator', sub: 'RA 9994 / RA 10754 20% discount + 12% VAT exemption & Santo Tomas MSWDO IDs', url: 'services/benefits-guide.html' },
+    { cat: 'pages', title: 'Explore Santo Tomas, Pangasinan — GIS Map Directory', sub: 'Interactive map of 10 barangays, municipal hall, DepEd schools, RHU & landmarks', url: '#gis-directory' },
+    { cat: 'pages', title: 'Government Structure & Officials', sub: 'Executive Branch, Sangguniang Bayan, 17 Offices & 10 Barangays', url: 'government/' },
+    { cat: 'pages', title: 'Budget & Financial Transparency', sub: 'CY 2025 Budget (₱108.78M), CY 2026 Supp. Budget (₱6.89M), CY 2024 BLGF & COA', url: 'budget/' },
     { cat: 'pages', title: 'Municipal Ordinances & Resolutions', sub: 'Verified Sangguniang Bayan ordinances & Pangasinan SP review resolutions', url: 'legislative/' },
-    { cat: 'pages', title: 'Municipal Statistics & Demographics', sub: 'PSA 2024 Census (65,086), 21 barangays, 75.83 km², 1st Class', url: 'statistics/' },
-    { cat: 'pages', title: 'Contact, Office Hours & Citizen Feedback', sub: 'Villasis Municipal Hall (Mon–Fri 8AM–5PM), (075) 632-2152 & feedback form', url: 'contact/' },
+    { cat: 'pages', title: 'Municipal Statistics & Demographics', sub: 'PSA 2024 POPCEN (14,894), 10 barangays, 12.99 km², 4th Class, 9,945 voters', url: 'statistics/' },
+    { cat: 'pages', title: 'Contact, Office Hours & Citizen Feedback', sub: 'Santo Tomas Municipal Hall (Mon–Fri 8AM–5PM), RHU 0916-705-8480 & feedback form', url: 'contact/' },
     { cat: 'pages', title: 'Frequently Asked Questions (FAQ)', sub: 'Common questions on permits, civil registry & senior IDs', url: 'faq/' },
-    { cat: 'pages', title: 'News & Official LGU Announcements', sub: 'Official LGU Villasis updates and advisories', url: 'news/' },
+    { cat: 'pages', title: 'News & Official LGU Announcements', sub: 'Official LGU Santo Tomas updates and advisories', url: 'news/' },
 
     // Elected Officials (2025–2028)
-    { cat: 'officials', title: 'Hon. Libradita "Dita" G. Abrenica', sub: 'Municipal Mayor · Executive Branch, Villasis Municipal Hall', url: 'government/#executive' },
-    { cat: 'officials', title: 'Hon. Cheryll Z. Tan', sub: 'Municipal Vice Mayor · Presiding Officer, Sangguniang Bayan (6th Term)', url: 'government/#executive' },
+    { cat: 'officials', title: 'Hon. Dickerson D. Villar', sub: 'Municipal Mayor · Executive Branch, Santo Tomas Municipal Hall (4,580 votes)', url: 'government/#executive' },
+    { cat: 'officials', title: 'Hon. Timoteo "Dick" S. Villar III', sub: 'Municipal Vice Mayor · Presiding Officer, Sangguniang Bayan (Former Mayor)', url: 'government/#executive' },
     { cat: 'officials', title: 'Hon. Ramon N. Guico Jr.', sub: '5th Congressional District Representative · Pangasinan', url: 'government/#executive' },
-    { cat: 'officials', title: 'Hon. Paz S. Rafanan', sub: 'Sangguniang Bayan Member · Seat 01 (27,488 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Nicumar Leo "Nico" D. Blanco', sub: 'Sangguniang Bayan Member · Seat 02 (25,516 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Domingo R. Rafanan', sub: 'Sangguniang Bayan Member · Seat 03 (23,710 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Nydia V. Cacapit', sub: 'Sangguniang Bayan Member · Seat 04 (23,569 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Judith M. Morden', sub: 'Sangguniang Bayan Member · Seat 05 (22,953 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Chrisanto Asenafe "Chris" D. Balila', sub: 'Sangguniang Bayan Member · Seat 06 (21,728 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Rolando "Rolly" B. Morden', sub: 'Sangguniang Bayan Member · Seat 07 (20,775 votes)', url: 'government/#sangguniang-bayan' },
-    { cat: 'officials', title: 'Hon. Jamille R. Sison', sub: 'Sangguniang Bayan Member · Seat 08 (20,690 votes)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Jonathan Q. Castañaga', sub: 'Sangguniang Bayan Member · Seat 01 (4,603 votes — Rank 1)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Jenny T. Toquero', sub: 'Sangguniang Bayan Member · Seat 02 (4,447 votes — Rank 2)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Ely A. Ramos', sub: 'Sangguniang Bayan Member · Seat 03 (4,324 votes — Rank 3)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Heidiliz S. Ordoño', sub: 'Sangguniang Bayan Member · Seat 04 (4,252 votes — Rank 4)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Winifred "Gwin" C. Pescador', sub: 'Sangguniang Bayan Member · Seat 05 (4,212 votes — Rank 5)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Robert L. Bravo', sub: 'Sangguniang Bayan Member · Seat 06 (4,179 votes — Rank 6)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Benigno G. Pasig Jr.', sub: 'Sangguniang Bayan Member · Seat 07 (3,992 votes — Rank 7)', url: 'government/#sangguniang-bayan' },
+    { cat: 'officials', title: 'Hon. Mary Jane "Mae" V. Saavedra', sub: 'Sangguniang Bayan Member · Seat 08 (3,823 votes — Rank 8)', url: 'government/#sangguniang-bayan' },
     { cat: 'officials', title: 'ABC President (Ex-Officio)', sub: 'Liga ng mga Barangay · Seat 09, Sangguniang Bayan', url: 'government/#sangguniang-bayan' },
     { cat: 'officials', title: 'SK Federation President (Ex-Officio)', sub: 'Sangguniang Kabataan · Seat 10, Sangguniang Bayan', url: 'government/#sangguniang-bayan' },
 
     // 17 Municipal Offices
-    { cat: 'offices', title: "Office of the Municipal Mayor", sub: 'Executive supervision & citizen assistance · (075) 632-2152', url: 'government/#offices' },
-    { cat: 'offices', title: "Office of the Vice Mayor & SB Secretariat", sub: 'Legislative records, ordinances & resolutions · (075) 632-2152', url: 'legislative/' },
-    { cat: 'offices', title: 'Municipal Planning & Development Office (MPDC)', sub: 'Zoning clearances, CLUP & development planning', url: 'service-details/municipal-planning.html' },
+    { cat: 'offices', title: 'Office of the Municipal Mayor', sub: 'Executive supervision & citizen assistance · Poblacion, Santo Tomas 2426', url: 'government/#offices' },
+    { cat: 'offices', title: 'Office of the Vice Mayor & SB Secretariat', sub: 'Legislative records, ordinances & resolutions', url: 'legislative/' },
+    { cat: 'offices', title: 'Municipal Planning & Development Office (MPDC)', sub: 'Zoning clearances, CLUP, AIP & development planning', url: 'service-details/municipal-planning.html' },
     { cat: 'offices', title: 'Municipal Budget Office (MBO)', sub: 'Annual budget preparation & barangay budget review', url: 'service-details/municipal-budget.html' },
-    { cat: 'offices', title: 'Municipal Accounting Office (MACCO)', sub: 'Financial statements, pre-audit & COA compliance', url: 'service-details/municipal-accounting.html' },
-    { cat: 'offices', title: "Municipal Treasurer's Office (MTO)", sub: 'Real property tax, business tax & cedula payments · (075) 632-2152', url: 'service-details/municipal-treasurer.html' },
-    { cat: 'offices', title: "Municipal Assessor's Office", sub: 'Real property appraisal & tax declarations', url: 'service-details/municipal-assessor.html' },
+    { cat: 'offices', title: 'Municipal Accounting Office (MACCO)', sub: 'Financial statements, pre-audit & COA Region I compliance', url: 'service-details/municipal-accounting.html' },
+    { cat: 'offices', title: "Municipal Treasurer's Office (MTO)", sub: 'Real property tax, business tax (Mun. Ord. 01-SS-2024) & cedula', url: 'service-details/municipal-treasurer.html' },
+    { cat: 'offices', title: "Municipal Assessor's Office (MASSO)", sub: 'Real property appraisal & tax declarations', url: 'service-details/municipal-assessor.html' },
     { cat: 'offices', title: 'Municipal Engineering Office (MEO)', sub: 'Building permits & municipal public works', url: 'service-details/municipal-engineering.html' },
     { cat: 'offices', title: 'Municipal Social Welfare & Development Office (MSWDO)', sub: 'AICS, Senior Citizen ID, PWD & Solo Parent services', url: 'service-details/mswdo-services.html' },
-    { cat: 'offices', title: 'Municipal Health Office / Villasis RHU', sub: 'Primary care, immunization & sanitation · (075) 632-2099', url: 'services/health.html' },
-    { cat: 'offices', title: 'Municipal Agriculture Office (MAO)', sub: 'RSBSA farmer registration, seeds & vegetable farming support', url: 'service-details/municipal-agriculture.html' },
-    { cat: 'offices', title: 'Municipal Civil Registrar (MCR / LCRO)', sub: 'Birth, marriage & death certificates and corrections', url: 'service-details/municipal-civil-registrar.html' },
-    { cat: 'offices', title: 'Business Permits & Licensing Office (BPLO)', sub: 'New business permits, renewals & clearances · (075) 632-2152', url: 'service-details/business-permits-licensing.html' },
-    { cat: 'offices', title: 'Municipal Disaster Risk Reduction & Management Office (MDRRMO)', sub: 'Agno River flood monitoring & emergency response · 911', url: 'services/emergency-guide.html' },
+    { cat: 'offices', title: 'Municipal Health Office / Santo Tomas RHU', sub: 'Primary care, TB DOTS (PhilHealth CY 2026) · 0916-705-8480', url: 'services/health.html' },
+    { cat: 'offices', title: 'Municipal Agriculture Office (MAO)', sub: 'RSBSA farmer registration, corn/crop support & RA 9482 Anti-Rabies', url: 'service-details/municipal-agriculture.html' },
+    { cat: 'offices', title: "Local Civil Registrar's Office (LCRO)", sub: 'Birth, marriage & death certificates and corrections', url: 'service-details/municipal-civil-registrar.html' },
+    { cat: 'offices', title: 'Business Permits & Licensing Office (BPLO)', sub: 'New business permits, annual renewals & tricycle franchises', url: 'service-details/business-permits-licensing.html' },
+    { cat: 'offices', title: 'Municipal Disaster Risk Reduction & Management Office (MDRRMO)', sub: 'Monsoon flood & typhoon preparedness · Emergency 911', url: 'services/emergency-guide.html' },
+    { cat: 'offices', title: 'Public Order & Safety Office (POSO)', sub: 'Head: Mr. Carlo L. Quitan · Traffic & Speed Limit (Mun. Ord. 01, S-2025)', url: 'services/public-safety.html' },
     { cat: 'offices', title: 'Municipal Environment & Natural Resources Office (MENRO)', sub: 'Solid waste management & environmental compliance', url: 'services/environment.html' },
-    { cat: 'offices', title: 'Public Employment Service Office (PESO)', sub: 'Job placement, local recruitment & livelihood facilitation', url: 'government/#offices' },
-    { cat: 'offices', title: 'Villasis Bagsakan & Public Market Management Office', sub: 'Market operations & stall clearances (Mun. Ord. 168-050922)', url: 'service-details/seedo-public-market.html' },
+    { cat: 'offices', title: 'Public Employment Service Office (PESO)', sub: 'Job placement, local recruitment & livelihood facilitation', url: 'services/social-services.html' },
+
+    // Verified DepEd SDO Pangasinan II Schools
+    { cat: 'services', title: 'Antonio P. Villar National High School', sub: 'DepEd SDO Pangasinan II · Poblacion · Dr. Marlon R. Lipa (0917-899-9007)', url: 'services/education.html' },
+    { cat: 'services', title: 'San Antonio National High School', sub: 'DepEd SDO Pangasinan II · Brgy. San Antonio, Santo Tomas', url: 'services/education.html' },
+    { cat: 'services', title: 'Santo Tomas Central School & 8 Barangay Elementary Schools', sub: 'Salvacion ES (ID 102059), San Jose ES (est. 1948), La Luna, San Agustin, San Antonio, San Marcos, Sto. Domingo, Sto. Niño', url: 'services/education.html' },
 
     // Verified Emergency & Utility Hotlines
-    { cat: 'hotlines', title: 'PNP Villasis Police Station — (075) 632-7566', sub: '24/7 Police Dispatch & Peace and Order', url: 'tel:0756327566', badge: 'Call' },
-    { cat: 'hotlines', title: 'BFP Villasis Fire Station — (075) 632-2105', sub: 'Fire Suppression & Rescue Operations', url: 'tel:0756322105', badge: 'Call' },
-    { cat: 'hotlines', title: 'Villasis Rural Health Unit (RHU) — (075) 632-2099', sub: 'Municipal Health Office & Primary Medical Care', url: 'tel:0756322099', badge: 'Call' },
-    { cat: 'hotlines', title: "Mayor's Office / Villasis Municipal Hall — (075) 632-2152", sub: 'Zone I, Poblacion · Mon–Fri 8:00 AM – 5:00 PM', url: 'tel:0756322152', badge: 'Call' },
-    { cat: 'hotlines', title: 'PANELCO III Electric Cooperative', sub: 'Power Supply & Outage Advisories for Villasis', url: 'https://panelcoiii.com/', badge: 'Portal' },
     { cat: 'hotlines', title: 'National Emergency Hotline — 911', sub: 'Nationwide 24/7 Emergency Dispatch', url: 'tel:911', badge: 'Call 911' },
+    { cat: 'hotlines', title: 'Santo Tomas Rural Health Unit (RHU) — 0916-705-8480', sub: 'Primary Care & TB DOTS · santotomasrhu@gmail.com', url: 'tel:09167058480', badge: 'Call' },
+    { cat: 'hotlines', title: 'Pangasinan PDRRMO — (075) 600-0692 / 0998-584-6867', sub: 'Provincial Disaster Risk Reduction & Rescue', url: 'tel:0756000692', badge: 'Call' },
+    { cat: 'hotlines', title: 'Pangasinan PPO (Police) — 0998-598-5092', sub: '24/7 Police Dispatch & Peace and Order', url: 'tel:09985985092', badge: 'Call' },
+    { cat: 'hotlines', title: 'BFP Pangasinan — (075) 569-5387', sub: 'Fire Suppression & Rescue Operations', url: 'tel:0755695387', badge: 'Call' },
+    { cat: 'hotlines', title: 'PANELCO III Electric Cooperative', sub: 'Power Supply & Outage Advisories for Santo Tomas', url: 'https://panelcoiii.com/', badge: 'Portal' },
   ];
 
   const BARANGAYS = [
-    'Amamperez', 'Bacag', 'Barangobong', 'Barraca', 'Capulaan', 'Caramutan',
-    'La Paz', 'Labit', 'Lipay', 'Lomboy', 'Piaz (Poblacion)', 'Puelay',
-    'San Blas', 'San Nicolas', 'Tombod', 'Unzad',
-    'Zone I (Poblacion)', 'Zone II (Poblacion)', 'Zone III (Poblacion)',
-    'Zone IV (Poblacion)', 'Zone V (Poblacion)',
+    'Poblacion East', 'Poblacion West', 'La Luna', 'Salvacion', 'San Agustin',
+    'San Antonio', 'San Jose', 'San Marcos', 'Santo Domingo', 'Santo Niño',
   ];
 
   BARANGAYS.forEach((b) => {
     STATIC_ITEMS.push({
       cat: 'barangays',
       title: `Barangay ${b}`,
-      sub: 'Villasis, Pangasinan 2427 · PSGC 0105547000',
+      sub: 'Santo Tomas, Pangasinan 2426 · PSGC 0105540000',
       url: 'government/#barangays',
     });
   });
@@ -305,7 +307,7 @@
     modalEl.className = 'gs-overlay';
     modalEl.setAttribute('role', 'dialog');
     modalEl.setAttribute('aria-modal', 'true');
-    modalEl.setAttribute('aria-label', 'Search BetterVillasis');
+    modalEl.setAttribute('aria-label', 'Search BetterSantoTomas');
     modalEl.hidden = true;
 
     const dialog = document.createElement('div');
@@ -448,7 +450,7 @@
     });
   }
 
-  window.BetterVillasisGlobalSearch = { open: openModal, close: closeModal };
+  window.BetterSantoTomasGlobalSearch = { open: openModal, close: closeModal };
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initGlobalSearch);

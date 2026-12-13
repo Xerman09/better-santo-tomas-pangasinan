@@ -1,11 +1,11 @@
 /**
- * BetterVillasis Service Worker
+ * BetterSantoTomas Service Worker
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'v3';
-var STATIC_CACHE = 'bettervillasis-static-' + CACHE_VERSION;
-var RUNTIME_CACHE = 'bettervillasis-runtime-' + CACHE_VERSION;
+var CACHE_VERSION = 'bettersantotomas-v1';
+var STATIC_CACHE = 'bettersantotomas-static-' + CACHE_VERSION;
+var RUNTIME_CACHE = 'bettersantotomas-runtime-' + CACHE_VERSION;
 var OFFLINE_URL = '/offline.html';
 
 // Core shell: precached on install for instant offline load
@@ -13,12 +13,19 @@ var PRECACHE_URLS = [
   '/',
   '/offline.html',
   '/assets/css/style.css',
+  '/assets/css/ui-enhancements.css',
   '/assets/css/responsive.css',
   '/assets/css/footer.css',
   '/assets/css/accessibility.css',
   '/assets/js/main.js',
+  '/assets/js/global-search.js',
+  '/assets/js/gis-explorer.js',
+  '/assets/js/service-checklist.js',
+  '/assets/js/accessibility-bar.js',
   '/assets/js/translations.js',
   '/assets/js/info-bar.js',
+  '/data/santotomas-gis.json',
+  '/data/santotomas-barangays-map.json',
   '/assets/images/logo/better-santotomas-logo.svg',
   '/assets/images/logo/better-santotomas-logo-white.svg',
   '/assets/images/logo/favicon.svg',
@@ -106,26 +113,35 @@ function isFresh(response, maxAge) {
 }
 
 /**
- * Determine if a request is for a static asset
+ * Determine if a request is for a code asset (CSS/JS — prefer fresh network)
  */
-function isStaticAsset(url) {
-  return /\.(css|js|svg|ico|png|jpg|jpeg|webp|woff2?|ttf|eot|json)(\?.*)?$/i.test(url.pathname);
+function isCodeAsset(url) {
+  return /\.(css|js)(\?.*)?$/i.test(url.pathname);
 }
 
 /**
- * Determine if a request is for a data/API endpoint
+ * Determine if a request is for a media/font static asset
+ */
+function isMediaAsset(url) {
+  return /\.(svg|ico|png|jpg|jpeg|webp|woff2?|ttf|eot)(\?.*)?$/i.test(url.pathname);
+}
+
+/**
+ * Determine if a request is for a same-origin data endpoint
  */
 function isDataRequest(url) {
-  return url.pathname.startsWith('/data/') || url.hostname !== self.location.hostname;
+  return url.pathname.startsWith('/data/');
 }
 
 // ─── Fetch Strategies ───────────────────────────────────────────────────────
 self.addEventListener('fetch', function (event) {
   var url = new URL(event.request.url);
 
-  // Skip non-GET requests and chrome-extension/devtools
+  // Skip non-GET requests, non-HTTP(S), and ALL cross-origin requests
+  // (lets the browser load Bootstrap Icons CDN, Google Fonts, and APIs directly without SW opaque-cache bugs)
   if (event.request.method !== 'GET') return;
   if (url.protocol !== 'http:' && url.protocol !== 'https:') return;
+  if (url.origin !== self.location.origin) return;
 
   // ── Navigation requests: Network-first with offline fallback ──
   if (event.request.mode === 'navigate') {
@@ -151,8 +167,28 @@ self.addEventListener('fetch', function (event) {
     return;
   }
 
-  // ── Static assets: Stale-while-revalidate ──
-  if (isStaticAsset(url)) {
+  // ── Same-origin CSS/JS: Network-first with cache fallback (fresh UI on first load) ──
+  if (isCodeAsset(url)) {
+    event.respondWith(
+      fetch(event.request)
+        .then(function (response) {
+          if (response.ok) {
+            var clone = response.clone();
+            caches.open(STATIC_CACHE).then(function (cache) {
+              cache.put(event.request, clone);
+            });
+          }
+          return response;
+        })
+        .catch(function () {
+          return caches.match(event.request);
+        })
+    );
+    return;
+  }
+
+  // ── Same-origin images/icons/fonts: Stale-while-revalidate ──
+  if (isMediaAsset(url)) {
     event.respondWith(
       caches.match(event.request).then(function (cached) {
         var fetchPromise = fetch(event.request)
@@ -169,7 +205,6 @@ self.addEventListener('fetch', function (event) {
             return cached;
           });
 
-        // Return cached immediately, update in background
         return cached || fetchPromise;
       })
     );

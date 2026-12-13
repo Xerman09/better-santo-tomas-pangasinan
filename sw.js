@@ -1,11 +1,11 @@
 /**
- * BetterVillasis Service Worker
+ * BetterSantoTomas Service Worker
  * Enterprise-grade PWA with versioned caching, runtime strategies, and offline resilience.
  */
 
-var CACHE_VERSION = 'bettervillasis-v16';
-var STATIC_CACHE = 'bettervillasis-static-' + CACHE_VERSION;
-var RUNTIME_CACHE = 'bettervillasis-runtime-' + CACHE_VERSION;
+var CACHE_VERSION = 'bettersantotomas-v1';
+var STATIC_CACHE = 'bettersantotomas-static-' + CACHE_VERSION;
+var RUNTIME_CACHE = 'bettersantotomas-runtime-' + CACHE_VERSION;
 var OFFLINE_URL = '/offline.html';
 
 // Core shell: precached on install for instant offline load
@@ -24,8 +24,8 @@ var PRECACHE_URLS = [
   '/assets/js/accessibility-bar.js',
   '/assets/js/translations.js',
   '/assets/js/info-bar.js',
-  '/data/villasis-gis.json',
-  '/data/villasis-barangays-map.json',
+  '/data/santotomas-gis.json',
+  '/data/santotomas-barangays-map.json',
   '/assets/images/logo/better-santotomas-logo.svg',
   '/assets/images/logo/better-santotomas-logo-white.svg',
   '/assets/images/logo/favicon.svg',

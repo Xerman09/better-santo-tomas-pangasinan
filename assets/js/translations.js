@@ -1,5 +1,5 @@
 /**
- * BetterVillasis - Enhanced Translation System
+ * BetterSantoTomas - Enhanced Translation System
  * Supports: English (en), Filipino (fil), Ilocano (ilo)
  * Updated: 2025-12-10
  */
@@ -24,7 +24,7 @@ const translations = {
 
     // Statistics Page
     'stats-title': 'Municipal Statistics',
-    'stats-subtitle': 'Data and statistics about Villasis, Pangasinan',
+    'stats-subtitle': 'Data and statistics about Santo Tomas, Pangasinan',
     'stats-demographics': 'Demographics Overview',
     'stats-economic': 'Economic Indicators',
     'stats-barangay': 'Population by Barangay',
@@ -50,9 +50,9 @@ const translations = {
     'breadcrumb-terms': 'Terms of Use',
 
     // Hero Section
-    'hero-welcome': 'Welcome to Villasis. The Vegetable Bowl of Pangasinan.',
+    'hero-welcome': 'Welcome to Santo Tomas. Home of the Corn Festival in Pangasinan.',
     'hero-subtitle':
-      'Serving Villasians along the Agno River and MacArthur Highway with transparent governance, civic services, and agricultural pride.',
+      'Serving Santo Tomas residents in the 5th Congressional District of Pangasinan with transparent governance, civic services, and agricultural pride.',
     'hero-explore-town': 'Explore Our Town',
     'hero-business-tourism': 'Business & Tourism',
     'hero-browse': 'Browse Services',
@@ -61,7 +61,7 @@ const translations = {
     'hero-find-service': 'Find a Service',
 
     // Appointment CTA
-    'appointment-cta-heading': "Enhancing Appointment Services of LGU Villasis Mayor's Office",
+    'appointment-cta-heading': "Enhancing Appointment Services of LGU Santo Tomas Mayor's Office",
     'appointment-cta-subtitle': 'No lines. No back-and-forth. Just efficient appointments.',
     'appointment-schedule-btn': 'Schedule Appointment',
     'appointment-create-btn': 'Create Account',
@@ -112,16 +112,16 @@ const translations = {
     'contact-directions': 'Get Directions',
 
     // Footer
-    'footer-title': 'BetterVillasis',
+    'footer-title': 'BetterSantoTomas',
     'footer-desc':
-      'A service-first information portal for the Municipality of Villasis, Pangasinan.',
+      'A service-first information portal for the Municipality of Santo Tomas, Pangasinan.',
     'footer-quick-links': 'Quick Links',
     'footer-all-services': 'All Services',
     'footer-officials': 'Officials',
     'footer-contact-us': 'Contact Us',
     'footer-faq': 'FAQ',
     'footer-contact': 'Contact',
-    'footer-copyright': 'BetterVillasis. All rights reserved.',
+    'footer-copyright': 'BetterSantoTomas. All rights reserved.',
     'accessibility-statement': 'Accessibility Statement',
     'footer-privacy': 'Privacy Policy',
     'footer-terms': 'Terms of Use',
@@ -131,7 +131,7 @@ const translations = {
 
     // Services Page
     'services-title': 'Municipal Services Directory',
-    'services-subtitle': 'Browse all services offered by the Municipality of Villasis',
+    'services-subtitle': 'Browse all services offered by the Municipality of Santo Tomas',
     'search-placeholder': 'Search services...',
     'search-no-results': 'No services found',
     'search-try-different': 'Try different keywords or browse categories below',
@@ -209,7 +209,7 @@ const translations = {
 
     // Certificates Page - Service Items
     'cert-birth': 'Birth Certificate',
-    'cert-birth-desc': 'Get a certified copy of birth certificate registered in Villasis',
+    'cert-birth-desc': 'Get a certified copy of birth certificate registered in Santo Tomas',
     'cert-marriage': 'Marriage Certificate',
     'cert-marriage-desc': 'Register or request certified true copy of marriage certificate',
     'cert-death': 'Death Certificate',
@@ -261,11 +261,11 @@ const translations = {
     'health-stat-hospitals': 'Major Hospitals',
     'health-stat-bhs': 'Barangay Health Stations',
     'health-stat-mho': 'Municipal Health Office',
-    'health-section-hospitals': 'Hospitals in Villasis',
+    'health-section-hospitals': 'Hospitals in Santo Tomas',
     'health-section-mho': 'Municipal Health Office',
     'health-section-bhs': 'Barangay Health Stations',
-    'health-bhs-subtitle': '22 Barangay Health Stations/Centers serving all barangays of Villasis',
-    'health-mho-title': 'Villasis Municipal Health Office',
+    'health-bhs-subtitle': '10 Barangay Health Stations &amp; RHU serving all barangays of Santo Tomas',
+    'health-mho-title': 'Santo Tomas Municipal Health Office',
     'health-mho-desc':
       'The Municipal Health Office provides primary healthcare services including a lying-in facility and laboratory services. It serves as the main public health center for the municipality.',
     'health-service-lying-in': 'Lying-in Facility',
@@ -291,7 +291,7 @@ const translations = {
 
     // Ordinance Framework Page
     'ord-page-title': 'Ordinance Framework',
-    'ord-page-desc': 'Municipal ordinances enacted by the Sangguniang Bayan ng Villasis',
+    'ord-page-desc': 'Municipal ordinances enacted by the Sangguniang Bayan ng Santo Tomas',
     'ord-page-badge': 'Legislative',
     'ord-what-is': 'What is an Ordinance?',
     'ord-what-is-p1':
@@ -306,7 +306,7 @@ const translations = {
     'ord-cat-traffic': 'Traffic & Transportation',
     'ord-cat-zoning': 'Zoning & Land Use',
     'ord-2025-title': 'Municipal Ordinances (2023 – 2026)',
-    'ord-2025-subtitle': 'Official ordinances enacted by the Sangguniang Bayan of Villasis (2023 – 2026)',
+    'ord-2025-subtitle': 'Official ordinances enacted by the Sangguniang Bayan of Santo Tomas (2023 – 2026)',
     'ord-table-number': 'Ordinance No.',
     'ord-table-title': 'Title',
     'ord-table-date': 'Session Date',
@@ -314,7 +314,7 @@ const translations = {
 
     // Resolution Framework Page
     'reso-page-title': 'Resolution Framework',
-    'reso-page-desc': 'Resolutions passed by the Sangguniang Bayan ng Villasis',
+    'reso-page-desc': 'Resolutions passed by the Sangguniang Bayan ng Santo Tomas',
     'reso-page-badge': 'Legislative',
     'reso-what-is': 'What is a Resolution?',
     'reso-what-is-p1':
@@ -329,9 +329,9 @@ const translations = {
     'reso-type-authorization': 'Authorization',
     'reso-type-appropriation': 'Appropriation',
     'reso-2026-title': '2026 Resolutions',
-    'reso-2026-subtitle': 'Official resolutions passed by the Sangguniang Bayan ng Villasis in 2026',
+    'reso-2026-subtitle': 'Official resolutions passed by the Sangguniang Bayan ng Santo Tomas in 2026',
     'reso-2025-title': '2025 Resolutions',
-    'reso-2025-subtitle': 'Official resolutions passed by the Sangguniang Bayan ng Villasis in 2025',
+    'reso-2025-subtitle': 'Official resolutions passed by the Sangguniang Bayan ng Santo Tomas in 2025',
     'reso-table-number': 'Resolution No.',
     'reso-table-title': 'Title',
     'reso-table-date': 'Session Date',
@@ -339,7 +339,7 @@ const translations = {
 
     // Business Services Page
     'biz-page-title': 'Business Services',
-    'biz-page-desc': 'Permits, licenses, and support for businesses in Villasis',
+    'biz-page-desc': 'Permits, licenses, and support for businesses in Santo Tomas',
     'biz-page-badge': 'Business',
     'biz-permit-new': 'Business Permit (New)',
     'biz-permit-new-desc': "Apply for a new mayor's permit to operate a business",
@@ -442,13 +442,13 @@ const translations = {
 
     // Government Page
     'gov-title': 'Government Structure & Officials',
-    'gov-subtitle': 'Meet the leadership and offices serving Villasis',
+    'gov-subtitle': 'Meet the leadership and offices serving Santo Tomas',
     'gov-executive': 'Executive Branch',
     'gov-sb-members': 'Sangguniang Bayan Members',
-    'gov-sb-subtitle': 'Municipal Councilors serving the people of Villasis',
+    'gov-sb-subtitle': 'Municipal Councilors serving the people of Santo Tomas',
     'gov-departments': 'Department Heads & Key Offices',
     'gov-dept-subtitle': 'Municipal offices providing services to citizens',
-    'gov-barangays': 'Barangays of Villasis',
+    'gov-barangays': 'Barangays of Santo Tomas',
     'gov-barangays-count': '22 Barangays serving our community',
     'gov-organizational-chart': 'Organizational Chart',
     'gov-term': 'Term',
@@ -549,7 +549,7 @@ const translations = {
 
     // News Page
     'news-title': 'News & Announcements',
-    'news-subtitle': 'Latest updates from the Municipality of Villasis',
+    'news-subtitle': 'Latest updates from the Municipality of Santo Tomas',
     'news-latest': 'Latest News',
     'news-announcements': 'Announcements',
     'news-events': 'Events',
@@ -663,10 +663,10 @@ const translations = {
     'a11y-all-functionality-available-using-only-a-keyboard':
       'All functionality available using only a keyboard.',
     'a11y-all-images-have-descriptive-alt-text': 'All images have descriptive alt text.',
-    'a11y-better-villasis-is-committed-to-ensuring-digital':
-      'BetterVillasis is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards.',
-    'a11y-better-villasis-is-committed-to-ensuring-that-our':
-      'BetterVillasis is committed to ensuring that our digital services are accessible to all citizens, regardless of ability. We view accessibility not as a feature, but as a fundamental right.',
+    'a11y-better-santotomas-is-committed-to-ensuring-digital':
+      'BetterSantoTomas is committed to ensuring digital accessibility for people with disabilities. We are continually improving the user experience for everyone and applying the relevant accessibility standards.',
+    'a11y-better-santotomas-is-committed-to-ensuring-that-our':
+      'BetterSantoTomas is committed to ensuring that our digital services are accessible to all citizens, regardless of ability. We view accessibility not as a feature, but as a fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Business',
     'a11y-certificates': 'Certificates',
@@ -677,8 +677,8 @@ const translations = {
     'a11y-conformant': 'Conformant',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Education',
-    'a11y-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'a11y-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'a11y-environment': 'Environment',
     'a11y-freedom-of-information': 'Freedom of Information',
     'a11y-health': 'Health',
@@ -690,11 +690,11 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Keyboard Navigation',
     'a11y-last-updated-november-29-2025': 'Last updated: November 29, 2025',
-    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'a11y-meets-wcag-aa-contrast-requirements': 'Meets WCAG AA contrast requirements.',
     'a11y-no-time-limits': 'No Time Limits',
     'a11y-no-time-limits-on-reading-or-interacting': 'No time limits on reading or interacting.',
-    'a11y-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'a11y-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Ordinance Framework',
     'a11y-privacy-policy': 'Privacy Policy',
@@ -718,7 +718,7 @@ const translations = {
     'a11y-text-alternatives': 'Text Alternatives',
     'a11y-typescript': 'TypeScript',
     'a11y-volunteer-with-us': 'Volunteer with us',
-    'a11y-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'a11y-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'a11y-wcag-21-level-aa': 'WCAG 2.1 Level AA',
     'a11y-works-on-all-devices-and-screen-sizes': 'Works on all devices and screen sizes.',
     'acct-1-day': '1 day',
@@ -774,8 +774,8 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, Leave forms, OT authorization',
     'acct-duration': 'Duration',
     'acct-education': 'Education',
-    'acct-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'acct-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'acct-environment': 'Environment',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
     'acct-financial-reports-are-submitted-monthly-to-coa':
@@ -798,20 +798,20 @@ const translations = {
     'acct-jocelyn-l-gatan': 'Jocelyn L. Gatan',
     'acct-key-personnel-handling-accounting-services': 'Key personnel handling accounting services',
     'acct-legislative': 'Legislative',
-    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'acct-location': 'Location',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Municipal Accountant',
     'acct-municipal-accounting-office': 'Municipal Accounting Office',
-    'acct-municipal-accounting-office-municipal-hall-villasis':
-      'Municipal Accounting Office, Municipal Hall, Villasis, Pangasinan',
+    'acct-municipal-accounting-office-municipal-hall-santotomas':
+      'Municipal Accounting Office, Municipal Hall, Santo Tomas, Pangasinan',
     'acct-municipal-hall': 'Municipal Hall',
     'acct-obligation-request-obr': 'Obligation Request (ObR)',
     'acct-office': 'Office',
     'acct-office-information': 'Office Information',
     'acct-office-personnel': 'Office Personnel',
-    'acct-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'acct-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'acct-ongoing': 'Ongoing',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Ordinance Framework',
@@ -907,15 +907,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Contribute code with us',
     'agri-education': 'Education',
-    'agri-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'agri-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'agri-environment': 'Environment',
     'agri-freedom-of-information': 'Freedom of Information',
     'agri-health': 'Health',
     'agri-home': 'Home',
     'agri-infrastructure': 'Infrastructure',
-    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'agri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'agri-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Ordinance Framework',
     'agri-privacy-policy': 'Privacy Policy',
@@ -950,7 +950,7 @@ const translations = {
       'Appraisal and valuation of real properties for taxation purposes',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       "Assessor's staff will conduct on-site inspection and measurement of the property.",
-    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'assessor-availability': 'Availability',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Bring original documents',
@@ -964,7 +964,7 @@ const translations = {
     'assessor-certification-of-the-total-land-area-based-on-tax':
       'Certification of the total land area based on tax records.',
     'assessor-certification-that-a-person-has-no-declared':
-      'Certification that a person has no declared property in Villasis.',
+      'Certification that a person has no declared property in Santo Tomas.',
     'assessor-certifications': 'Certifications',
     'assessor-certified-true-copy-of-tax-declaration': 'Certified True Copy of Tax Declaration',
     'assessor-change-of-land-classification-for-assessment':
@@ -977,8 +977,8 @@ const translations = {
     'assessor-duplicate-copy': 'Duplicate Copy',
     'assessor-education': 'Education',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'assessor-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'assessor-environment': 'Environment',
     'assessor-fee': 'Fee',
     'assessor-fee-2': 'Fee:',
@@ -1005,15 +1005,15 @@ const translations = {
     'assessor-land-reclassification': 'Land Reclassification',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification changes the category of land for assessment purposes, which affects the applicable assessment level and tax rate.',
-    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       "List of all properties declared under a person's name.",
     'assessor-location': 'Location',
     'assessor-mortgage-annotation': 'Mortgage Annotation',
     'assessor-municipal-assessors-office': "Municipal Assessor's Office",
-    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
-      'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
+    'assessor-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Municipal Hall, Ground Floor Santo Tomas, Pangasinan 3708',
     'assessor-new-owner': 'New Owner',
     'assessor-new-tax-declaration': 'New Tax Declaration',
     'assessor-new-tax-declaration-is-issued-reflecting-the':
@@ -1025,7 +1025,7 @@ const translations = {
     'assessor-office-hours': 'Office Hours',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Official copy of tax declaration for legal and banking purposes.',
-    'assessor-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'assessor-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Ordinance Framework',
     'assessor-ownercreditor': 'Owner/Creditor',
@@ -1124,8 +1124,8 @@ const translations = {
     'bc-death-certificate': 'Death Certificate',
     'bc-documents-needed-for-your-application': 'Documents needed for your application',
     'bc-education': 'Education',
-    'bc-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'bc-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'bc-environment': 'Environment',
     'bc-fee': 'Fee',
     'bc-fill-out-request-form': 'Fill Out Request Form',
@@ -1144,13 +1144,13 @@ const translations = {
     'bc-legislative': 'Legislative',
     'bc-local-civil-registrar': 'Local Civil Registrar',
     'bc-marriage-certificate': 'Marriage Certificate',
-    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Municipal Hall, 2nd Floor Villasis, Pangasinan',
+    'bc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Municipal Hall, 2nd Floor Santo Tomas, Pangasinan',
     'bc-need-help': 'Need Help?',
     'bc-office-information': 'Office Information',
     'bc-official-certified-copy-of-birth-certificate':
-      'Official certified copy of birth certificate registered in Villasis',
-    'bc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+      'Official certified copy of birth certificate registered in Santo Tomas',
+    'bc-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Ordinance Framework',
     'bc-ownerrepresentative': 'Owner/Representative',
@@ -1209,8 +1209,8 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Contribute code with us',
     'biz-education': 'Education',
-    'biz-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'biz-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'biz-environment': 'Environment',
     'biz-freedom-of-information': 'Freedom of Information',
     'biz-health': 'Health',
@@ -1218,13 +1218,13 @@ const translations = {
       'Hog, cattle, goat, and carabao slaughter with meat inspection services',
     'biz-home': 'Home',
     'biz-infrastructure': 'Infrastructure',
-    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, entrance fees, vendor services, and CTC issuance',
     'biz-new-business-application': 'New Business Application',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "New permits, renewals, Mayor's clearance, and other business permits",
-    'biz-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'biz-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Ordinance Framework',
     'biz-privacy-policy': 'Privacy Policy',
@@ -1265,7 +1265,7 @@ const translations = {
     'bpl-annual-renewal-of-existing-business-permit':
       'Annual renewal of existing business permit (January 1-20 without surcharge)',
     'bpl-application-for-new-business-permit-for':
-      'Application for new business permit for businesses operating in Villasis',
+      'Application for new business permit for businesses operating in Santo Tomas',
     'bpl-application-form-all-requirements': 'Application form, all requirements',
     'bpl-assessment-sheet': 'Assessment sheet',
     'bpl-barangay-business-clearance': 'Barangay Business Clearance',
@@ -1284,7 +1284,7 @@ const translations = {
     'bpl-business-permit-services': 'Business Permit Services',
     'bpl-business-permits-licensing-section': 'Business Permits & Licensing Section',
     'bpl-business-permits-licensing-section-municipal-hall':
-      'Business Permits & Licensing Section, Municipal Hall, Villasis, Pangasinan',
+      'Business Permits & Licensing Section, Municipal Hall, Santo Tomas, Pangasinan',
     'bpl-cda-registration-for-cooperatives': 'CDA Registration (for cooperatives)',
     'bpl-certificates': 'Certificates',
     'bpl-citizens-charter': "Citizen's Charter",
@@ -1305,8 +1305,8 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Duly accomplished Application Form',
     'bpl-duration': 'Duration',
     'bpl-education': 'Education',
-    'bpl-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'bpl-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'bpl-environment': 'Environment',
     'bpl-fee': 'Fee',
     'bpl-fees-vary-based-on-business-type-capitalization':
@@ -1340,7 +1340,7 @@ const translations = {
       'Late renewal incurs 25% surcharge + 2% monthly interest',
     'bpl-legislative': 'Legislative',
     'bpl-letter-of-intent': 'Letter of Intent',
-    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'bpl-licensing-officer': 'Licensing Officer',
     'bpl-list-of-activitiesprogram': 'List of activities/program',
     'bpl-location': 'Location',
@@ -1362,7 +1362,7 @@ const translations = {
     'bpl-office': 'Office',
     'bpl-office-information': 'Office Information',
     'bpl-office-personnel': 'Office Personnel',
-    'bpl-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'bpl-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'bpl-official-receipt': 'Official Receipt',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Payment',
@@ -1455,13 +1455,13 @@ const translations = {
     'budget-contractor': 'Contractor',
     'budget-contribute-code-with-us': 'Contribute code with us',
     'budget-debt-service': 'Debt Service',
-    'budget-dpwh-infrastructure-projects-in-villasis': 'DPWH Infrastructure Projects in Villasis',
+    'budget-dpwh-infrastructure-projects-in-santotomas': 'DPWH Infrastructure Projects in Santo Tomas',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Economic Services',
     'budget-education': 'Education',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'budget-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'budget-environment': 'Environment',
     'budget-expenditure-allocation': 'Expenditure Allocation',
     'budget-external-sources': 'External Sources',
@@ -1485,14 +1485,14 @@ const translations = {
     'budget-interest-charges': 'Interest & Charges',
     'budget-jan-mar': 'Jan - Mar',
     'budget-legislative': 'Legislative',
-    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'budget-local-sources': 'Local Sources',
-    'budget-magat-river-bagahabag-section-villasis-pangasinan':
-      'Magat River, Bagahabag Section, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
-      'Magat River, Bangar Section 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
-      'Magat River, Bangar Section 2, Brgy. Bangar, Villasis, Pangasinan',
+    'budget-magat-river-bagahabag-section-santotomas-pangasinan':
+      'Magat River, Bagahabag Section, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-1-brgy-bangar-santotomas':
+      'Magat River, Bangar Section 1, Brgy. Bangar, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-2-brgy-bangar-santotomas':
+      'Magat River, Bangar Section 2, Brgy. Bangar, Santo Tomas, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Major development projects serving the community',
     'budget-national-government-projects': 'National Government Projects',
@@ -1540,15 +1540,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Contribute code with us',
     'cert-education': 'Education',
-    'cert-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'cert-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'cert-environment': 'Environment',
     'cert-freedom-of-information': 'Freedom of Information',
     'cert-health': 'Health',
     'cert-home': 'Home',
     'cert-infrastructure': 'Infrastructure',
-    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'cert-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'cert-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Ordinance Framework',
     'cert-privacy-policy': 'Privacy Policy',
@@ -1566,8 +1566,8 @@ const translations = {
     'cert-volunteer-with-us': 'Volunteer with us',
     'contact-accessibility': 'Accessibility',
     'contact-agriculture': 'Agriculture',
-    'contact-bfp-villasis': 'BFP Villasis',
-    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-santotomas': 'BFP Santo Tomas',
+    'contact-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Break',
     'contact-business': 'Business',
@@ -1575,11 +1575,11 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Contact',
-    'contact-dilg-villasis': 'DILG Villasis',
-    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-santotomas': 'DILG Santo Tomas',
+    'contact-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'contact-education': 'Education',
-    'contact-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'contact-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'contact-environment': 'Environment',
     'contact-for-medical-emergencies-and-hospital-inquiries':
       'For medical emergencies and hospital inquiries.',
@@ -1589,25 +1589,25 @@ const translations = {
     'contact-infrastructure': 'Infrastructure',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'contact-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'contact-lunch-break': 'Lunch Break',
-    'contact-magro-villasis': 'MAGRO Villasis',
-    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-santotomas': 'MAGRO Santo Tomas',
+    'contact-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'contact-mayors-office': "Mayor's Office",
     'contact-mayors-office-0917-595-1931': "Mayor's Office 0917 595 1931",
-    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
-    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'contact-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Medical Emergency Hotlines',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-villasis': 'MSWDO Villasis',
-    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'contact-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
     'contact-national-local-holidays': 'National & Local Holidays',
-    'contact-nuvelco-villasis': 'NUVELCO Villasis',
-    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'contact-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'contact-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
+    'contact-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'contact-open': 'Open',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Ordinance Framework',
@@ -1615,8 +1615,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-villasis': 'PNP Villasis',
-    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-santotomas': 'PNP Santo Tomas',
+    'contact-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'contact-privacy-policy': 'Privacy Policy',
     'contact-public-safety': 'Public Safety',
     'contact-quick-links': 'Quick Links',
@@ -1626,8 +1626,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Resolution Framework',
     'contact-resources': 'Resources',
-    'contact-rhu-villasis': 'RHU Villasis',
-    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-santotomas': 'RHU Santo Tomas',
+    'contact-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -1699,8 +1699,8 @@ const translations = {
     'cr-document-owner': 'Document Owner',
     'cr-education': 'Education',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'cr-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'cr-environment': 'Environment',
     'cr-fee': 'Fee',
     'cr-fees': 'Fees',
@@ -1720,14 +1720,14 @@ const translations = {
       'Issuance of marriage certificates and marriage license',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of birth, marriage, or death',
-    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
+    'cr-lcrsantotomasgovph': 'lcr@santotomas-pangasinan.com',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal process to legitimize children born out of wedlock',
     'cr-legitimation': 'Legitimation',
     'cr-legitimation-annotation': 'Legitimation Annotation',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal process by which children born out of wedlock are legitimized by the subsequent marriage of their parents. This is annotated on the child's birth certificate.",
-    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'cr-license-waiting': 'License Waiting',
     'cr-local-civil-registrar': 'Local Civil Registrar',
     'cr-location': 'Location',
@@ -1737,10 +1737,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Marriage License Requirements',
     'cr-municipal-civil-registrar': 'Municipal Civil Registrar',
     'cr-municipal-civil-registrars-office': "Municipal Civil Registrar's Office",
-    'cr-municipal-hall-ground-floor-villasis-pangasinan':
-      'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
+    'cr-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Municipal Hall, Ground Floor Santo Tomas, Pangasinan 3708',
     'cr-office-hours': 'Office Hours',
-    'cr-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'cr-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Ordinance Framework',
     'cr-ownerrelative': 'Owner/Relative',
@@ -1771,9 +1771,9 @@ const translations = {
     'cr-the-certificate-of-no-marriage-record-cenomar-is':
       'The Certificate of No Marriage Record (CENOMAR) is a certification issued by PSA stating that a person has no record of marriage. This is commonly required for marriage license applications, visa applications, and other legal purposes.',
     'cr-the-local-civil-registrar-handles-the':
-      'The Local Civil Registrar handles the registration of deaths and issuance of certified true copies of death certificates for deaths that occurred in Villasis.',
+      'The Local Civil Registrar handles the registration of deaths and issuance of certified true copies of death certificates for deaths that occurred in Santo Tomas.',
     'cr-the-local-civil-registrar-issues-certified-true':
-      'The Local Civil Registrar issues certified true copies of birth certificates for individuals whose births were registered in Villasis, Pangasinan.',
+      'The Local Civil Registrar issues certified true copies of birth certificates for individuals whose births were registered in Santo Tomas, Pangasinan.',
     'cr-the-local-civil-registrar-processes-petitions-for':
       'The Local Civil Registrar processes petitions for correction of clerical or typographical errors and change of first name in civil registry documents under RA 9048 and RA 10172.',
     'cr-the-local-civil-registrar-provides':
@@ -1838,8 +1838,8 @@ const translations = {
     'dc-education': 'Education',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': "Embalmer's Certification",
-    'dc-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'dc-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'dc-environment': 'Environment',
     'dc-fee': 'Fee',
     'dc-fee-summary': 'Fee Summary',
@@ -1867,17 +1867,17 @@ const translations = {
       'Is there a fee for death certificate registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Legislative',
-    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'dc-local-civil-registrar': 'Local Civil Registrar',
     'dc-marriage-certificate': 'Marriage Certificate',
     'dc-mho-certification-of-cause-of-death': 'MHO Certification of Cause of Death',
     'dc-mto-collection-officer': 'MTO Collection Officer',
-    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Municipal Hall, 2nd Floor Villasis, Pangasinan',
+    'dc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Municipal Hall, 2nd Floor Santo Tomas, Pangasinan',
     'dc-municipal-health-officer': 'Municipal Health Officer',
     'dc-need-help': 'Need Help?',
     'dc-office-information': 'Office Information',
-    'dc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'dc-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Officer',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -1955,8 +1955,8 @@ const translations = {
     'edu-education': 'Education',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ free and open-source productivity tools across 18 categories — from document processing and design to AI and development.',
-    'edu-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'edu-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'edu-environment': 'Environment',
     'edu-free-tools-for-education': 'Free Tools for Education',
     'edu-freedom-of-information': 'Freedom of Information',
@@ -1966,13 +1966,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Higher Educational Institutions',
     'edu-home': 'Home',
     'edu-infrastructure': 'Infrastructure',
-    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-santotomas-inc': 'Isaiah Christian Academy of Santo Tomas, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'edu-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Ordinance Framework',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -1983,7 +1983,7 @@ const translations = {
     'edu-quick-links': 'Quick Links',
     'edu-resolution-framework': 'Resolution Framework',
     'edu-resources': 'Resources',
-    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-santotomas-inc': 'Saint Louis College of Santo Tomas Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Department',
     'edu-saint-louis-school-high-school-department': 'Saint Louis School - High School Department',
     'edu-san-juan-elementary-school': 'San Juan Elementary School',
@@ -1994,12 +1994,12 @@ const translations = {
     'edu-sitemap': 'Sitemap',
     'edu-skip-to-main-content': 'Skip to main content',
     'edu-social-services': 'Social Services',
-    'edu-villasis-east-central-school': 'Villasis East Central School',
-    'edu-villasis-high-school': 'Villasis High School',
-    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
-    'edu-villasis-south-central-school': 'Villasis South Central School',
-    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
+    'edu-santotomas-east-central-school': 'Santo Tomas East Central School',
+    'edu-santotomas-high-school': 'Santo Tomas High School',
+    'edu-santotomas-institute-of-technology': 'Santo Tomas Institute of Technology',
+    'edu-santotomas-north-elementary-school': 'Santo Tomas North Elementary School',
+    'edu-santotomas-south-central-school': 'Santo Tomas South Central School',
+    'edu-santotomas-west-elementary-school': 'Santo Tomas West Elementary School',
     'edu-tax-payments': 'Tax Payments',
     'edu-terms-of-use': 'Terms of Use',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -2044,8 +2044,8 @@ const translations = {
     'eng-electrical-plans': 'Electrical Plans',
     'eng-electronics-permit': 'Electronics Permit',
     'eng-electronics-plans': 'Electronics Plans',
-    'eng-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'eng-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'eng-engineer-iii': 'Engineer III',
     'eng-engineering': 'Engineering',
     'eng-engineering-aide': 'Engineering Aide',
@@ -2071,17 +2071,17 @@ const translations = {
       'Key personnel handling building permit applications',
     'eng-latest-real-property-tax-receipt': 'Latest Real Property Tax Receipt',
     'eng-legislative': 'Legislative',
-    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'eng-mechanical-permit': 'Mechanical Permit',
     'eng-mun-engineering': 'Mun. Engineering',
     'eng-municipal-engineer': 'Municipal Engineer',
     'eng-municipal-engineering-office': 'Municipal Engineering Office',
-    'eng-municipal-engineering-office-municipal-hall-villasis':
-      'Municipal Engineering Office, Municipal Hall, Villasis',
+    'eng-municipal-engineering-office-municipal-hall-santotomas':
+      'Municipal Engineering Office, Municipal Hall, Santo Tomas',
     'eng-office': 'Office',
     'eng-office-information': 'Office Information',
     'eng-office-personnel': 'Office Personnel',
-    'eng-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'eng-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Ordinance Framework',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -2147,8 +2147,8 @@ const translations = {
       'Developing a comprehensive system plan to mitigate flooding and protect public health.',
     'env-drainage-sewerage-management': 'Drainage & Sewerage Management',
     'env-education': 'Education',
-    'env-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'env-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'env-environment': 'Environment',
     'env-fee': 'Fee:',
     'env-flood-control-mitigation': 'Flood Control & Mitigation',
@@ -2162,8 +2162,8 @@ const translations = {
       'Implementing the 10-Year Plan including waste collection, segregation, and environmental protection.',
     'env-infrastructure': 'Infrastructure',
     'env-key-environmental-services-and-initiatives': 'Key Environmental Services and Initiatives',
-    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'env-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'env-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Ordinance Framework',
     'env-privacy-policy': 'Privacy Policy',
@@ -2197,15 +2197,15 @@ const translations = {
     'err403-contact-us': 'Contact Us',
     'err403-contribute-code-with-us': 'Contribute code with us',
     'err403-education': 'Education',
-    'err403-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'err403-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'err403-environment': 'Environment',
     'err403-freedom-of-information': 'Freedom of Information',
     'err403-go-to-homepage': 'Go to Homepage',
     'err403-health': 'Health',
     'err403-infrastructure': 'Infrastructure',
-    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'err403-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err403-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Ordinance Framework',
     'err403-privacy-policy': 'Privacy Policy',
@@ -2232,15 +2232,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Contribute code with us',
     'err404-education': 'Education',
-    'err404-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'err404-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'err404-environment': 'Environment',
     'err404-freedom-of-information': 'Freedom of Information',
     'err404-go-to-homepage': 'Go to Homepage',
     'err404-health': 'Health',
     'err404-infrastructure': 'Infrastructure',
-    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'err404-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err404-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Ordinance Framework',
     'err404-page-not-found': 'Page Not Found',
@@ -2268,15 +2268,15 @@ const translations = {
     'err500-contact-us': 'Contact Us',
     'err500-contribute-code-with-us': 'Contribute code with us',
     'err500-education': 'Education',
-    'err500-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'err500-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'err500-environment': 'Environment',
     'err500-freedom-of-information': 'Freedom of Information',
     'err500-go-to-homepage': 'Go to Homepage',
     'err500-health': 'Health',
     'err500-infrastructure': 'Infrastructure',
-    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'err500-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err500-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Ordinance Framework',
     'err500-privacy-policy': 'Privacy Policy',
@@ -2326,11 +2326,11 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (for sole proprietorship) or SEC Registration (for corporation)',
     'faq-education': 'Education',
-    'faq-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'faq-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'faq-environment': 'Environment',
-    'faq-for-birth-certificates-registered-in-villasis-it':
-      'For birth certificates registered in Villasis, it typically takes 15-30 minutes while you wait, provided the record is readily available.',
+    'faq-for-birth-certificates-registered-in-santotomas-it':
+      'For birth certificates registered in Santo Tomas, it typically takes 15-30 minutes while you wait, provided the record is readily available.',
     'faq-freedom-of-information': 'Freedom of Information',
     'faq-go-to-the-municipal-social-welfare-and':
       'Go to the Municipal Social Welfare and Development Office (MSWDO) with:',
@@ -2348,9 +2348,9 @@ const translations = {
       'I found a broken link or error on this website. How do I report it?',
     'faq-infrastructure': 'Infrastructure',
     'faq-is-this-website-mobilefriendly': 'Is this website mobile-friendly?',
-    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'faq-location-sketchmap': 'Location Sketch/Map',
-    'faq-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'faq-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Ordinance Framework',
@@ -2358,8 +2358,8 @@ const translations = {
     'faq-privacy-policy': 'Privacy Policy',
     'faq-public-safety': 'Public Safety',
     'faq-quick-links': 'Quick Links',
-    'faq-ramon-has-made-the-villasis-project-open-source':
-      'Ramon has made the Villasis Project open source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, data researcher, designer, content writer, translator, or a concerned citizen of Villasis, your participation helps shape the project for all.',
+    'faq-ramon-has-made-the-santotomas-project-open-source':
+      'Ramon has made the Santo Tomas Project open source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, data researcher, designer, content writer, translator, or a concerned citizen of Santo Tomas, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Resolution Framework',
     'faq-resources': 'Resources',
@@ -2380,30 +2380,30 @@ const translations = {
     'faq-visit-the-municipal-treasurers-office-at-the':
       "Visit the Municipal Treasurer's Office at the Municipal Hall with your Tax Declaration or latest Official Receipt. Payment is in cash. Property taxes are due quarterly, but you may pay annually to avail of discounts.",
     'faq-volunteer-with-us': 'Volunteer with us',
-    'faq-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'faq-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'faq-what-are-the-office-hours-of-the-municipal-hall':
       'What are the office hours of the Municipal Hall?',
     'faq-what-benefits-do-senior-citizens-receive': 'What benefits do senior citizens receive?',
-    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
-      'What do I need to start a new business in Villasis?',
+    'faq-what-do-i-need-to-start-a-new-business-in-santotomas':
+      'What do I need to start a new business in Santo Tomas?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What is the difference between PSA and local civil registrar certificates?',
     'faq-what-payment-methods-are-accepted': 'What payment methods are accepted?',
     'faq-when-should-i-renew-my-business-permit': 'When should I renew my business permit?',
-    'faq-who-developed-better-villasis': 'Who developed BetterVillasis?',
-    'faq-yes-better-villasis-is-fully-responsive-and':
-      'Yes! BetterVillasis is fully responsive and optimized for mobile phones, tablets, and desktop computers.',
+    'faq-who-developed-better-santotomas': 'Who developed BetterSantoTomas?',
+    'faq-yes-better-santotomas-is-fully-responsive-and':
+      'Yes! BetterSantoTomas is fully responsive and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, but they must bring:',
     'gov-accessibility': 'Accessibility',
-    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
+    'gov-accountingsantotomasgovph': 'accounting@santotomas-pangasinan.com',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Agricultural loans, crop insurance, fertilizer assistance',
     'gov-agriculture': 'Agriculture',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agriculture, Aquaculture & Food Security, Overseas Filipino Workers Affairs',
-    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
-    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'gov-agrisantotomasgovph': 'agri@santotomas-pangasinan.com',
+    'gov-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -2412,10 +2412,10 @@ const translations = {
     'gov-bascaran': 'Bascaran',
     'gov-birth-death-marriage-certificates-cenomar': 'Birth, death, marriage certificates, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
+    'gov-bplssantotomasgovph': 'bpls@santotomas-pangasinan.com',
     'gov-budget-preparation-appropriations-fiscal':
       'Budget preparation, appropriations, fiscal management',
-    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
+    'gov-budgetsantotomasgovph': 'budget@santotomas-pangasinan.com',
     'gov-building-permits-construction-permits':
       'Building permits, construction permits, infrastructure',
     'gov-business': 'Business',
@@ -2424,7 +2424,7 @@ const translations = {
       "Business permits, Mayor's clearance, licensing",
     'gov-certificates': 'Certificates',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregsantotomasgovph': 'civilreg@santotomas-pangasinan.com',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -2440,9 +2440,9 @@ const translations = {
     'gov-education': 'Education',
     'gov-education-science-technology-transportation':
       'Education, Science & Technology, Transportation, Commerce, Trade & Industry',
-    'gov-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
-    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
+    'gov-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
+    'gov-engineersantotomasgovph': 'engineer@santotomas-pangasinan.com',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Records & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Environment',
@@ -2453,7 +2453,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Games, Entertainment & Amusement, Internal Affairs',
     'gov-government': 'Government',
-    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gov-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gov-health': 'Health',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Health & Sanitation, Finance Appropriation and Budget',
@@ -2473,7 +2473,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmosantotomasgovph': 'hrmo@santotomas-pangasinan.com',
     'gov-human-resource-management': 'Human Resource Management',
     'gov-indigenous-people-affairs': 'Indigenous People Affairs',
     'gov-infrastructure': 'Infrastructure',
@@ -2505,15 +2505,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Good Governance, Justice, Human Rights, Environmental Management',
     'gov-legislative-branch': 'Legislative Branch',
-    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ng mga Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, entrance fees, vendor services, CTC',
-    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
-    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
+    'gov-mdrrmosantotomasgovph': 'mdrrmo@santotomas-pangasinan.com',
+    'gov-mhosantotomasgovph': 'mho@santotomas-pangasinan.com',
+    'gov-mpdosantotomasgovph': 'mpdo@santotomas-pangasinan.com',
+    'gov-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'gov-municipal-accounting-office': 'Municipal Accounting Office',
     'gov-municipal-agriculture-office': 'Municipal Agriculture Office',
     'gov-municipal-assessors-office': "Municipal Assessor's Office",
@@ -2525,7 +2525,7 @@ const translations = {
     'gov-municipal-offices': 'Municipal Offices',
     'gov-municipal-planning-development': 'Municipal Planning & Development',
     'gov-municipal-treasurers-office': "Municipal Treasurer's Office",
-    'gov-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'gov-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Ordinance Framework',
     'gov-osmea': 'Osmeña',
@@ -2564,14 +2564,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax payments, real property tax, revenue collection',
     'gov-terms-of-use': 'Terms of Use',
-    'gov-the-executive-officials-leading-villasiss-governance':
-      "The executive officials leading Villasis's governance",
-    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
+    'gov-the-executive-officials-leading-santotomass-governance':
+      "The executive officials leading Santo Tomas's governance",
+    'gov-treasurersantotomasgovph': 'treasurer@santotomas-pangasinan.com',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health certificates, medical assistance',
-    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'gov-view-job-vacancies': 'View Job Vacancies',
     'gov-view-services': 'View Services',
     'gov-volunteer-with-us': 'Volunteer with us',
@@ -2630,8 +2630,8 @@ const translations = {
     'gs-education': 'Education',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Services',
-    'gs-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'gs-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Environment',
     'gs-equipment': 'Equipment',
@@ -2649,7 +2649,7 @@ const translations = {
     'gs-gso-head': 'GSO Head',
     'gs-gso-personnel': 'GSO Personnel',
     'gs-gso-staff': 'GSO Staff',
-    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gs-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gs-health': 'Health',
     'gs-heavy-duty': 'Heavy Duty',
     'gs-heavy-equipment-operator': 'Heavy Equipment Operator',
@@ -2659,7 +2659,7 @@ const translations = {
     'gs-industrial': 'Industrial',
     'gs-infrastructure': 'Infrastructure',
     'gs-issuance-of-purchase-order-po': 'Issuance of Purchase Order (PO)',
-    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gs-light-vehicle-driver': 'Light Vehicle Driver',
     'gs-location': 'Location',
     'gs-mayors-office': "Mayor's Office",
@@ -2669,8 +2669,8 @@ const translations = {
     'gs-municipal-accounting': 'Municipal Accounting',
     'gs-municipal-engineering': 'Municipal Engineering',
     'gs-municipal-general-services-office': 'Municipal General Services Office',
-    'gs-municipal-hall-ground-floor-villasis-pangasinan':
-      'Municipal Hall, Ground Floor Villasis, Pangasinan 3708',
+    'gs-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Municipal Hall, Ground Floor Santo Tomas, Pangasinan 3708',
     'gs-municipal-treasurer': 'Municipal Treasurer',
     'gs-municipal-vehicles-available-for-official-use-and':
       'Municipal vehicles available for official use and public rental',
@@ -2679,7 +2679,7 @@ const translations = {
     'gs-office-hours': 'Office Hours',
     'gs-office-personnel': 'Office Personnel',
     'gs-office-staff-and-service-personnel': 'Office staff and service personnel',
-    'gs-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'gs-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'gs-official-receipt-approved-request': 'Official Receipt, Approved Request',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -2773,21 +2773,21 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Education',
-    'health-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'health-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'health-environment': 'Environment',
     'health-freedom-of-information': 'Freedom of Information',
     'health-health': 'Health',
     'health-home': 'Home',
     'health-infrastructure': 'Infrastructure',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'health-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Services Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-villasis': 'National Highway, Villasis',
+    'health-national-highway-santotomas': 'National Highway, Santo Tomas',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'health-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Ordinance Framework',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -2826,7 +2826,7 @@ const translations = {
     'health-volunteer-with-us': 'Volunteer with us',
     'home-13980-hectares': '13,980 hectares',
     'home-16270-km': '162.70 km²',
-    'home-1st-class': '1st Class',
+    'home-4th Class': '4th Class',
     'home-2024-census': '2024 Census',
     'home-28': '28°',
     'home-29': '29°',
@@ -2838,7 +2838,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Birth Certificate',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-villasis': 'Brief History of Villasis',
+    'home-brief-history-of-santotomas': 'Brief History of Santo Tomas',
     'home-browse-complete-directory': 'Browse complete directory',
     'home-browse-services': 'Browse Services',
     'home-business': 'Business',
@@ -2849,11 +2849,11 @@ const translations = {
     'home-contact-us': 'Contact Us',
     'home-create-account': 'Create Account',
     'home-education': 'Education',
-    'home-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'home-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'home-environment': 'Environment',
     'home-father-alejandro-vidal': 'Father Alejandro Vidal',
-    'home-fetching-the-latest-news-from-villasis': 'Fetching the latest news from Villasis.',
+    'home-fetching-the-latest-news-from-santotomas': 'Fetching the latest news from Santo Tomas.',
     'home-find-a-service': 'Find a Service',
     'home-freedom-of-information': 'Freedom of Information',
     'home-governor-general-antonio-urbiztondo-declared':
@@ -2870,26 +2870,26 @@ const translations = {
     'home-history-1853':
       'The first Ilocanos arrived, brought by Don Diego Lumicao, a former gobernadorcillo.',
     'home-history-1889':
-      'Renamed Villasis in honor of Governor General Ramon Villasis y Llanderal. The town was redeveloped by Father Juan Villaverde with 14 parallel wide streets, each 20 meters wide, forming 100 square blocks.',
+      'Renamed Santo Tomas in honor of Governor General Ramon Santo Tomas y Llanderal. The town was redeveloped by Father Juan Villaverde with 14 parallel wide streets, each 20 meters wide, forming 100 square blocks.',
     'home-history-1957':
-      "The barrios of Ibung and Bintawan were separated to form the town of Ibung, later renamed as Villaverde. Villasis's land area was reduced to 13,980 hectares.",
+      "The barrios of Ibung and Bintawan were separated to form the town of Ibung, later renamed as Villaverde. Santo Tomas's land area was reduced to 13,980 hectares.",
     'home-ilocanos-arrived': 'Ilocanos arrived',
     'home-income-classification': 'Income Classification',
     'home-infrastructure': 'Infrastructure',
-    'home-interactive-map-showing-the-location-of-villasis':
-      'Interactive map showing the location of Villasis Municipal Hall in Pangasinan, Philippines. The map is centered at coordinates 16.5167°N, 121.1833°E. Use the plus and minus buttons or keyboard arrows to navigate the map.',
+    'home-interactive-map-showing-the-location-of-santotomas':
+      'Interactive map showing the location of Santo Tomas Municipal Hall in Pangasinan, Philippines. The map is centered at coordinates 16.5167°N, 121.1833°E. Use the plus and minus buttons or keyboard arrows to navigate the map.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is required to view the interactive map.',
     'home-land-area': 'Land Area',
-    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'home-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'home-loading': 'Loading',
     'home-loading-updates': 'Loading updates...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'home-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'home-municipality': 'Municipality',
-    'home-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'home-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'home-once-the-largest': 'Once the Largest',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Ordinance Framework',
@@ -2900,7 +2900,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick access to frequently requested municipal services',
     'home-quick-links': 'Quick Links',
-    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-santotomas-y-llanderal': 'Ramon Santo Tomas y Llanderal',
     'home-real-property-tax': 'Real Property Tax',
     'home-resolution-framework': 'Resolution Framework',
     'home-resources': 'Resources',
@@ -2909,25 +2909,25 @@ const translations = {
     'home-sitemap': 'Sitemap',
     'home-skip-to-main-content': 'Skip to main content',
     'home-social-services': 'Social Services',
-    'home-villasis': 'Villasis',
-    'home-villasis-at-a-glance': 'Villasis at a Glance',
-    'home-villasis-municipal-hall-pangasinan-3708': 'Villasis Municipal Hall, Pangasinan 3708',
-    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-villasis-was-the-largest-municipality-in-the':
-      'Villasis was the largest municipality in the province until Caliat and Bintawan were separated to become Quezon and Villaverde respectively.',
+    'home-santotomas': 'Santo Tomas',
+    'home-santotomas-at-a-glance': 'Santo Tomas at a Glance',
+    'home-santotomas-municipal-hall-pangasinan-3708': 'Santo Tomas Municipal Hall, Pangasinan 3708',
+    'home-santotomas-pangasinan-3708': 'Santo Tomas, Pangasinan 3708',
+    'home-santotomas-was-the-largest-municipality-in-the':
+      'Santo Tomas was the largest municipality in the province until Caliat and Bintawan were separated to become Quezon and Villaverde respectively.',
     'home-tax-payments': 'Tax Payments',
     'home-terms-of-use': 'Terms of Use',
     'home-the-1889-redevelopment-created-a-grid-of-100':
       'The 1889 redevelopment created a grid of 100 square blocks, each with an aggregate area of one hectare, with streets running north-south and east-west.',
     'home-total-municipal-area': 'Total Municipal Area',
     'home-urban-planning': 'Urban Planning',
-    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'home-view-all': 'View All',
     'home-view-all-officials': 'View All Officials',
-    'home-view-villasis-on-openstreetmap': 'View Villasis on OpenStreetMap',
+    'home-view-santotomas-on-openstreetmap': 'View Santo Tomas on OpenStreetMap',
     'home-view-statistics': 'View Statistics',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-villasis': 'Weather and Map of Villasis',
+    'home-weather-and-map-of-santotomas': 'Weather and Map of Santo Tomas',
     'hrm-10-minutes': '10 minutes',
     'hrm-105-days-for-female-employees': '105 days for female employees',
     'hrm-12-days': '1-2 days',
@@ -2972,8 +2972,8 @@ const translations = {
     'hrm-education': 'Education',
     'hrm-employee-id': 'Employee ID',
     'hrm-employee-id-for-current-employees': 'Employee ID (for current employees)',
-    'hrm-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'hrm-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'hrm-environment': 'Environment',
     'hrm-fee-free': 'Fee: Free',
     'hrm-fee-free-for-current-employees': 'Fee: Free for current employees',
@@ -2993,7 +2993,7 @@ const translations = {
     'hrm-hrmo-staff': 'HRMO Staff',
     'hrm-human-resource-management-section': 'Human Resource Management Section',
     'hrm-human-resource-management-section-mayors-office':
-      "Human Resource Management Section, Mayor's Office, Municipal Hall, Villasis, Pangasinan",
+      "Human Resource Management Section, Mayor's Office, Municipal Hall, Santo Tomas, Pangasinan",
     'hrm-important-notes': 'Important Notes',
     'hrm-infrastructure': 'Infrastructure',
     'hrm-issuance-of-certificate-of-employment': 'Issuance of Certificate of Employment',
@@ -3008,7 +3008,7 @@ const translations = {
     'hrm-leave-processing': 'Leave Processing',
     'hrm-leave-type': 'Leave Type',
     'hrm-legislative': 'Legislative',
-    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'hrm-location': 'Location',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': "Mayor's Office",
@@ -3023,7 +3023,7 @@ const translations = {
     'hrm-office-personnel': 'Office Personnel',
     'hrm-official-certification-of-current-or-previous':
       'Official certification of current or previous employment status',
-    'hrm-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'hrm-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'hrm-official-record-of-employment-history-for-lgu':
       'Official record of employment history for LGU employees',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -3105,8 +3105,8 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Contribute code with us',
     'infra-education': 'Education',
-    'infra-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'infra-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'infra-engineering-services': 'Engineering Services',
     'infra-environment': 'Environment',
     'infra-fee': 'Fee:',
@@ -3114,12 +3114,12 @@ const translations = {
     'infra-health': 'Health',
     'infra-home': 'Home',
     'infra-infrastructure': 'Infrastructure',
-    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'infra-municipal-engineering-office': 'Municipal Engineering Office',
     'infra-municipal-general-services-office': 'Municipal General Services Office',
     'infra-municipal-planning-development': 'Municipal Planning & Development',
     'infra-occupancy-permit': 'Occupancy Permit',
-    'infra-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'infra-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Ordinance Framework',
     'infra-privacy-policy': 'Privacy Policy',
@@ -3169,8 +3169,8 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detailed discussion and debate on the proposed ordinance',
     'leg-education': 'Education',
-    'leg-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'leg-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'leg-environment': 'Environment',
     'leg-expressions-of-the-legislative-bodys-will-or':
       "Expressions of the legislative body's will or opinion on specific matters, often used for commendations, requests, or policy positions.",
@@ -3209,7 +3209,7 @@ const translations = {
       'Ordinance takes effect and is enforced within the municipality',
     'leg-ordinances': 'Ordinances',
     'leg-ordinances-and-resolutions-of-the-sangguniang':
-      'Ordinances and resolutions of the Sangguniang Bayan ng Villasis',
+      'Ordinances and resolutions of the Sangguniang Bayan ng Santo Tomas',
     'leg-posting-publication': 'Posting / Publication',
     'leg-posting-transmittal': 'Posting / Transmittal',
     'leg-privacy-policy': 'Privacy Policy',
@@ -3291,7 +3291,7 @@ const translations = {
     'magri-certification-of-farm-location-and-area-cultivated':
       'Certification of farm location and area cultivated',
     'magri-certification-that-individual-is-a-registered':
-      'Certification that individual is a registered farmer in Villasis',
+      'Certification that individual is a registered farmer in Santo Tomas',
     'magri-certifications': 'Certifications',
     'magri-certified-seeds-distribution': 'Certified Seeds Distribution',
     'magri-citizens-charter': "Citizen's Charter",
@@ -3321,13 +3321,13 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Distribution of tilapia, carp, and other fingerlings',
     'magri-education': 'Education',
-    'magri-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'magri-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'magri-environment': 'Environment',
     'magri-farm-location-certification': 'Farm Location Certification',
     'magri-farm-machinery-services': 'Farm Machinery Services',
     'magri-farm-registration-certifications-and-agricultural':
-      'Farm registration, certifications, and agricultural programs for Villasis farmers',
+      'Farm registration, certifications, and agricultural programs for Santo Tomas farmers',
     'magri-farmer-certification': 'Farmer Certification',
     'magri-farmers-field-school': 'Farmers Field School',
     'magri-farmers-organization': 'Farmers Organization',
@@ -3360,7 +3360,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Lease Contract',
     'magri-legislative': 'Legislative',
-    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'magri-linkage-to-organic-markets-and-buyers': 'Linkage to organic markets and buyers',
     'magri-livestock': 'Livestock',
     'magri-livestock-program': 'Livestock Program',
@@ -3376,14 +3376,14 @@ const translations = {
     'magri-mun-agriculture': 'Mun. Agriculture',
     'magri-municipal-agriculture-office': 'Municipal Agriculture Office',
     'magri-municipal-agriculture-office-municipal-hall':
-      'Municipal Agriculture Office, Municipal Hall, Villasis, Pangasinan',
+      'Municipal Agriculture Office, Municipal Hall, Santo Tomas, Pangasinan',
     'magri-municipal-hall': 'Municipal Hall',
     'magri-no-payment-required': 'No Payment Required',
     'magri-office': 'Office',
     'magri-office-information': 'Office Information',
     'magri-official-certifications-issued-by-the-municipal':
       'Official certifications issued by the Municipal Agriculture Office',
-    'magri-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'magri-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'magri-official-production-records-for-loan-and':
       'Official production records for loan and insurance purposes',
     'magri-old-rsbsa-form-reference-number': 'Old RSBSA Form / Reference Number',
@@ -3445,8 +3445,8 @@ const translations = {
       'Support for organic farming practices and certification',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Support for PGS and third-party organic certification',
-    'magri-support-programs-for-corn-farmers-in-villasis':
-      'Support programs for corn farmers in Villasis',
+    'magri-support-programs-for-corn-farmers-in-santotomas':
+      'Support programs for corn farmers in Santo Tomas',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Support programs for rice farmers under the Rice Competitiveness Enhancement Fund (RCEF)',
     'magri-support-services-for-fisherfolk-and-aquaculture':
@@ -3520,8 +3520,8 @@ const translations = {
     'market-duration': 'Duration',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Office',
     'market-education': 'Education',
-    'market-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'market-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'market-entrance-fees': 'Entrance Fees',
     'market-entrance-fees-are-based-on-goods-being-sold':
       'Entrance fees are based on goods being sold',
@@ -3565,7 +3565,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key personnel handling public market services',
     'market-legislative': 'Legislative',
-    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'market-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'market-location': 'Location',
     'market-market-clearance': 'Market Clearance',
     'market-market-collector': 'Market Collector',
@@ -3577,7 +3577,7 @@ const translations = {
     'market-office-head': 'Office Head',
     'market-office-information': 'Office Information',
     'market-office-personnel': 'Office Personnel',
-    'market-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'market-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Ordinance Framework',
     'market-other-merchandise': 'Other Merchandise',
@@ -3609,8 +3609,8 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Secure and fill out Public Market complaint form and submit to the Market Supervisor',
     'market-seedo-head': 'SEEDO Head',
-    'market-seedo-office-public-market-villasis-pangasinan':
-      'SEEDO Office, Public Market, Villasis, Pangasinan',
+    'market-seedo-office-public-market-santotomas-pangasinan':
+      'SEEDO Office, Public Market, Santo Tomas, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Public Market',
     'market-select-a-service-to-view-the-detailed-process-and':
       'Select a service to view the detailed process and requirements',
@@ -3682,8 +3682,8 @@ const translations = {
     'mbudget-documents-required': 'Documents Required',
     'mbudget-duration': 'Duration',
     'mbudget-education': 'Education',
-    'mbudget-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mbudget-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure all documents are complete before submission',
     'mbudget-environment': 'Environment',
@@ -3699,15 +3699,15 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key personnel handling budget office services',
     'mbudget-legislative': 'Legislative',
-    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mbudget-local-school-board-ordinance': 'Local School Board Ordinance',
     'mbudget-location': 'Location',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Budget',
     'mbudget-municipal-budget-office': 'Municipal Budget Office',
-    'mbudget-municipal-budget-office-municipal-hall-villasis':
-      'Municipal Budget Office, Municipal Hall, Villasis, Pangasinan',
+    'mbudget-municipal-budget-office-municipal-hall-santotomas':
+      'Municipal Budget Office, Municipal Hall, Santo Tomas, Pangasinan',
     'mbudget-municipal-budget-officer': 'Municipal Budget Officer',
     'mbudget-municipal-hall': 'Municipal Hall',
     'mbudget-obligation-request': 'Obligation Request',
@@ -3719,7 +3719,7 @@ const translations = {
     'mbudget-office': 'Office',
     'mbudget-office-information': 'Office Information',
     'mbudget-office-personnel': 'Office Personnel',
-    'mbudget-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mbudget-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mbudget-official-receipt': 'Official Receipt',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Ordinance Framework',
@@ -3845,8 +3845,8 @@ const translations = {
     'mc-duration': 'Duration',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Education',
-    'mc-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mc-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mc-environment': 'Environment',
     'mc-fee': 'Fee',
     'mc-fifteen-15-days': 'fifteen (15) days',
@@ -3854,7 +3854,7 @@ const translations = {
       'Follow these steps to register your marriage certificate',
     'mc-for-delayed-registration': 'For Delayed Registration',
     'mc-for-engaged-couples-intending-to-get-married-in':
-      'For engaged couples intending to get married in Villasis',
+      'For engaged couples intending to get married in Santo Tomas',
     'mc-for-timely-registration-within-1530-days': 'For Timely Registration (Within 15/30 Days)',
     'mc-forms-for-marriage-license-application': 'Forms for marriage license application',
     'mc-free': 'Free',
@@ -3878,18 +3878,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the marriage license',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Legislative',
-    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mc-license-validity': 'License Validity',
     'mc-local-civil-registrar': 'Local Civil Registrar',
     'mc-marriage-certificate-local-registration': 'Marriage Certificate (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Staff',
     'mc-mto-collection-officer': 'MTO Collection Officer',
-    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Municipal Hall, 2nd Floor Villasis, Pangasinan',
+    'mc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Municipal Hall, 2nd Floor Santo Tomas, Pangasinan',
     'mc-nationwide': 'Nationwide',
     'mc-need-help': 'Need Help?',
     'mc-office-information': 'Office Information',
-    'mc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mc-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mc-official-receipt': 'Official Receipt',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Officer',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -4023,8 +4023,8 @@ const translations = {
       'Download the marriage license application form',
     'mcr-duration': 'Duration',
     'mcr-education': 'Education',
-    'mcr-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mcr-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mcr-environment': 'Environment',
     'mcr-fee': 'Fee',
     'mcr-fee-per-copy': 'Fee per Copy',
@@ -4045,7 +4045,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal Capacity to Contract Marriage from Embassy',
     'mcr-legislative': 'Legislative',
-    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mcr-location': 'Location',
     'mcr-marriage-certificate': 'Marriage Certificate',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -4065,7 +4065,7 @@ const translations = {
     'mcr-municipal-civil-registrar': 'Municipal Civil Registrar',
     'mcr-municipal-civil-registrars-office': "Municipal Civil Registrar's Office",
     'mcr-municipal-civil-registrars-office-2nd-floor':
-      "Municipal Civil Registrar's Office, 2nd Floor, Municipal Hall, Villasis, Pangasinan",
+      "Municipal Civil Registrar's Office, 2nd Floor, Municipal Hall, Santo Tomas, Pangasinan",
     'mcr-municipal-hall-2f': 'Municipal Hall, 2F',
     'mcr-nbipolice-clearance': 'NBI/Police Clearance',
     'mcr-negative-certification-from-psa': 'Negative Certification from PSA',
@@ -4075,7 +4075,7 @@ const translations = {
     'mcr-office-head': 'Office Head',
     'mcr-office-information': 'Office Information',
     'mcr-office-personnel': 'Office Personnel',
-    'mcr-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mcr-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mcr-official-receipt': 'Official Receipt',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Payment',
@@ -4101,11 +4101,11 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Clerical Error Correction',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Register births and deaths within 30 days to avoid penalties',
-    'mcr-registration-of-birth-for-children-born-in-villasis':
-      'Registration of birth for children born in Villasis, Pangasinan',
+    'mcr-registration-of-birth-for-children-born-in-santotomas':
+      'Registration of birth for children born in Santo Tomas, Pangasinan',
     'mcr-registration-of-death': 'Registration of Death',
     'mcr-registration-of-death-for-persons-who-died-in':
-      'Registration of death for persons who died in Villasis, Pangasinan',
+      'Registration of death for persons who died in Santo Tomas, Pangasinan',
     'mcr-registration-of-live-birth': 'Registration of Live Birth',
     'mcr-registration-of-marriage': 'Registration of Marriage',
     'mcr-registration-officer': 'Registration Officer',
@@ -4114,7 +4114,7 @@ const translations = {
     'mcr-representatives-must-have-authorization-letter':
       'Representatives must have authorization letter and valid IDs',
     'mcr-request-for-certified-true-copies-of-civil':
-      'Request for certified true copies of civil registry documents registered in Villasis',
+      'Request for certified true copies of civil registry documents registered in Santo Tomas',
     'mcr-requirements': 'Requirements',
     'mcr-resolution-framework': 'Resolution Framework',
     'mcr-resources': 'Resources',
@@ -4186,8 +4186,8 @@ const translations = {
     'mgs-duration': 'Duration',
     'mgs-education': 'Education',
     'mgs-electricity': 'Electricity',
-    'mgs-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mgs-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mgs-environment': 'Environment',
     'mgs-equipment-accountability-is-strictly-enforced':
       'Equipment accountability is strictly enforced',
@@ -4211,7 +4211,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key personnel handling general services operations',
     'mgs-legislative': 'Legislative',
-    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mgs-light-vehicle': 'Light Vehicle',
     'mgs-light-vehicles': 'Light Vehicles',
     'mgs-location': 'Location',
@@ -4225,13 +4225,13 @@ const translations = {
     'mgs-motorcycles': 'Motorcycles',
     'mgs-municipal-general-services-office': 'Municipal General Services Office',
     'mgs-municipal-general-services-office-municipal-hall':
-      'Municipal General Services Office, Municipal Hall, Villasis, Pangasinan',
+      'Municipal General Services Office, Municipal Hall, Santo Tomas, Pangasinan',
     'mgs-municipal-hall': 'Municipal Hall',
     'mgs-none': 'None',
     'mgs-office': 'Office',
     'mgs-office-information': 'Office Information',
     'mgs-office-personnel': 'Office Personnel',
-    'mgs-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mgs-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Operators Pool',
     'mgs-ordinance-framework': 'Ordinance Framework',
@@ -4302,8 +4302,8 @@ const translations = {
     'mgs-volunteer-with-us': 'Volunteer with us',
     'mgs-water': 'Water',
     'mpdo-12-days': '1-2 Days',
-    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
-      '2nd Floor, Municipal Hall, Villasis, Pangasinan',
+    'mpdo-2nd-floor-municipal-hall-santotomas-pangasinan':
+      '2nd Floor, Municipal Hall, Santo Tomas, Pangasinan',
     'mpdo-30-days': '30+ Days',
     'mpdo-510-days': '5-10 Days',
     'mpdo-8am-5pm': '8AM - 5PM',
@@ -4349,8 +4349,8 @@ const translations = {
     'mpdo-downloadable-resources': 'Downloadable Resources',
     'mpdo-duly-accomplished-application-form': 'Duly accomplished Application Form',
     'mpdo-education': 'Education',
-    'mpdo-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mpdo-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mpdo-environment': 'Environment',
     'mpdo-environmental-compliance-certificate-if-required':
       'Environmental Compliance Certificate (if required)',
@@ -4372,7 +4372,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Land Use Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Real Property Tax Receipt',
     'mpdo-legislative': 'Legislative',
-    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mpdo-location': 'Location',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -4382,7 +4382,7 @@ const translations = {
     'mpdo-municipal-planning-and-development-office': 'Municipal Planning and Development Office',
     'mpdo-office': 'Office',
     'mpdo-office-information': 'Office Information',
-    'mpdo-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mpdo-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mpdo-ongoing': 'Ongoing',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Ordinance Framework',
@@ -4505,8 +4505,8 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       'Emergency financial assistance for various needs',
     'mswdo-employment-facilitation-ef': 'Employment Facilitation (EF)',
-    'mswdo-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mswdo-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mswdo-enrollment-requirements': 'Enrollment Requirements',
     'mswdo-environment': 'Environment',
     'mswdo-families-in-crisis-situations': 'Families in crisis situations',
@@ -4546,7 +4546,7 @@ const translations = {
     'mswdo-infrastructure': 'Infrastructure',
     'mswdo-interest': 'Interest',
     'mswdo-legal-assistance': 'Legal Assistance',
-    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdo-livelihood': 'Livelihood',
     'mswdo-loan-amount': 'Loan Amount',
     'mswdo-location': 'Location',
@@ -4556,7 +4556,7 @@ const translations = {
     'mswdo-medical-assistance': 'Medical Assistance',
     'mswdo-microenterprise-development-md': 'Microenterprise Development (MD)',
     'mswdo-mswdo-head': 'MSWDO Head',
-    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'mswdo-municipal-social-welfare-and-development-office':
       'Municipal Social Welfare and Development Office',
     'mswdo-municipal-social-welfare-officer': 'Municipal Social Welfare Officer',
@@ -4572,7 +4572,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Nutritious snacks and meals during day care hours.',
     'mswdo-office-hours': 'Office Hours',
-    'mswdo-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mswdo-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Ordinance Framework',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -4745,8 +4745,8 @@ const translations = {
     'mswdosvc-education': 'Education',
     'mswdosvc-educational-assistance': 'Educational assistance',
     'mswdosvc-emergency-cases-are-given-priority': 'Emergency cases are given priority',
-    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'mswdosvc-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Encoding and processing of PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
       'Encoding and processing of Senior Citizen ID',
@@ -4788,7 +4788,7 @@ const translations = {
       'Key personnel handling social welfare services',
     'mswdosvc-legal-assistance-referral': 'Legal assistance referral',
     'mswdosvc-legislative': 'Legislative',
-    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood assistance programs',
     'mswdosvc-location': 'Location',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -4798,8 +4798,8 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical assistance)',
     'mswdosvc-mswdo-head': 'MSWDO Head',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
-      'MSWDO Office, 2nd Floor, Municipal Hall, Villasis, Pangasinan',
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-santotomas':
+      'MSWDO Office, 2nd Floor, Municipal Hall, Santo Tomas, Pangasinan',
     'mswdosvc-mswdo-services': 'MSWDO Services',
     'mswdosvc-municipal-hall-2nd-floor': 'Municipal Hall, 2nd Floor',
     'mswdosvc-municipal-social-welfare-development-office':
@@ -4808,7 +4808,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Office Head / Social Welfare Officer',
     'mswdosvc-office-information': 'Office Information',
     'mswdosvc-office-personnel': 'Office Personnel',
-    'mswdosvc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'mswdosvc-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Ordinance Framework',
     'mswdosvc-osca-focal-person': 'OSCA Focal Person',
@@ -4823,7 +4823,7 @@ const translations = {
     'mswdosvc-processing-information': 'Processing Information',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       "Programs and services for women's welfare and protection",
-    'mswdosvc-proof-of-residence-in-villasis': 'Proof of residence in Villasis',
+    'mswdosvc-proof-of-residence-in-santotomas': 'Proof of residence in Santo Tomas',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Provision of immediate intervention/assistance',
     'mswdosvc-public-safety': 'Public Safety',
@@ -4917,20 +4917,20 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Contribute code with us',
     'news-education': 'Education',
-    'news-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'news-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'news-environment': 'Environment',
-    'news-fetching-news-and-updates-from-villasis': 'Fetching news and updates from Villasis.',
+    'news-fetching-news-and-updates-from-santotomas': 'Fetching news and updates from Santo Tomas.',
     'news-freedom-of-information': 'Freedom of Information',
     'news-health': 'Health',
     'news-home': 'Home',
     'news-infrastructure': 'Infrastructure',
-    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'news-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'news-loading': 'Loading',
     'news-loading-news': 'Loading news...',
     'news-news': 'News',
     'news-news-updates': 'News & Updates',
-    'news-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'news-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Ordinance Framework',
     'news-privacy-policy': 'Privacy Policy',
@@ -4943,7 +4943,7 @@ const translations = {
     'news-skip-to-main-content': 'Skip to main content',
     'news-social-services': 'Social Services',
     'news-stay-informed-about-the-latest-happenings-in':
-      'Stay informed about the latest happenings in Villasis',
+      'Stay informed about the latest happenings in Santo Tomas',
     'news-tax-payments': 'Tax Payments',
     'news-terms-of-use': 'Terms of Use',
     'news-volunteer-with-us': 'Volunteer with us',
@@ -4957,8 +4957,8 @@ const translations = {
     'officials-contribute-code-with-us': 'Contribute code with us',
     'officials-education': 'Education',
     'officials-elected-officials': 'Elected Officials',
-    'officials-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'officials-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'officials-environment': 'Environment',
     'officials-executive-branch': 'Executive Branch',
     'officials-freedom-of-information': 'Freedom of Information',
@@ -4976,13 +4976,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Infrastructure',
-    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'officials-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'officials-meet-the-leaders-serving-the-municipality-of':
-      'Meet the leaders serving the Municipality of Villasis',
+      'Meet the leaders serving the Municipality of Santo Tomas',
     'officials-municipal-mayor': 'Municipal Mayor',
     'officials-municipal-vice-mayor': 'Municipal Vice Mayor',
-    'officials-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'officials-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Ordinance Framework',
     'officials-privacy-policy': 'Privacy Policy',
@@ -4998,9 +4998,9 @@ const translations = {
     'officials-social-services': 'Social Services',
     'officials-tax-payments': 'Tax Payments',
     'officials-terms-of-use': 'Terms of Use',
-    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'officials-volunteer-with-us': 'Volunteer with us',
-    'offline-emergency-hotlines-villasis-pangasinan': 'Emergency Hotlines - Villasis, Pangasinan',
+    'offline-emergency-hotlines-santotomas-pangasinan': 'Emergency Hotlines - Santo Tomas, Pangasinan',
     'offline-fire-bfp': 'Fire (BFP)',
     'offline-municipal-hall': 'Municipal Hall',
     'offline-police-pnp': 'Police (PNP)',
@@ -5018,16 +5018,16 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Contribute code with us',
     'ord-education': 'Education',
-    'ord-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'ord-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'ord-environment': 'Environment',
     'ord-freedom-of-information': 'Freedom of Information',
     'ord-health': 'Health',
     'ord-home': 'Home',
     'ord-infrastructure': 'Infrastructure',
     'ord-legislative': 'Legislative',
-    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'ord-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'ord-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Ordinance Framework',
     'ord-privacy-policy': 'Privacy Policy',
@@ -5048,10 +5048,10 @@ const translations = {
     'privacy-agriculture': 'Agriculture',
     'privacy-analytics-cookies': 'Analytics Cookies:',
     'privacy-analytics-data': 'Analytics Data:',
-    'privacy-bettervillasisorg-is-a-general-audience-website':
-      'BetterVillasis.org is a general audience website providing civic information. We do not knowingly collect personal information from children under 18 years of age without parental consent.',
-    'privacy-bettervillasisorg-we-us-or-our-is-committed-to':
-      'BetterVillasis.org ("we," "us," or "our") is committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.',
+    'privacy-bettersantotomasorg-is-a-general-audience-website':
+      'BetterSantoTomas.org is a general audience website providing civic information. We do not knowingly collect personal information from children under 18 years of age without parental consent.',
+    'privacy-bettersantotomasorg-we-us-or-our-is-committed-to':
+      'BetterSantoTomas.org ("we," "us," or "our") is committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.',
     'privacy-blgf-portal': 'BLGF Portal',
     'privacy-browser-type-and-version': 'Browser type and version',
     'privacy-business': 'Business',
@@ -5082,8 +5082,8 @@ const translations = {
     'privacy-education': 'Education',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Email address (when you contact us or submit feedback)',
-    'privacy-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'privacy-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'privacy-environment': 'Environment',
     'privacy-essential-cookies': 'Essential Cookies:',
     'privacy-exercising-your-rights': 'Exercising Your Rights',
@@ -5115,7 +5115,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Requirements:',
     'privacy-legislative': 'Legislative',
     'privacy-legitimate-interest': 'Legitimate Interest:',
-    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'privacy-managing-cookies': 'Managing Cookies',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Material changes may be announced on our website',
@@ -5124,7 +5124,7 @@ const translations = {
     'privacy-national-privacy-commission': 'National Privacy Commission',
     'privacy-not': 'not',
     'privacy-number-of-visitors-and-page-views': 'Number of visitors and page views',
-    'privacy-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'privacy-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Ordinance Framework',
     'privacy-our-website-may-contain-links-to-external':
@@ -5184,7 +5184,7 @@ const translations = {
     'privacy-under-the-data-privacy-act-of-2012-you-have-the':
       'Under the Data Privacy Act of 2012, you have the following rights regarding your personal information:',
     'privacy-volunteer-with-us': 'Volunteer with us',
-    'privacy-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'privacy-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'privacy-we-collect-minimal-information-necessary-to':
       'We collect minimal information necessary to operate this civic platform effectively:',
     'privacy-we-do-not-sell-trade-or-rent-your-personal':
@@ -5265,8 +5265,8 @@ const translations = {
     'propdec-education': 'Education',
     'propdec-effectivity-of-assessment': 'Effectivity of Assessment',
     'propdec-effectivity-quarter-and-year': 'Effectivity Quarter and Year',
-    'propdec-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'propdec-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'propdec-environment': 'Environment',
     'propdec-estimated-economic-life': 'Estimated Economic Life',
     'propdec-for-building-declaration': 'For Building Declaration',
@@ -5276,7 +5276,7 @@ const translations = {
     'propdec-freedom-of-information': 'Freedom of Information',
     'propdec-full-name-of-owner': 'Full Name of Owner',
     'propdec-government': 'Government',
-    'propdec-ground-floor-municipal-hall-villasis': 'Ground Floor, Municipal Hall, Villasis',
+    'propdec-ground-floor-municipal-hall-santotomas': 'Ground Floor, Municipal Hall, Santo Tomas',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles property assessment, tax declaration, and real property records.',
     'propdec-health': 'Health',
@@ -5291,7 +5291,7 @@ const translations = {
     'propdec-land-declaration': 'Land Declaration',
     'propdec-land-tax-declaration': 'Land Tax Declaration',
     'propdec-legislative': 'Legislative',
-    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'propdec-list-of-machineries-with-specifications': 'List of Machineries with Specifications',
     'propdec-location': 'Location',
     'propdec-machinery-declaration': 'Machinery Declaration',
@@ -5304,7 +5304,7 @@ const translations = {
     'propdec-occupancy-permit': 'Occupancy Permit',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Office',
-    'propdec-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'propdec-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Ordinance Framework',
     'propdec-owner-information': 'Owner Information',
@@ -5333,7 +5333,7 @@ const translations = {
     'propdec-tax-clearance-certificate': 'Tax Clearance Certificate',
     'propdec-tax-declaration': 'Tax Declaration',
     'propdec-tax-declaration-form-for-real-property-assessment':
-      'Tax declaration form for real property assessment in Villasis, Pangasinan',
+      'Tax declaration form for real property assessment in Santo Tomas, Pangasinan',
     'propdec-tax-payments': 'Tax Payments',
     'propdec-tax-payments-2': 'Tax & Payments',
     'propdec-taxableexempt-status': 'Taxable/Exempt Status',
@@ -5354,16 +5354,16 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Contribute code with us',
     'reso-education': 'Education',
-    'reso-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'reso-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'reso-environment': 'Environment',
     'reso-freedom-of-information': 'Freedom of Information',
     'reso-health': 'Health',
     'reso-home': 'Home',
     'reso-infrastructure': 'Infrastructure',
     'reso-legislative': 'Legislative',
-    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'reso-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'reso-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Ordinance Framework',
     'reso-privacy-policy': 'Privacy Policy',
@@ -5381,16 +5381,16 @@ const translations = {
     'reso-volunteer-with-us': 'Volunteer with us',
     'safety-accessibility': 'Accessibility',
     'safety-agriculture': 'Agriculture',
-    'safety-bfp-villasis': 'BFP Villasis',
-    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-santotomas': 'BFP Santo Tomas',
+    'safety-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Business',
     'safety-certificates': 'Certificates',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Contribute code with us',
-    'safety-dilg-villasis': 'DILG Villasis',
-    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-santotomas': 'DILG Santo Tomas',
+    'safety-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'safety-disaster-assistance': 'Disaster Assistance',
     'safety-disaster-preparedness': 'Disaster Preparedness',
     'safety-education': 'Education',
@@ -5398,8 +5398,8 @@ const translations = {
     'safety-emergency-hotlines': 'Emergency Hotlines',
     'safety-emergency-response-and-disaster-preparedness':
       'Emergency response and disaster preparedness programs.',
-    'safety-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'safety-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'safety-environment': 'Environment',
     'safety-fee': 'Fee:',
     'safety-for-emergencies-and-inquiries-contact-these':
@@ -5412,31 +5412,31 @@ const translations = {
     'safety-infrastructure': 'Infrastructure',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'safety-magro-villasis': 'MAGRO Villasis',
-    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'safety-magro-santotomas': 'MAGRO Santo Tomas',
+    'safety-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'safety-mayors-office': "Mayor's Office",
     'safety-mayors-office-0917-595-1931': "Mayor's Office 0917 595 1931",
-    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
-    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'safety-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'safety-medical': 'Medical',
     'safety-medical-emergency-hotlines': 'Medical Emergency Hotlines',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-villasis': 'MSWDO Villasis',
-    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-villasis': 'NUVELCO Villasis',
-    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'safety-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
+    'safety-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'safety-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
     'safety-office': 'Office:',
-    'safety-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'safety-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Ordinance Framework',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-villasis': 'PNP Villasis',
-    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-santotomas': 'PNP Santo Tomas',
+    'safety-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'safety-privacy-policy': 'Privacy Policy',
     'safety-public-safety': 'Public Safety',
     'safety-public-safety-services': 'Public Safety Services',
@@ -5448,8 +5448,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Relief goods and evacuation support',
     'safety-resolution-framework': 'Resolution Framework',
     'safety-resources': 'Resources',
-    'safety-rhu-villasis': 'RHU Villasis',
-    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-santotomas': 'RHU Santo Tomas',
+    'safety-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -5484,8 +5484,8 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Contribute code with us',
     'sitemap-education': 'Education',
     'sitemap-elected-officials': 'Elected Officials',
-    'sitemap-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'sitemap-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'sitemap-engineering-office': 'Engineering Office',
     'sitemap-environment': 'Environment',
     'sitemap-external-resources': 'External Resources',
@@ -5502,17 +5502,17 @@ const translations = {
     'sitemap-infrastructure': 'Infrastructure',
     'sitemap-legislative': 'Legislative',
     'sitemap-legislative-documents': 'Legislative Documents',
-    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'sitemap-local-civil-registrar': 'Local Civil Registrar',
     'sitemap-main-navigation': 'Main Navigation',
     'sitemap-municipal-offices': 'Municipal Offices',
-    'sitemap-navigate-all-pages-and-services-of-better-villasis':
-      'Navigate all pages and services of BetterVillasis',
+    'sitemap-navigate-all-pages-and-services-of-better-santotomas':
+      'Navigate all pages and services of BetterSantoTomas',
     'sitemap-navigation': 'Navigation',
     'sitemap-new-business-application': 'New Business Application',
     'sitemap-news': 'News',
-    'sitemap-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
-    'sitemap-official-villasis-website': 'Official Villasis Website',
+    'sitemap-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
+    'sitemap-official-santotomas-website': 'Official Santo Tomas Website',
     'sitemap-online-payment-order': 'Online Payment Order',
     'sitemap-online-services': 'Online Services',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -5594,8 +5594,8 @@ const translations = {
     'slaughter-duration': 'Duration',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Office',
     'slaughter-education': 'Education',
-    'slaughter-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'slaughter-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'slaughter-environment': 'Environment',
     'slaughter-facility-maintenance': 'Facility Maintenance',
     'slaughter-fee': 'Fee',
@@ -5618,7 +5618,7 @@ const translations = {
     'slaughter-large': 'Large',
     'slaughter-large-cattle-registration-certificate': 'Large Cattle Registration Certificate',
     'slaughter-legislative': 'Legislative',
-    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'slaughter-location': 'Location',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspection Certificate is required for meat transport',
@@ -5629,7 +5629,7 @@ const translations = {
     'slaughter-office-head': 'Office Head',
     'slaughter-office-information': 'Office Information',
     'slaughter-office-personnel': 'Office Personnel',
-    'slaughter-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'slaughter-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Operations Management',
     'slaughter-ordinance-framework': 'Ordinance Framework',
@@ -5656,8 +5656,8 @@ const translations = {
     'slaughter-see-fee-schedule': 'See fee schedule',
     'slaughter-seedo-head': 'SEEDO Head',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Slaughterhouse',
-    'slaughter-seedo-slaughterhouse-villasis-pangasinan':
-      'SEEDO Slaughterhouse, Villasis, Pangasinan',
+    'slaughter-seedo-slaughterhouse-santotomas-pangasinan':
+      'SEEDO Slaughterhouse, Santo Tomas, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a service to view the detailed process, requirements, and fees',
     'slaughter-services': 'Services',
@@ -5705,17 +5705,17 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Contribute code with us',
     'social-education': 'Education',
-    'social-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'social-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'social-environment': 'Environment',
     'social-fee': 'Fee:',
     'social-freedom-of-information': 'Freedom of Information',
     'social-health': 'Health',
     'social-home': 'Home',
     'social-infrastructure': 'Infrastructure',
-    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'social-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'social-mswdo-services': 'MSWDO Services',
-    'social-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'social-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Ordinance Framework',
     'social-privacy-policy': 'Privacy Policy',
@@ -5772,8 +5772,8 @@ const translations = {
     'stats-economic-sectors': 'Economic Sectors',
     'stats-economy': 'Economy',
     'stats-education': 'Education',
-    'stats-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'stats-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'stats-environment': 'Environment',
     'stats-finance': 'Finance',
     'stats-financial-standing-for-fiscal-year-2023': 'Financial standing for fiscal year 2023',
@@ -5797,11 +5797,11 @@ const translations = {
     'stats-key-economic-data-and-business-statistics': 'Key economic data and business statistics',
     'stats-key-indicators-trend-20162024': 'Key Indicators Trend (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'stats-local-4055': 'Local 40.55%',
     'stats-municipal-data': 'Municipal Data',
     'stats-municipal-income': 'Municipal Income',
-    'stats-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'stats-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'stats-ordinance-framework': 'Ordinance Framework',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Overview',
@@ -5831,7 +5831,7 @@ const translations = {
     'stats-sitemap': 'Sitemap',
     'stats-skip-to-main-content': 'Skip to main content',
     'stats-social-services': 'Social Services',
-    'stats-villasis-competitive-index': 'Villasis Competitive Index',
+    'stats-santotomas-competitive-index': 'Santo Tomas Competitive Index',
     'stats-tax-payments': 'Tax Payments',
     'stats-terms-of-use': 'Terms of Use',
     'stats-trade-amp-commerce': 'Trade &amp; Commerce',
@@ -5851,8 +5851,8 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Contribute code with us',
     'svc-education': 'Education',
-    'svc-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'svc-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'svc-environment': 'Environment',
     'svc-freedom-of-information': 'Freedom of Information',
     'svc-getting-married': 'Getting Married',
@@ -5861,9 +5861,9 @@ const translations = {
     'svc-health': 'Health',
     'svc-home': 'Home',
     'svc-infrastructure': 'Infrastructure',
-    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'svc-need-financial-help': 'Need Financial Help',
-    'svc-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'svc-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Ordinance Framework',
     'svc-person-with-disability': 'Person with Disability',
@@ -5891,21 +5891,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Contribute code with us',
     'tax-education': 'Education',
-    'tax-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'tax-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'tax-environment': 'Environment',
     'tax-freedom-of-information': 'Freedom of Information',
     'tax-health': 'Health',
     'tax-home': 'Home',
     'tax-infrastructure': 'Infrastructure',
-    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'tax-municipal-accounting-office': 'Municipal Accounting Office',
     'tax-municipal-assessors-office': "Municipal Assessor's Office",
     'tax-municipal-budget-office': 'Municipal Budget Office',
     'tax-municipal-treasurers-office': "Municipal Treasurer's Office",
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation requests, barangay budget review, and SEF budget preparation',
-    'tax-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'tax-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'tax-online-payment-order': 'Online Payment Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Ordinance Framework',
@@ -5946,7 +5946,7 @@ const translations = {
     'terms-all-information-on-this-website-is-provided-as-is':
       'All information on this website is provided "AS IS" without warranty of any kind, whether express or implied. This includes, but is not limited to:',
     'terms-although-volunteers-aim-to-keep-the-website':
-      'Although volunteers aim to keep the website accessible and functional, BetterVillasis.org cannot guarantee that the website will be:',
+      'Although volunteers aim to keep the website accessible and functional, BetterSantoTomas.org cannot guarantee that the website will be:',
     'terms-any-bugs-viruses-or-other-harmful-components':
       'Any bugs, viruses, or other harmful components transmitted through the site',
     'terms-any-errors-omissions-or-outdated-information':
@@ -5956,15 +5956,15 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of data or information',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'As a volunteer-run initiative, this website does not replace official government channels. Residents and stakeholders are encouraged to conduct their own independent research and verification of all information found here and to consult official LGU Villasis offices and government agencies when making important decisions.',
+      'As a volunteer-run initiative, this website does not replace official government channels. Residents and stakeholders are encouraged to conduct their own independent research and verification of all information found here and to consult official LGU Santo Tomas offices and government agencies when making important decisions.',
     'terms-as-is-disclaimer': '"As Is" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Available or accessible at all times',
-    'terms-bettervillasisorg-is-a-civic-platform-dedicated-to':
-      'BetterVillasis.org is a civic platform dedicated to empowering the people of Villasis by providing transparent access to the services, programs, and public funds of LGU Villasis.',
-    'terms-bettervillasisorg-provides-public-domain':
-      'BetterVillasis.org provides public domain information to support civic engagement, transparency, and informed participation in local governance.',
-    'terms-bettervillasisorg-values-accuracy-public-safety-and':
-      'BetterVillasis.org values accuracy, public safety, and respect for rights. Despite good-faith efforts, some content may become outdated, incomplete, or raise legitimate concerns.',
+    'terms-bettersantotomasorg-is-a-civic-platform-dedicated-to':
+      'BetterSantoTomas.org is a civic platform dedicated to empowering the people of Santo Tomas by providing transparent access to the services, programs, and public funds of LGU Santo Tomas.',
+    'terms-bettersantotomasorg-provides-public-domain':
+      'BetterSantoTomas.org provides public domain information to support civic engagement, transparency, and informed participation in local governance.',
+    'terms-bettersantotomasorg-values-accuracy-public-safety-and':
+      'BetterSantoTomas.org values accuracy, public safety, and respect for rights. Despite good-faith efforts, some content may become outdated, incomplete, or raise legitimate concerns.',
     'terms-blgf-portal': 'BLGF Portal',
     'terms-business': 'Business',
     'terms-by-accessing-and-using-this-website-you':
@@ -6001,8 +6001,8 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by public interest and civic responsibility.',
     'terms-education': 'Education',
-    'terms-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'terms-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'terms-environment': 'Environment',
     'terms-errorfree-or-uninterrupted': 'Error-free or uninterrupted',
     'terms-external-references': 'External References',
@@ -6020,7 +6020,7 @@ const translations = {
       'Fully compatible with all devices, browsers, or assistive technologies',
     'terms-governing-law': 'Governing Law',
     'terms-government': 'Government',
-    'terms-guidelines-for-using-bettervillasisorg': 'Guidelines for using BetterVillasis.org',
+    'terms-guidelines-for-using-bettersantotomasorg': 'Guidelines for using BetterSantoTomas.org',
     'terms-health': 'Health',
     'terms-home': 'Home',
     'terms-if-any-provision-of-these-terms-is-found-to-be':
@@ -6042,13 +6042,13 @@ const translations = {
     'terms-legislative': 'Legislative',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in good faith by volunteers.',
-    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'terms-limitation-of-liability': 'Limitation of Liability',
     'terms-modifications': 'Modifications',
     'terms-no-professional-advice': 'No Professional Advice',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual property rights',
-    'terms-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'terms-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Ordinance Framework',
     'terms-our-response-process': 'Our Response Process',
@@ -6058,7 +6058,7 @@ const translations = {
     'terms-public-domain-content-and-volunteer-operation':
       'Public Domain Content and Volunteer Operation',
     'terms-public-domain-content-may-be-freely-used-copied':
-      'Public domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterVillasis.org and LGU Villasis is encouraged as a civic courtesy.',
+      'Public domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterSantoTomas.org and LGU Santo Tomas is encouraged as a civic courtesy.',
     'terms-public-safety': 'Public Safety',
     'terms-quick-links': 'Quick Links',
     'terms-resolution-framework': 'Resolution Framework',
@@ -6115,12 +6115,12 @@ const translations = {
     'terms-verify-information-directly-from-original-and':
       'Verify information directly from original and official sources',
     'terms-volunteer-with-us': 'Volunteer with us',
-    'terms-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'terms-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'terms-warranties-of-merchantability': 'Warranties of merchantability',
     'terms-website-availability': 'Website Availability',
     'terms-when-reaching-out-kindly-include': 'When reaching out, kindly include:',
     'terms-while-volunteers-make-every-effort-to-secure':
-      'While volunteers make every effort to secure BetterVillasis.org from online threats and keep information accurate, no system can be guaranteed to be perfectly secure, error-free, or completely up-to-date at all times.',
+      'While volunteers make every effort to secure BetterSantoTomas.org from online threats and keep information accurate, no system can be guaranteed to be perfectly secure, error-free, or completely up-to-date at all times.',
     'terms-you-are-strongly-encouraged-to': 'You are strongly encouraged to:',
     'terms-your-contact-information-for-followup': 'Your contact information for follow-up',
     'terms-your-use-of-or-reliance-on-this-website-or-its':
@@ -6175,8 +6175,8 @@ const translations = {
     'treas-discount': 'Discount:',
     'treas-discountpenalty': 'Discount/Penalty',
     'treas-education': 'Education',
-    'treas-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'treas-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'treas-environment': 'Environment',
     'treas-fee': 'Fee:',
     'treas-fee-collection': 'Fee Collection',
@@ -6185,8 +6185,8 @@ const translations = {
     'treas-free': 'Free',
     'treas-freedom-of-information': 'Freedom of Information',
     'treas-government': 'Government',
-    'treas-ground-floor-municipal-hall-villasis-pangasinan':
-      'Ground Floor, Municipal Hall, Villasis, Pangasinan',
+    'treas-ground-floor-municipal-hall-santotomas-pangasinan':
+      'Ground Floor, Municipal Hall, Santo Tomas, Pangasinan',
     'treas-health': 'Health',
     'treas-home': 'Home',
     'treas-hours': 'Hours',
@@ -6206,7 +6206,7 @@ const translations = {
     'treas-keep-all-official-receipts-for-records': 'Keep all official receipts for records',
     'treas-late-payment': 'Late Payment',
     'treas-legislative': 'Legislative',
-    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'treas-location': 'Location',
     'treas-march-31': 'March 31',
     'treas-maximum-72-36-months': 'Maximum 72% (36 months)',
@@ -6217,7 +6217,7 @@ const translations = {
     'treas-no-discountpenalty': 'No discount/penalty',
     'treas-office': 'Office',
     'treas-office-information': 'Office Information',
-    'treas-official-lgu-villasis-portal': 'Official LGU Villasis Portal',
+    'treas-official-lgu-santotomas-portal': 'Official LGU Santo Tomas Portal',
     'treas-official-receipt': 'Official Receipt',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Ordinance Framework',
@@ -6256,7 +6256,7 @@ const translations = {
     'treas-tax-assessment-inquiry': 'Tax Assessment Inquiry',
     'treas-tax-clearance': 'Tax Clearance',
     'treas-tax-collection-fee-payments-and-financial':
-      'Tax collection, fee payments, and financial services for Villasis residents',
+      'Tax collection, fee payments, and financial services for Santo Tomas residents',
     'treas-tax-declaration-assessment': 'Tax Declaration / Assessment',
     'treas-tax-payments': 'Tax Payments',
     'treas-tax-payments-2': 'Tax & Payments',
@@ -6299,8 +6299,8 @@ const translations = {
     'tricycle-contact': 'Contact',
     'tricycle-contribute-code-with-us': 'Contribute code with us',
     'tricycle-education': 'Education',
-    'tricycle-empowering-the-people-of-villasis-with-transparent':
-      'Empowering the people of Villasis with transparent access to the services, programs, and public funds of LGU Villasis.',
+    'tricycle-empowering-the-people-of-santotomas-with-transparent':
+      'Empowering the people of Santo Tomas with transparent access to the services, programs, and public funds of LGU Santo Tomas.',
     'tricycle-encoding-of-application': 'Encoding of Application',
     'tricycle-environment': 'Environment',
     'tricycle-franchise-steps': 'Franchise Steps',
@@ -6320,7 +6320,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspection of Tricycle Unit',
     'tricycle-legislative': 'Legislative',
     'tricycle-mayors-approval': "Mayor's Approval",
-    'tricycle-municipal-hall-villasis-pangasinan': 'Municipal Hall, Villasis, Pangasinan',
+    'tricycle-municipal-hall-santotomas-pangasinan': 'Municipal Hall, Santo Tomas, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Municipal Mayor approves the application form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -6409,59 +6409,59 @@ const translations = {
     'tax-property': 'Real Property Tax',
     'tax-property-desc': 'Annual tax on land and improvements',
 
-    // Villasis Quiz
-    'accessibility-villasis-quiz': 'Villasis Quiz',
-    'acct-villasis-quiz': 'Villasis Quiz',
-    'agri-villasis-quiz': 'Villasis Quiz',
-    'assessor-villasis-quiz': 'Villasis Quiz',
-    'birth-villasis-quiz': 'Villasis Quiz',
-    'biz-villasis-quiz': 'Villasis Quiz',
-    'bpls-villasis-quiz': 'Villasis Quiz',
-    'budget-villasis-quiz': 'Villasis Quiz',
-    'cert-villasis-quiz': 'Villasis Quiz',
-    'civil-villasis-quiz': 'Villasis Quiz',
-    'contact-villasis-quiz': 'Villasis Quiz',
-    'death-villasis-quiz': 'Villasis Quiz',
-    'edu-villasis-quiz': 'Villasis Quiz',
-    'eng-villasis-quiz': 'Villasis Quiz',
-    'env-villasis-quiz': 'Villasis Quiz',
-    'err403-villasis-quiz': 'Villasis Quiz',
-    'err404-villasis-quiz': 'Villasis Quiz',
-    'err500-villasis-quiz': 'Villasis Quiz',
-    'faq-villasis-quiz': 'Villasis Quiz',
-    'gensvc-villasis-quiz': 'Villasis Quiz',
-    'gov-villasis-quiz': 'Villasis Quiz',
-    'health-villasis-quiz': 'Villasis Quiz',
-    'home-villasis-quiz': 'Villasis Quiz',
-    'hr-villasis-quiz': 'Villasis Quiz',
-    'infra-villasis-quiz': 'Villasis Quiz',
-    'legis-villasis-quiz': 'Villasis Quiz',
-    'magri-villasis-quiz': 'Villasis Quiz',
-    'market-villasis-quiz': 'Villasis Quiz',
-    'marriage-villasis-quiz': 'Villasis Quiz',
-    'mbudget-villasis-quiz': 'Villasis Quiz',
-    'mcivil-villasis-quiz': 'Villasis Quiz',
-    'mgensvc-villasis-quiz': 'Villasis Quiz',
-    'mswdo-villasis-quiz': 'Villasis Quiz',
-    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
-    'news-villasis-quiz': 'Villasis Quiz',
-    'officials-villasis-quiz': 'Villasis Quiz',
-    'ord-villasis-quiz': 'Villasis Quiz',
-    'plan-villasis-quiz': 'Villasis Quiz',
-    'privacy-villasis-quiz': 'Villasis Quiz',
-    'propdec-villasis-quiz': 'Villasis Quiz',
-    'reso-villasis-quiz': 'Villasis Quiz',
-    'safety-villasis-quiz': 'Villasis Quiz',
-    'sitemap-villasis-quiz': 'Villasis Quiz',
-    'slaughter-villasis-quiz': 'Villasis Quiz',
-    'social-villasis-quiz': 'Villasis Quiz',
-    'stats-villasis-quiz': 'Villasis Quiz',
-    'svc-villasis-quiz': 'Villasis Quiz',
-    'tax-villasis-quiz': 'Villasis Quiz',
-    'terms-villasis-quiz': 'Villasis Quiz',
-    'treas-villasis-quiz': 'Villasis Quiz',
-    'tricycle-villasis-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-villasis-pangasinan': 'How well do you know Villasis, Pangasinan?',
+    // Santo Tomas Quiz
+    'accessibility-santotomas-quiz': 'Santo Tomas Quiz',
+    'acct-santotomas-quiz': 'Santo Tomas Quiz',
+    'agri-santotomas-quiz': 'Santo Tomas Quiz',
+    'assessor-santotomas-quiz': 'Santo Tomas Quiz',
+    'birth-santotomas-quiz': 'Santo Tomas Quiz',
+    'biz-santotomas-quiz': 'Santo Tomas Quiz',
+    'bpls-santotomas-quiz': 'Santo Tomas Quiz',
+    'budget-santotomas-quiz': 'Santo Tomas Quiz',
+    'cert-santotomas-quiz': 'Santo Tomas Quiz',
+    'civil-santotomas-quiz': 'Santo Tomas Quiz',
+    'contact-santotomas-quiz': 'Santo Tomas Quiz',
+    'death-santotomas-quiz': 'Santo Tomas Quiz',
+    'edu-santotomas-quiz': 'Santo Tomas Quiz',
+    'eng-santotomas-quiz': 'Santo Tomas Quiz',
+    'env-santotomas-quiz': 'Santo Tomas Quiz',
+    'err403-santotomas-quiz': 'Santo Tomas Quiz',
+    'err404-santotomas-quiz': 'Santo Tomas Quiz',
+    'err500-santotomas-quiz': 'Santo Tomas Quiz',
+    'faq-santotomas-quiz': 'Santo Tomas Quiz',
+    'gensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'gov-santotomas-quiz': 'Santo Tomas Quiz',
+    'health-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-santotomas-quiz': 'Santo Tomas Quiz',
+    'hr-santotomas-quiz': 'Santo Tomas Quiz',
+    'infra-santotomas-quiz': 'Santo Tomas Quiz',
+    'legis-santotomas-quiz': 'Santo Tomas Quiz',
+    'magri-santotomas-quiz': 'Santo Tomas Quiz',
+    'market-santotomas-quiz': 'Santo Tomas Quiz',
+    'marriage-santotomas-quiz': 'Santo Tomas Quiz',
+    'mbudget-santotomas-quiz': 'Santo Tomas Quiz',
+    'mcivil-santotomas-quiz': 'Santo Tomas Quiz',
+    'mgensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'news-santotomas-quiz': 'Santo Tomas Quiz',
+    'officials-santotomas-quiz': 'Santo Tomas Quiz',
+    'ord-santotomas-quiz': 'Santo Tomas Quiz',
+    'plan-santotomas-quiz': 'Santo Tomas Quiz',
+    'privacy-santotomas-quiz': 'Santo Tomas Quiz',
+    'propdec-santotomas-quiz': 'Santo Tomas Quiz',
+    'reso-santotomas-quiz': 'Santo Tomas Quiz',
+    'safety-santotomas-quiz': 'Santo Tomas Quiz',
+    'sitemap-santotomas-quiz': 'Santo Tomas Quiz',
+    'slaughter-santotomas-quiz': 'Santo Tomas Quiz',
+    'social-santotomas-quiz': 'Santo Tomas Quiz',
+    'stats-santotomas-quiz': 'Santo Tomas Quiz',
+    'svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'tax-santotomas-quiz': 'Santo Tomas Quiz',
+    'terms-santotomas-quiz': 'Santo Tomas Quiz',
+    'treas-santotomas-quiz': 'Santo Tomas Quiz',
+    'tricycle-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-how-well-do-you-know-santotomas-pangasinan': 'How well do you know Santo Tomas, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       "Evaluate your familiarity with the municipality\'s heritage, cultural identity, and geographic significance through an interactive knowledge assessment designed to showcase one of Pangasinan\'s most prominent localities.",
     'home-take-the-quiz': 'Take the Quiz',
@@ -6483,7 +6483,7 @@ const translations = {
     'nav-terms': 'Mga Tuntunin',
     'nav-accessibility': 'Aksesibilidad',
     'stats-title': 'Estadistika ng Munisipalidad',
-    'stats-subtitle': 'Datos at estadistika tungkol sa Villasis, Pangasinan',
+    'stats-subtitle': 'Datos at estadistika tungkol sa Santo Tomas, Pangasinan',
     'stats-demographics': 'Pangkalahatang-ideya ng Demograpiya',
     'stats-economic': 'Mga Tagapagpahiwatig ng Ekonomiya',
     'stats-barangay': 'Populasyon Ayon sa Barangay',
@@ -6505,7 +6505,7 @@ const translations = {
     'breadcrumb-sitemap': 'Mapa ng Site',
     'breadcrumb-privacy': 'Patakaran sa Pagkapribado',
     'breadcrumb-terms': 'Mga Tuntunin ng Paggamit',
-    'hero-welcome': 'Maligayang Pagdating sa Villasis. Ang Puso at Pintuan ng Pangasinan.',
+    'hero-welcome': 'Maligayang Pagdating sa Santo Tomas. Ang Puso at Pintuan ng Pangasinan.',
     'hero-subtitle':
       'Kung saan nagtatagpo ang mayamang pamana, ipinagmamalaking lutuin, at makabagong pag-unlad sa sangandaan ng Hilaga.',
     'hero-explore-town': 'Tuklasin ang Aming Bayan',
@@ -6515,7 +6515,7 @@ const translations = {
     'hero-search-placeholder': 'Maghanap ng serbisyo...',
     'hero-find-service': 'Maghanap ng Serbisyo',
     'appointment-cta-heading':
-      'Pagpapahusay ng Serbisyo sa Appointment ng Opisina ng Alkalde ng LGU Villasis',
+      'Pagpapahusay ng Serbisyo sa Appointment ng Opisina ng Alkalde ng LGU Santo Tomas',
     'appointment-cta-subtitle': 'Walang pila. Walang pabalik-balik. Mahusay na appointment lang.',
     'appointment-schedule-btn': 'Mag-iskedyul ng Appointment',
     'appointment-create-btn': 'Gumawa ng Account',
@@ -6556,16 +6556,16 @@ const translations = {
     'contact-municipal-hall': 'Munisipyo',
     'contact-location': 'Lokasyon',
     'contact-directions': 'Kumuha ng Direksyon',
-    'footer-title': 'BetterVillasis',
+    'footer-title': 'BetterSantoTomas',
     'footer-desc':
-      'Isang portal ng impormasyon na inuuna ang serbisyo para sa Munisipalidad ng Villasis, Pangasinan.',
+      'Isang portal ng impormasyon na inuuna ang serbisyo para sa Munisipalidad ng Santo Tomas, Pangasinan.',
     'footer-quick-links': 'Mabilis na Links',
     'footer-all-services': 'Lahat ng Serbisyo',
     'footer-officials': 'Mga Opisyal',
     'footer-contact-us': 'Makipag-ugnayan sa Amin',
     'footer-faq': 'Mga Madalas Itanong',
     'footer-contact': 'Makipag-ugnayan',
-    'footer-copyright': 'BetterVillasis. Nakalaan ang lahat ng karapatan.',
+    'footer-copyright': 'BetterSantoTomas. Nakalaan ang lahat ng karapatan.',
     'accessibility-statement': 'Pahayag ng Aksesibilidad',
     'footer-privacy': 'Patakaran sa Pagkapribado',
     'footer-terms': 'Mga Tuntunin ng Paggamit',
@@ -6573,7 +6573,7 @@ const translations = {
     'footer-volunteer': 'Mag-volunteer sa amin',
     'footer-contribute': 'Mag-ambag ng code sa amin',
     'services-title': 'Direktoryo ng Serbisyong Munisipal',
-    'services-subtitle': 'Tingnan ang lahat ng serbisyong inaalok ng Munisipalidad ng Villasis',
+    'services-subtitle': 'Tingnan ang lahat ng serbisyong inaalok ng Munisipalidad ng Santo Tomas',
     'search-placeholder': 'Maghanap ng serbisyo...',
     'search-no-results': 'Walang nahanap na serbisyo',
     'search-try-different': 'Subukan ang ibang mga keyword o tingnan ang mga kategorya sa ibaba',
@@ -6652,7 +6652,7 @@ const translations = {
     'cert-page-badge': 'Mga Sertipiko',
     'cert-birth': 'Sertipiko ng Kapanganakan',
     'cert-birth-desc':
-      'Kumuha ng certified copy ng sertipiko ng kapanganakan na nakarehistro sa Villasis',
+      'Kumuha ng certified copy ng sertipiko ng kapanganakan na nakarehistro sa Santo Tomas',
     'cert-marriage': 'Sertipiko ng Kasal',
     'cert-marriage-desc': 'Magrehistro o humiling ng certified true copy ng sertipiko ng kasal',
     'cert-death': 'Sertipiko ng Kamatayan',
@@ -6700,12 +6700,12 @@ const translations = {
     'health-stat-hospitals': 'Mga Pangunahing Ospital',
     'health-stat-bhs': 'Mga Barangay Health Station',
     'health-stat-mho': 'Opisina ng Kalusugan ng Munisipalidad',
-    'health-section-hospitals': 'Mga Ospital sa Villasis',
+    'health-section-hospitals': 'Mga Ospital sa Santo Tomas',
     'health-section-mho': 'Opisina ng Kalusugan ng Munisipalidad',
     'health-section-bhs': 'Mga Barangay Health Station',
     'health-bhs-subtitle':
-      '22 Barangay Health Stations/Centers na naglilingkod sa lahat ng barangay ng Villasis',
-    'health-mho-title': 'Opisina ng Kalusugan ng Munisipalidad ng Villasis',
+      '10 Barangay Health Stations &amp; RHU na naglilingkod sa lahat ng barangay ng Santo Tomas',
+    'health-mho-title': 'Opisina ng Kalusugan ng Munisipalidad ng Santo Tomas',
     'health-mho-desc':
       'Ang Municipal Health Office ay nagbibigay ng pangunahing serbisyo sa kalusugan kabilang ang lying-in facility at laboratory services. Ito ang pangunahing public health center ng munisipalidad.',
     'health-service-lying-in': 'Lying-in Facility',
@@ -6727,7 +6727,7 @@ const translations = {
     'agri-office-mao-desc':
       'Pagpaparehistro sa RSBSA, mga sertipikasyon, programa sa palay/mais, livestock, serbisyo sa pangisdaan',
     'ord-page-title': 'Balangkas ng Ordinansa',
-    'ord-page-desc': 'Mga ordinansang ipinasa ng Sangguniang Bayan ng Villasis',
+    'ord-page-desc': 'Mga ordinansang ipinasa ng Sangguniang Bayan ng Santo Tomas',
     'ord-page-badge': 'Lehislatura',
     'ord-what-is': 'Ano ang Ordinansa?',
     'ord-what-is-p1':
@@ -6743,13 +6743,13 @@ const translations = {
     'ord-cat-zoning': 'Zoning at Paggamit ng Lupa',
     'ord-2025-title': 'Mga Ordinansa ng Munisipalidad (2023 – 2026)',
     'ord-2025-subtitle':
-      'Mga opisyal na ordinansang ipinasa ng Sangguniang Bayan ng Villasis (2023 – 2026)',
+      'Mga opisyal na ordinansang ipinasa ng Sangguniang Bayan ng Santo Tomas (2023 – 2026)',
     'ord-table-number': 'Numero ng Ordinansa',
     'ord-table-title': 'Pamagat',
     'ord-table-date': 'Petsa ng Sesyon',
     'ord-view-all': 'Tingnan Lahat ng Ordinansa sa SB Website',
     'reso-page-title': 'Balangkas ng Resolusyon',
-    'reso-page-desc': 'Mga resolusyong ipinasa ng Sangguniang Bayan ng Villasis',
+    'reso-page-desc': 'Mga resolusyong ipinasa ng Sangguniang Bayan ng Santo Tomas',
     'reso-page-badge': 'Lehislatura',
     'reso-what-is': 'Ano ang Resolusyon?',
     'reso-what-is-p1':
@@ -6765,16 +6765,16 @@ const translations = {
     'reso-type-appropriation': 'Apropriyasyon',
     'reso-2026-title': 'Mga Resolusyon ng 2026',
     'reso-2026-subtitle':
-      'Mga opisyal na resolusyong ipinasa ng Sangguniang Bayan ng Villasis sa 2026',
+      'Mga opisyal na resolusyong ipinasa ng Sangguniang Bayan ng Santo Tomas sa 2026',
     'reso-2025-title': 'Mga Resolusyon ng 2025',
     'reso-2025-subtitle':
-      'Mga opisyal na resolusyong ipinasa ng Sangguniang Bayan ng Villasis sa 2025',
+      'Mga opisyal na resolusyong ipinasa ng Sangguniang Bayan ng Santo Tomas sa 2025',
     'reso-table-number': 'Numero ng Resolusyon',
     'reso-table-title': 'Pamagat',
     'reso-table-date': 'Petsa ng Sesyon',
     'reso-view-all': 'Tingnan Lahat ng Resolusyon sa SB Website',
     'biz-page-title': 'Serbisyo sa Negosyo',
-    'biz-page-desc': 'Mga permit, lisensya, at suporta para sa mga negosyo sa Villasis',
+    'biz-page-desc': 'Mga permit, lisensya, at suporta para sa mga negosyo sa Santo Tomas',
     'biz-page-badge': 'Negosyo',
     'biz-permit-new': 'Permit sa Negosyo (Bago)',
     'biz-permit-new-desc': "Mag-apply ng bagong mayor's permit para sa negosyo",
@@ -6863,13 +6863,13 @@ const translations = {
     'env-tree-desc': 'Permit para sa pagputol at pag-aalis ng puno',
     'section-responsible-offices': 'Mga Responsableng Opisina',
     'gov-title': 'Istruktura at Opisyal ng Pamahalaan',
-    'gov-subtitle': 'Kilalanin ang pamunuan at mga opisina na naglilingkod sa Villasis',
+    'gov-subtitle': 'Kilalanin ang pamunuan at mga opisina na naglilingkod sa Santo Tomas',
     'gov-executive': 'Ehekutibong Sangay',
     'gov-sb-members': 'Mga Miyembro ng Sangguniang Bayan',
-    'gov-sb-subtitle': 'Mga Konsehal na naglilingkod sa mga tao ng Villasis',
+    'gov-sb-subtitle': 'Mga Konsehal na naglilingkod sa mga tao ng Santo Tomas',
     'gov-departments': 'Mga Pinuno ng Departamento at Pangunahing Opisina',
     'gov-dept-subtitle': 'Mga opisina ng munisipalidad na nagbibigay ng serbisyo sa mga mamamayan',
-    'gov-barangays': 'Mga Barangay ng Villasis',
+    'gov-barangays': 'Mga Barangay ng Santo Tomas',
     'gov-barangays-count': '22 Barangay na naglilingkod sa ating komunidad',
     'gov-organizational-chart': 'Tsart ng Organisasyon',
     'gov-term': 'Termino',
@@ -6960,7 +6960,7 @@ const translations = {
     'legislative-approved': 'Naaprubahan',
     'legislative-enacted': 'Naisabatas',
     'news-title': 'Balita at Anunsyo',
-    'news-subtitle': 'Pinakabagong balita mula sa Munisipalidad ng Villasis',
+    'news-subtitle': 'Pinakabagong balita mula sa Munisipalidad ng Santo Tomas',
     'news-latest': 'Pinakabagong Balita',
     'news-announcements': 'Mga Anunsyo',
     'news-events': 'Mga Kaganapan',
@@ -7059,10 +7059,10 @@ const translations = {
     'a11y-all-functionality-available-using-only-a-keyboard':
       'Lahat ng functionality ay magagamit gamit lamang ang keyboard.',
     'a11y-all-images-have-descriptive-alt-text': 'Lahat ng larawan ay may deskriptibong alt text.',
-    'a11y-better-villasis-is-committed-to-ensuring-digital':
-      'Ang BetterVillasis ay nakatuon sa pagtiyak ng digital na accessibility para sa mga taong maaari kapansanan. Patuloy naming pinapabuti ang karanasan ng gumagamit para sa lahat sa inilalapat ang mga kaugnay na pamantayan ng accessibility.',
-    'a11y-better-villasis-is-committed-to-ensuring-that-our':
-      'Ang BetterVillasis ay nakatuon sa pagtiyak na ang aming mga digital na serbisyo ay naa-access ng lahat ng mamamayan, anuman ang kakayahan. Kami view accessibility hindi as isang feature, ngunit as isang fundamental right.',
+    'a11y-better-santotomas-is-committed-to-ensuring-digital':
+      'Ang BetterSantoTomas ay nakatuon sa pagtiyak ng digital na accessibility para sa mga taong maaari kapansanan. Patuloy naming pinapabuti ang karanasan ng gumagamit para sa lahat sa inilalapat ang mga kaugnay na pamantayan ng accessibility.',
+    'a11y-better-santotomas-is-committed-to-ensuring-that-our':
+      'Ang BetterSantoTomas ay nakatuon sa pagtiyak na ang aming mga digital na serbisyo ay naa-access ng lahat ng mamamayan, anuman ang kakayahan. Kami view accessibility hindi as isang feature, ngunit as isang fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Negosyo',
     'a11y-certificates': 'Mga Sertipiko',
@@ -7073,8 +7073,8 @@ const translations = {
     'a11y-conformant': 'Sumusunod',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Edukasyon',
-    'a11y-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'a11y-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'a11y-environment': 'Kapaligiran',
     'a11y-freedom-of-information': 'Kalayaan sa Impormasyon',
     'a11y-health': 'Kalusugan',
@@ -7086,13 +7086,13 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Nabigasyon sa Keyboard',
     'a11y-last-updated-november-29-2025': 'Huling na-update: November 29, 2025',
-    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'a11y-meets-wcag-aa-contrast-requirements':
       'Natutugunan ang mga kinakailangan sa contrast ng WCAG AA.',
     'a11y-no-time-limits': 'Walang Limitasyon sa Oras',
     'a11y-no-time-limits-on-reading-or-interacting':
       'Walang limitasyon sa oras sa pagbabasa o pakikipag-ugnayan.',
-    'a11y-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'a11y-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Balangkas ng Ordinansa',
     'a11y-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7116,7 +7116,7 @@ const translations = {
     'a11y-text-alternatives': 'Mga Alternatibong Teksto',
     'a11y-typescript': 'TypeScript',
     'a11y-volunteer-with-us': 'Mag-volunteer sa amin',
-    'a11y-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'a11y-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'a11y-wcag-21-level-aa': 'WCAG 2.1 Level AA',
     'a11y-works-on-all-devices-and-screen-sizes': 'Gumagana sa lahat ng device at laki ng screen.',
     'acct-1-day': '1 araw',
@@ -7173,8 +7173,8 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, mga form ng Leave, awtorisasyon ng OT',
     'acct-duration': 'Tagal',
     'acct-education': 'Edukasyon',
-    'acct-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'acct-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'acct-environment': 'Kapaligiran',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
     'acct-financial-reports-are-submitted-monthly-to-coa':
@@ -7199,20 +7199,20 @@ const translations = {
     'acct-key-personnel-handling-accounting-services':
       'Key mga tauhan humahawak ng mga serbisyo ng accounting',
     'acct-legislative': 'Lehislatura',
-    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'acct-location': 'Lokasyon',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Accountant ng Munisipalidad',
     'acct-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
-    'acct-municipal-accounting-office-municipal-hall-villasis':
-      'Pangmunisipyo Opisina ng Accounting, Munisipyo, Villasis, Pangasinan',
+    'acct-municipal-accounting-office-municipal-hall-santotomas':
+      'Pangmunisipyo Opisina ng Accounting, Munisipyo, Santo Tomas, Pangasinan',
     'acct-municipal-hall': 'Munisipyo',
     'acct-obligation-request-obr': 'Kahilingan ng Obligasyon (ObR)',
     'acct-office': 'Opisina',
     'acct-office-information': 'Impormasyon ng Opisina',
     'acct-office-personnel': 'Mga Tauhan ng Opisina',
-    'acct-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'acct-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'acct-ongoing': 'Kasalukuyan',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -7308,15 +7308,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'agri-education': 'Edukasyon',
-    'agri-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'agri-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'agri-environment': 'Kapaligiran',
     'agri-freedom-of-information': 'Kalayaan sa Impormasyon',
     'agri-health': 'Kalusugan',
     'agri-home': 'Tahanan',
     'agri-infrastructure': 'Imprastraktura',
-    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'agri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'agri-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Balangkas ng Ordinansa',
     'agri-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7351,7 +7351,7 @@ const translations = {
       'Pagtatasa at pagpapahalaga ng mga tunay na ari-arian para sa layunin ng pagbubuwis',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       'Ang kawani ng Tagapagtasa ay magsasagawa ng on-site na inspeksyon at pagsukat ng ari-arian.',
-    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'assessor-availability': 'Pagkakaroon',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Dalhin orihinal mga dokumento',
@@ -7365,7 +7365,7 @@ const translations = {
     'assessor-certification-of-the-total-land-area-based-on-tax':
       'Certification of the kabuuang lupa lugar based on buwis mga rekord.',
     'assessor-certification-that-a-person-has-no-declared':
-      'Sertipikasyon na ang isang tao ay walang idineklaang ari-arian sa Villasis.',
+      'Sertipikasyon na ang isang tao ay walang idineklaang ari-arian sa Santo Tomas.',
     'assessor-certifications': 'Mga Sertipikasyon',
     'assessor-certified-true-copy-of-tax-declaration':
       'Sertipikadong Tunay na Kopya of Deklarasyon ng Buwis',
@@ -7379,8 +7379,8 @@ const translations = {
     'assessor-duplicate-copy': 'Duplikadong Kopya',
     'assessor-education': 'Edukasyon',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'assessor-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'assessor-environment': 'Kapaligiran',
     'assessor-fee': 'Bayad',
     'assessor-fee-2': 'Bayad:',
@@ -7407,15 +7407,15 @@ const translations = {
     'assessor-land-reclassification': 'Reklasipikasyon ng Lupa',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification mga pagbabago ang category ng lupa para sa pagtatasa mga layunin, na affects ang naaangkop pagtatasa level sa tax rate.',
-    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       'Listahan ng lahat ng ari-ariang idineklara sa pangalan ng isang tao.',
     'assessor-location': 'Lokasyon',
     'assessor-mortgage-annotation': 'Anotasyon ng Mortgage',
     'assessor-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
-    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
+    'assessor-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipyo, Unang Palapag, Santo Tomas, Pangasinan 3708',
     'assessor-new-owner': 'Bagong May-ari',
     'assessor-new-tax-declaration': 'Bago Deklarasyon ng Buwis',
     'assessor-new-tax-declaration-is-issued-reflecting-the':
@@ -7427,7 +7427,7 @@ const translations = {
     'assessor-office-hours': 'Oras ng Opisina',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Opisyal na kopya ng tax declaration para sa legal at layuning pangbangko.',
-    'assessor-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'assessor-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Balangkas ng Ordinansa',
     'assessor-ownercreditor': 'May-ari/Pinagkakautangan',
@@ -7529,8 +7529,8 @@ const translations = {
     'bc-documents-needed-for-your-application':
       'Mga dokumentong kailangan para sa iyong aplikasyon',
     'bc-education': 'Edukasyon',
-    'bc-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'bc-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'bc-environment': 'Kapaligiran',
     'bc-fee': 'Bayad',
     'bc-fill-out-request-form': 'Punan ang Form ng Kahilingan',
@@ -7549,13 +7549,13 @@ const translations = {
     'bc-legislative': 'Lehislatura',
     'bc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'bc-marriage-certificate': 'Sertipiko ng Kasal',
-    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
+    'bc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipyo, Ikalawang Palapag Santo Tomas, Pangasinan',
     'bc-need-help': 'Kailangan Tulong?',
     'bc-office-information': 'Impormasyon ng Opisina',
     'bc-official-certified-copy-of-birth-certificate':
-      'Opisyal na sertipikadong kopya ng sertipiko ng kapanganakan na nakarehistro sa Villasis',
-    'bc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+      'Opisyal na sertipikadong kopya ng sertipiko ng kapanganakan na nakarehistro sa Santo Tomas',
+    'bc-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Balangkas ng Ordinansa',
     'bc-ownerrepresentative': 'May-ari/Kinatawan',
@@ -7615,8 +7615,8 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'biz-education': 'Edukasyon',
-    'biz-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'biz-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'biz-environment': 'Kapaligiran',
     'biz-freedom-of-information': 'Kalayaan sa Impormasyon',
     'biz-health': 'Kalusugan',
@@ -7624,13 +7624,13 @@ const translations = {
       'Pagkatay ng baboy, baka, kambing, at kalabaw na may mga serbisyo ng inspeksyon ng karne',
     'biz-home': 'Tahanan',
     'biz-infrastructure': 'Imprastraktura',
-    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, mga bayad sa pagpasok, mga serbisyo sa vendor, at pagbibigay ng CTC',
     'biz-new-business-application': 'Bago Business Aplikasyon',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "Bagong mga permiso, mga pag-renew, Mayor's clearance, sa iba pang permiso sa negosyos",
-    'biz-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'biz-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Balangkas ng Ordinansa',
     'biz-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7672,7 +7672,7 @@ const translations = {
     'bpl-annual-renewal-of-existing-business-permit':
       'Taunang pag-renew ng umiiral na permiso sa negosyo (Enero 1-20 nang walang karagdagang singil)',
     'bpl-application-for-new-business-permit-for':
-      'Aplikasyon para sa bagong permiso sa negosyo para sa mga negosyong nag-ooperate sa Villasis',
+      'Aplikasyon para sa bagong permiso sa negosyo para sa mga negosyong nag-ooperate sa Santo Tomas',
     'bpl-application-form-all-requirements': 'Aplikasyon form, all mga kinakailangan',
     'bpl-assessment-sheet': 'Pagtatasa sheet',
     'bpl-barangay-business-clearance': 'Business Clearance ng Barangay',
@@ -7693,7 +7693,7 @@ const translations = {
     'bpl-business-permit-services': 'Permiso sa Negosyo Mga serbisyo',
     'bpl-business-permits-licensing-section': 'Business Mga permiso & Licensing Seksyon',
     'bpl-business-permits-licensing-section-municipal-hall':
-      'Business Mga permiso & Licensing Seksyon, Munisipyo, Villasis, Pangasinan',
+      'Business Mga permiso & Licensing Seksyon, Munisipyo, Santo Tomas, Pangasinan',
     'bpl-cda-registration-for-cooperatives': 'CDA Registration (para sa mga kooperatiba)',
     'bpl-certificates': 'Mga Sertipiko',
     'bpl-citizens-charter': "Citizen's Charter",
@@ -7714,8 +7714,8 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'bpl-duration': 'Tagal',
     'bpl-education': 'Edukasyon',
-    'bpl-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'bpl-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'bpl-environment': 'Kapaligiran',
     'bpl-fee': 'Bayad',
     'bpl-fees-vary-based-on-business-type-capitalization':
@@ -7749,7 +7749,7 @@ const translations = {
       'Late renewal incurs 25% karagdagang singil + 2% buwanang interes',
     'bpl-legislative': 'Lehislatura',
     'bpl-letter-of-intent': 'Sulat of Intent',
-    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'bpl-licensing-officer': 'Opisyal ng Lisensya',
     'bpl-list-of-activitiesprogram': 'Listahan ng mga aktibidad/programa',
     'bpl-location': 'Lokasyon',
@@ -7771,7 +7771,7 @@ const translations = {
     'bpl-office': 'Opisina',
     'bpl-office-information': 'Impormasyon ng Opisina',
     'bpl-office-personnel': 'Mga Tauhan ng Opisina',
-    'bpl-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'bpl-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'bpl-official-receipt': 'Opisyal na Resibo',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Pagbabayad',
@@ -7865,14 +7865,14 @@ const translations = {
     'budget-contractor': 'Kontratista',
     'budget-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'budget-debt-service': 'Serbisyo sa Utang',
-    'budget-dpwh-infrastructure-projects-in-villasis':
-      'Mga Proyekto ng Imprastraktura ng DPWH sa Villasis',
+    'budget-dpwh-infrastructure-projects-in-santotomas':
+      'Mga Proyekto ng Imprastraktura ng DPWH sa Santo Tomas',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Mga Serbisyong Pang-ekonomiya',
     'budget-education': 'Edukasyon',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'budget-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'budget-environment': 'Kapaligiran',
     'budget-expenditure-allocation': 'Alokasyon ng Gastusin',
     'budget-external-sources': 'Mga Panlabas na Pinagmumulan',
@@ -7897,14 +7897,14 @@ const translations = {
     'budget-interest-charges': 'Interes & Mga singil',
     'budget-jan-mar': 'Ene - Mar',
     'budget-legislative': 'Lehislatura',
-    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'budget-local-sources': 'Mga Lokal na Pinagmumulan',
-    'budget-magat-river-bagahabag-section-villasis-pangasinan':
-      'Ilog Magat, Seksyon ng Bagahabag, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
-      'Magat River, Bangar Seksyon 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
-      'Magat River, Bangar Seksyon 2, Brgy. Bangar, Villasis, Pangasinan',
+    'budget-magat-river-bagahabag-section-santotomas-pangasinan':
+      'Ilog Magat, Seksyon ng Bagahabag, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-1-brgy-bangar-santotomas':
+      'Magat River, Bangar Seksyon 1, Brgy. Bangar, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-2-brgy-bangar-santotomas':
+      'Magat River, Bangar Seksyon 2, Brgy. Bangar, Santo Tomas, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Mga pangunahing proyekto ng pagpapaunlad na nagsisilbi sa komunidad',
     'budget-national-government-projects': 'Pambansa Pamahalaan Projects',
@@ -7952,15 +7952,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'cert-education': 'Edukasyon',
-    'cert-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'cert-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'cert-environment': 'Kapaligiran',
     'cert-freedom-of-information': 'Kalayaan sa Impormasyon',
     'cert-health': 'Kalusugan',
     'cert-home': 'Tahanan',
     'cert-infrastructure': 'Imprastraktura',
-    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'cert-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'cert-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Balangkas ng Ordinansa',
     'cert-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -7978,8 +7978,8 @@ const translations = {
     'cert-volunteer-with-us': 'Mag-volunteer sa amin',
     'contact-accessibility': 'Aksesibilidad',
     'contact-agriculture': 'Agrikultura',
-    'contact-bfp-villasis': 'BFP Villasis',
-    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-santotomas': 'BFP Santo Tomas',
+    'contact-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Pahinga',
     'contact-business': 'Negosyo',
@@ -7987,11 +7987,11 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Makipag-ugnayan',
-    'contact-dilg-villasis': 'DILG Villasis',
-    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-santotomas': 'DILG Santo Tomas',
+    'contact-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'contact-education': 'Edukasyon',
-    'contact-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'contact-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'contact-environment': 'Kapaligiran',
     'contact-for-medical-emergencies-and-hospital-inquiries':
       'For medical emergencies and hospital mga pagtatanong.',
@@ -8001,25 +8001,25 @@ const translations = {
     'contact-infrastructure': 'Imprastraktura',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'contact-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'contact-lunch-break': 'Tanghalian',
-    'contact-magro-villasis': 'MAGRO Villasis',
-    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-santotomas': 'MAGRO Santo Tomas',
+    'contact-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'contact-mayors-office': 'Opisina ng Punong Bayan',
     'contact-mayors-office-0917-595-1931': 'Opisina ng Punong Bayan 0917 595 1931',
-    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
-    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'contact-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Mga Medikal na Emergency Hotline',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-villasis': 'MSWDO Villasis',
-    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'contact-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
     'contact-national-local-holidays': 'Pambansa & Lokal Holidays',
-    'contact-nuvelco-villasis': 'NUVELCO Villasis',
-    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'contact-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'contact-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
+    'contact-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'contact-open': 'Buksan',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -8027,8 +8027,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-villasis': 'PNP Villasis',
-    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-santotomas': 'PNP Santo Tomas',
+    'contact-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'contact-privacy-policy': 'Patakaran sa Pagkapribado',
     'contact-public-safety': 'Kaligtasang Pampubliko',
     'contact-quick-links': 'Mga Mabilisang Link',
@@ -8038,8 +8038,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Balangkas ng Resolusyon',
     'contact-resources': 'Mga Mapagkukunan',
-    'contact-rhu-villasis': 'RHU Villasis',
-    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-santotomas': 'RHU Santo Tomas',
+    'contact-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -8112,8 +8112,8 @@ const translations = {
     'cr-document-owner': 'May-ari ng Dokumento',
     'cr-education': 'Edukasyon',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'cr-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'cr-environment': 'Kapaligiran',
     'cr-fee': 'Bayad',
     'cr-fees': 'Mga Bayad',
@@ -8133,14 +8133,14 @@ const translations = {
       'Issuance of kasal mga sertipiko and kasal lisensya',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of kapanganakan, kasal, or kamatayan',
-    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
+    'cr-lcrsantotomasgovph': 'lcr@santotomas-pangasinan.com',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal na proseso upang gawing lehitimo ang mga batang ipinanganak sa labas ng kasal',
     'cr-legitimation': 'Lehitimasyon',
     'cr-legitimation-annotation': 'Anotasyon ng Lehitimasyon',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal iproseso by which mga bata born out of wedlock are legitimized by the subsequent kasal of their mga magulang. This is annotated on the child's kapanganakan sertipiko.",
-    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'cr-license-waiting': 'Paghihintay ng Lisensya',
     'cr-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'cr-location': 'Lokasyon',
@@ -8150,10 +8150,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Lisensya sa Kasal Mga kinakailangan',
     'cr-municipal-civil-registrar': 'Tagapagrehistro Sibil ng Munisipalidad',
     'cr-municipal-civil-registrars-office': 'Pangmunisipyo Opisina ng Tagapagrehistro Sibil',
-    'cr-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
+    'cr-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipyo, Unang Palapag, Santo Tomas, Pangasinan 3708',
     'cr-office-hours': 'Oras ng Opisina',
-    'cr-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'cr-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Balangkas ng Ordinansa',
     'cr-ownerrelative': 'May-ari/Kamag-anak',
@@ -8185,9 +8185,9 @@ const translations = {
     'cr-the-certificate-of-no-marriage-record-cenomar-is':
       'Ang Certificate ng No Marriage Record (CENOMAR) ay isang sertipikasyon issued sa pamamagitan ng PSA stating na isang person ay maaari walang record ng marriage. Itong ay commonly kinakailangan para sa lisensya sa kasal mga aplikasyon, visa mga aplikasyon, sa iba pang legal mga layunin.',
     'cr-the-local-civil-registrar-handles-the':
-      'Ang Local Civil Registrar handles ang pagpaparehistro ng deaths sa pagbibigay ng mga sertipikadong tunay na kopya ng sertipiko ng pagkamatays para sa deaths na occurred sa Villasis.',
+      'Ang Local Civil Registrar handles ang pagpaparehistro ng deaths sa pagbibigay ng mga sertipikadong tunay na kopya ng sertipiko ng pagkamatays para sa deaths na occurred sa Santo Tomas.',
     'cr-the-local-civil-registrar-issues-certified-true':
-      'Ang Local Civil Registrar mga isyu mga sertipikadong tunay na kopya ng sertipiko ng kapanganakans para sa mga indibidwal whose births ay registered sa Villasis, Pangasinan.',
+      'Ang Local Civil Registrar mga isyu mga sertipikadong tunay na kopya ng sertipiko ng kapanganakans para sa mga indibidwal whose births ay registered sa Santo Tomas, Pangasinan.',
     'cr-the-local-civil-registrar-processes-petitions-for':
       'The Lokal Tagapagrehistro Sibil processes petitions for correction of clerical or typographical errors and baguhin of unang name in civil registry mga dokumento under RA 9048 and RA 10172.',
     'cr-the-local-civil-registrar-provides':
@@ -8253,8 +8253,8 @@ const translations = {
     'dc-education': 'Edukasyon',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': 'Sertipikasyon ng Embalmer',
-    'dc-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'dc-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'dc-environment': 'Kapaligiran',
     'dc-fee': 'Bayad',
     'dc-fee-summary': 'Buod ng Bayad',
@@ -8283,17 +8283,17 @@ const translations = {
       'Is there a bayad for kamatayan sertipiko registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Lehislatura',
-    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'dc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'dc-marriage-certificate': 'Sertipiko ng Kasal',
     'dc-mho-certification-of-cause-of-death': 'Sertipikasyon ng MHO ng Sanhi ng Pagkamatay',
     'dc-mto-collection-officer': 'MTO Collection Opisyal',
-    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
+    'dc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipyo, Ikalawang Palapag Santo Tomas, Pangasinan',
     'dc-municipal-health-officer': 'Opisyal ng Kalusugan ng Munisipalidad',
     'dc-need-help': 'Kailangan Tulong?',
     'dc-office-information': 'Impormasyon ng Opisina',
-    'dc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'dc-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -8371,8 +8371,8 @@ const translations = {
     'edu-education': 'Edukasyon',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ libre and open-source productivity tools across 18 categories — from dokumento processing and design to AI and development.',
-    'edu-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'edu-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'edu-environment': 'Kapaligiran',
     'edu-free-tools-for-education': 'Libreng Tools para sa Education',
     'edu-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -8382,13 +8382,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Mga Institusyon ng Mas Mataas na Edukasyon',
     'edu-home': 'Tahanan',
     'edu-infrastructure': 'Imprastraktura',
-    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-santotomas-inc': 'Isaiah Christian Academy of Santo Tomas, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'edu-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Balangkas ng Ordinansa',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -8399,7 +8399,7 @@ const translations = {
     'edu-quick-links': 'Mga Mabilisang Link',
     'edu-resolution-framework': 'Balangkas ng Resolusyon',
     'edu-resources': 'Mga Mapagkukunan',
-    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-santotomas-inc': 'Saint Louis College of Santo Tomas Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Kagawaran',
     'edu-saint-louis-school-high-school-department': 'Saint Louis School - Mataas School Kagawaran',
     'edu-san-juan-elementary-school': 'San Juan Elementary School',
@@ -8410,12 +8410,12 @@ const translations = {
     'edu-sitemap': 'Mapa ng Site',
     'edu-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'edu-social-services': 'Serbisyong Panlipunan',
-    'edu-villasis-east-central-school': 'Villasis East Central School',
-    'edu-villasis-high-school': 'Villasis Mataas School',
-    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
-    'edu-villasis-south-central-school': 'Villasis South Central School',
-    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
+    'edu-santotomas-east-central-school': 'Santo Tomas East Central School',
+    'edu-santotomas-high-school': 'Santo Tomas Mataas School',
+    'edu-santotomas-institute-of-technology': 'Santo Tomas Institute of Technology',
+    'edu-santotomas-north-elementary-school': 'Santo Tomas North Elementary School',
+    'edu-santotomas-south-central-school': 'Santo Tomas South Central School',
+    'edu-santotomas-west-elementary-school': 'Santo Tomas West Elementary School',
     'edu-tax-payments': 'Pagbabayad ng Buwis',
     'edu-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -8460,8 +8460,8 @@ const translations = {
     'eng-electrical-plans': 'Mga Plano ng Elektrikal',
     'eng-electronics-permit': 'Permiso sa Elektroniks',
     'eng-electronics-plans': 'Mga Plano ng Elektroniks',
-    'eng-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'eng-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'eng-engineer-iii': 'Inhinyero III',
     'eng-engineering': 'Inhinyeriya',
     'eng-engineering-aide': 'Katulong sa Inhinyeriya',
@@ -8487,17 +8487,17 @@ const translations = {
       'Key tauhan handling gusali permiso mga aplikasyon',
     'eng-latest-real-property-tax-receipt': 'Latest Buwis sa Ari-arian Resibo',
     'eng-legislative': 'Lehislatura',
-    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'eng-mechanical-permit': 'Permit sa Mekanikal',
     'eng-mun-engineering': 'Mun. Inhinyeriya',
     'eng-municipal-engineer': 'Inhinyero ng Munisipalidad',
     'eng-municipal-engineering-office': 'Opisina ng Inhinyero ng Munisipalidad',
-    'eng-municipal-engineering-office-municipal-hall-villasis':
-      'Pangmunisipyo Opisina ng Inhinyero, Munisipyo, Villasis',
+    'eng-municipal-engineering-office-municipal-hall-santotomas':
+      'Pangmunisipyo Opisina ng Inhinyero, Munisipyo, Santo Tomas',
     'eng-office': 'Opisina',
     'eng-office-information': 'Impormasyon ng Opisina',
     'eng-office-personnel': 'Mga Tauhan ng Opisina',
-    'eng-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'eng-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Balangkas ng Ordinansa',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -8563,8 +8563,8 @@ const translations = {
       'Pagbuo ng komprehensibong plano ng sistema upang mapagaan ang pagbaha at protektahan ang kalusugan ng publiko.',
     'env-drainage-sewerage-management': 'Pamamahala ng Drainage at Alkantarilya',
     'env-education': 'Edukasyon',
-    'env-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'env-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'env-environment': 'Kapaligiran',
     'env-fee': 'Bayad:',
     'env-flood-control-mitigation': 'Flood Control at Pagpapagaan',
@@ -8579,8 +8579,8 @@ const translations = {
     'env-infrastructure': 'Imprastraktura',
     'env-key-environmental-services-and-initiatives':
       'Mga Pangunahing Serbisyo at Inisyatiba sa Kapaligiran',
-    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'env-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'env-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Balangkas ng Ordinansa',
     'env-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8614,15 +8614,15 @@ const translations = {
     'err403-contact-us': 'Makipag-ugnayan sa Amin',
     'err403-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err403-education': 'Edukasyon',
-    'err403-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'err403-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'err403-environment': 'Kapaligiran',
     'err403-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err403-go-to-homepage': 'Pumunta sa Homepage',
     'err403-health': 'Kalusugan',
     'err403-infrastructure': 'Imprastraktura',
-    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err403-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err403-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Balangkas ng Ordinansa',
     'err403-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8649,15 +8649,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err404-education': 'Edukasyon',
-    'err404-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'err404-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'err404-environment': 'Kapaligiran',
     'err404-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err404-go-to-homepage': 'Pumunta sa Homepage',
     'err404-health': 'Kalusugan',
     'err404-infrastructure': 'Imprastraktura',
-    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err404-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err404-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Balangkas ng Ordinansa',
     'err404-page-not-found': 'Hindi Nahanap ang Pahina',
@@ -8685,15 +8685,15 @@ const translations = {
     'err500-contact-us': 'Makipag-ugnayan sa Amin',
     'err500-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'err500-education': 'Edukasyon',
-    'err500-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'err500-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'err500-environment': 'Kapaligiran',
     'err500-freedom-of-information': 'Kalayaan sa Impormasyon',
     'err500-go-to-homepage': 'Pumunta sa Homepage',
     'err500-health': 'Kalusugan',
     'err500-infrastructure': 'Imprastraktura',
-    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'err500-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err500-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Balangkas ng Ordinansa',
     'err500-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -8743,11 +8743,11 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para sa sole proprietorship) o SEC Registration (para sa korporasyon)',
     'faq-education': 'Edukasyon',
-    'faq-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'faq-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'faq-environment': 'Kapaligiran',
-    'faq-for-birth-certificates-registered-in-villasis-it':
-      'For kapanganakan mga sertipiko registered in Villasis, it typically takes 15-30 minutes while you maghintay, provided the rekord is readily magagamit.',
+    'faq-for-birth-certificates-registered-in-santotomas-it':
+      'For kapanganakan mga sertipiko registered in Santo Tomas, it typically takes 15-30 minutes while you maghintay, provided the rekord is readily magagamit.',
     'faq-freedom-of-information': 'Kalayaan sa Impormasyon',
     'faq-go-to-the-municipal-social-welfare-and':
       'Pumunta sa Opisina ng Kagalingang Panlipunan at Pagpapaunlad ng Munisipyo (MSWDO) na may dalang:',
@@ -8765,9 +8765,9 @@ const translations = {
       'I found a broken link or error on this website. How do I ulat it?',
     'faq-infrastructure': 'Imprastraktura',
     'faq-is-this-website-mobilefriendly': 'Ang website ba na ito ay mobile-friendly?',
-    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'faq-location-sketchmap': 'Sketch/Mapa ng Lokasyon',
-    'faq-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'faq-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -8775,8 +8775,8 @@ const translations = {
     'faq-privacy-policy': 'Patakaran sa Pagkapribado',
     'faq-public-safety': 'Kaligtasang Pampubliko',
     'faq-quick-links': 'Mga Mabilisang Link',
-    'faq-ramon-has-made-the-villasis-project-open-source':
-      'Ramon has made the Villasis Project bukas source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned mamamayan of Villasis, your participation helps shape the project for all.',
+    'faq-ramon-has-made-the-santotomas-project-open-source':
+      'Ramon has made the Santo Tomas Project bukas source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned mamamayan of Santo Tomas, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Balangkas ng Resolusyon',
     'faq-resources': 'Mga Mapagkukunan',
@@ -8796,32 +8796,32 @@ const translations = {
     'faq-visit-the-municipal-treasurers-office-at-the':
       'Bumisita sa Opisina ng Ingat-Yaman ng Munisipyo sa Munisipyo na may iyong Tax Declaration o pinakabagong Opisyal na Resibo. Ang pagbabayad ay sa cash. Ang mga buwis sa ari-arian ay dapat bayaran quarterly, ngunit maaari kang magbayad taun-taon upang makakuha ng diskwento.',
     'faq-volunteer-with-us': 'Mag-volunteer sa amin',
-    'faq-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'faq-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'faq-what-are-the-office-hours-of-the-municipal-hall':
       'What ay ang office hours ng ang Munisipyo?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nakatatanda mga mamamayan tanggapin?',
-    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
-      'What do I kailangan to simulan a bago business in Villasis?',
+    'faq-what-do-i-need-to-start-a-new-business-in-santotomas':
+      'What do I kailangan to simulan a bago business in Santo Tomas?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What ay ang difference sa pagitan ng PSA sa lokal na civil registrar mga sertipiko?',
     'faq-what-payment-methods-are-accepted': 'What pagbabayad mga pamamaraan ay accepted?',
     'faq-when-should-i-renew-my-business-permit':
       'Kailan ko dapat i-renew ang aking permiso sa negosyo?',
-    'faq-who-developed-better-villasis': 'Sino ang gumawa ng BetterVillasis?',
-    'faq-yes-better-villasis-is-fully-responsive-and':
-      'Yes! BetterVillasis is fully tumutugon and optimized for mobile phones, tablets, and desktop computers.',
+    'faq-who-developed-better-santotomas': 'Sino ang gumawa ng BetterSantoTomas?',
+    'faq-yes-better-santotomas-is-fully-responsive-and':
+      'Yes! BetterSantoTomas is fully tumutugon and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, ngunit sila dapat bring:',
     'gov-accessibility': 'Aksesibilidad',
-    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
+    'gov-accountingsantotomasgovph': 'accounting@santotomas-pangasinan.com',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Mga pautang sa agrikultura, seguro sa pananim, tulong sa pataba',
     'gov-agriculture': 'Agrikultura',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agrikultura, Akwakultura at Seguridad sa Pagkain, Mga Usapin ng mga Overseas Filipino Worker',
-    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
-    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'gov-agrisantotomasgovph': 'agri@santotomas-pangasinan.com',
+    'gov-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -8831,10 +8831,10 @@ const translations = {
     'gov-birth-death-marriage-certificates-cenomar':
       'Kapanganakan, kamatayan, kasal mga sertipiko, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
+    'gov-bplssantotomasgovph': 'bpls@santotomas-pangasinan.com',
     'gov-budget-preparation-appropriations-fiscal':
       'Paghahanda ng badyet, mga appropriasyon, pamamahala ng piskal',
-    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
+    'gov-budgetsantotomasgovph': 'budget@santotomas-pangasinan.com',
     'gov-building-permits-construction-permits':
       'Gusali mga permiso, construction mga permiso, infrastructure',
     'gov-business': 'Negosyo',
@@ -8843,7 +8843,7 @@ const translations = {
       'Mga permiso sa negosyo, clearance ng Alkalde, paglilisensya',
     'gov-certificates': 'Mga Sertipiko',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregsantotomasgovph': 'civilreg@santotomas-pangasinan.com',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -8859,9 +8859,9 @@ const translations = {
     'gov-education': 'Edukasyon',
     'gov-education-science-technology-transportation':
       'Edukasyon, Agham at Teknolohiya, Transportasyon, Komersyo, Kalakalan at Industriya',
-    'gov-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
-    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
+    'gov-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
+    'gov-engineersantotomasgovph': 'engineer@santotomas-pangasinan.com',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Mga rekord & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Kapaligiran',
@@ -8872,7 +8872,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Mga Laro, Libangan at Aliwan, Panloob na Usapin',
     'gov-government': 'Pamahalaan',
-    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gov-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gov-health': 'Kalusugan',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Kalusugan at Kalinisan, Paglalaan ng Pananalapi at Badyet',
@@ -8892,7 +8892,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmosantotomasgovph': 'hrmo@santotomas-pangasinan.com',
     'gov-human-resource-management': 'Pamamahala ng Yamang Tao',
     'gov-indigenous-people-affairs': 'Indigenous Mga tao Affairs',
     'gov-infrastructure': 'Imprastraktura',
@@ -8924,15 +8924,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Mabuting Pamamahala, Hustisya, Karapatang Pantao, Pamamahala ng Kapaligiran',
     'gov-legislative-branch': 'Sangay ng Lehislatura',
-    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ng mga Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, mga bayad sa pagpasok, mga serbisyo sa vendor, CTC',
-    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
-    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
+    'gov-mdrrmosantotomasgovph': 'mdrrmo@santotomas-pangasinan.com',
+    'gov-mhosantotomasgovph': 'mho@santotomas-pangasinan.com',
+    'gov-mpdosantotomasgovph': 'mpdo@santotomas-pangasinan.com',
+    'gov-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'gov-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
     'gov-municipal-agriculture-office': 'Opisina ng Agrikultura ng Munisipalidad',
     'gov-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
@@ -8944,7 +8944,7 @@ const translations = {
     'gov-municipal-offices': 'Mga Opisina ng Munisipyo',
     'gov-municipal-planning-development': 'Pangmunisipyo Planning & Development',
     'gov-municipal-treasurers-office': 'Opisina ng Ingat-yaman ng Munisipalidad',
-    'gov-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'gov-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Balangkas ng Ordinansa',
     'gov-osmea': 'Osmeña',
@@ -8983,14 +8983,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax mga pagbabayad, buwis sa tunay na ari-arian, revenue koleksyon',
     'gov-terms-of-use': 'Mga Tuntunin ng Paggamit',
-    'gov-the-executive-officials-leading-villasiss-governance':
-      "The executive mga opisyal leading Villasis's governance",
-    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
+    'gov-the-executive-officials-leading-santotomass-governance':
+      "The executive mga opisyal leading Santo Tomas's governance",
+    'gov-treasurersantotomasgovph': 'treasurer@santotomas-pangasinan.com',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health mga sertipiko, tulong medikal',
-    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'gov-view-job-vacancies': 'Tingnan Job Vacancies',
     'gov-view-services': 'Tingnan ang mga Serbisyo',
     'gov-volunteer-with-us': 'Mag-volunteer sa amin',
@@ -9049,8 +9049,8 @@ const translations = {
     'gs-education': 'Edukasyon',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Mga serbisyo',
-    'gs-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'gs-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Kapaligiran',
     'gs-equipment': 'Kagamitan',
@@ -9068,7 +9068,7 @@ const translations = {
     'gs-gso-head': 'GSO Pinuno',
     'gs-gso-personnel': 'GSO Tauhan',
     'gs-gso-staff': 'GSO Kawani',
-    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gs-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gs-health': 'Kalusugan',
     'gs-heavy-duty': 'Mabigat na Trabaho',
     'gs-heavy-equipment-operator': 'Operator ng Mabigat na Kagamitan',
@@ -9078,7 +9078,7 @@ const translations = {
     'gs-industrial': 'Industriyal',
     'gs-infrastructure': 'Imprastraktura',
     'gs-issuance-of-purchase-order-po': 'Pagbibigay ng Purchase Order (PO)',
-    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gs-light-vehicle-driver': 'Driver ng Magaan na Sasakyan',
     'gs-location': 'Lokasyon',
     'gs-mayors-office': 'Opisina ng Punong Bayan',
@@ -9088,8 +9088,8 @@ const translations = {
     'gs-municipal-accounting': 'Accounting ng Munisipyo',
     'gs-municipal-engineering': 'Inhinyeriya ng Munisipyo',
     'gs-municipal-general-services-office': 'Opisina ng Pangkalahatang Serbisyo ng Munisipalidad',
-    'gs-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipyo, Unang Palapag, Villasis, Pangasinan 3708',
+    'gs-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipyo, Unang Palapag, Santo Tomas, Pangasinan 3708',
     'gs-municipal-treasurer': 'Ingat-yaman ng Munisipalidad',
     'gs-municipal-vehicles-available-for-official-use-and':
       'Pangmunisipyo vehicles magagamit for opisyal gamitin and pampubliko rental',
@@ -9098,7 +9098,7 @@ const translations = {
     'gs-office-hours': 'Oras ng Opisina',
     'gs-office-personnel': 'Mga Tauhan ng Opisina',
     'gs-office-staff-and-service-personnel': 'Opisina kawani and serbisyo tauhan',
-    'gs-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'gs-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'gs-official-receipt-approved-request': 'Opisyal Resibo, Naaprubahan Humiling',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -9193,21 +9193,21 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Edukasyon',
-    'health-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'health-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'health-environment': 'Kapaligiran',
     'health-freedom-of-information': 'Kalayaan sa Impormasyon',
     'health-health': 'Kalusugan',
     'health-home': 'Tahanan',
     'health-infrastructure': 'Imprastraktura',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'health-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Mga serbisyo Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-villasis': 'Pambansa Highway, Villasis',
+    'health-national-highway-santotomas': 'Pambansa Highway, Santo Tomas',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'health-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Balangkas ng Ordinansa',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -9246,7 +9246,7 @@ const translations = {
     'health-volunteer-with-us': 'Mag-volunteer sa amin',
     'home-13980-hectares': '13,980 hectares',
     'home-16270-km': '162.70 km²',
-    'home-1st-class': 'Unang Klase',
+    'home-4th Class': 'Unang Klase',
     'home-2024-census': '2024 Senso',
     'home-28': '28°',
     'home-29': '29°',
@@ -9258,7 +9258,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Sertipiko ng Kapanganakan',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-villasis': 'Maikling Kasaysayan ng Villasis',
+    'home-brief-history-of-santotomas': 'Maikling Kasaysayan ng Santo Tomas',
     'home-browse-complete-directory': 'Browse kumpleto directory',
     'home-browse-services': 'Mag-browse ng mga Serbisyo',
     'home-business': 'Negosyo',
@@ -9269,11 +9269,11 @@ const translations = {
     'home-contact-us': 'Makipag-ugnayan sa Amin',
     'home-create-account': 'Gumawa ng Account',
     'home-education': 'Edukasyon',
-    'home-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'home-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'home-environment': 'Kapaligiran',
     'home-father-alejandro-vidal': 'Padre Alejandro Vidal',
-    'home-fetching-the-latest-news-from-villasis': 'Kinukuha ang pinakabagong balita mula sa Villasis.',
+    'home-fetching-the-latest-news-from-santotomas': 'Kinukuha ang pinakabagong balita mula sa Santo Tomas.',
     'home-find-a-service': 'Find a Serbisyo',
     'home-freedom-of-information': 'Kalayaan sa Impormasyon',
     'home-governor-general-antonio-urbiztondo-declared':
@@ -9290,26 +9290,26 @@ const translations = {
     'home-history-1853':
       'Dumating ang mga unang Ilocano, dinala ni Don Diego Lumicao, isang dating gobernadorcillo.',
     'home-history-1889':
-      'Pinalitan ang pangalan sa Villasis bilang parangal kay Gobernador Heneral Ramon Villasis y Llanderal. Ang bayan ay muling binuo ni Padre Juan Villaverde na may 14 na magkakahanay na malapad na kalye, bawat isa ay 20 metro ang lapad, na bumubuo ng 100 parisukat na bloke.',
+      'Pinalitan ang pangalan sa Santo Tomas bilang parangal kay Gobernador Heneral Ramon Santo Tomas y Llanderal. Ang bayan ay muling binuo ni Padre Juan Villaverde na may 14 na magkakahanay na malapad na kalye, bawat isa ay 20 metro ang lapad, na bumubuo ng 100 parisukat na bloke.',
     'home-history-1957':
-      'Ang mga baryo ng Ibung at Bintawan ay pinaghiwalay upang bumuo ng bayan ng Ibung, na kalaunan ay pinalitan ng pangalang Villaverde. Ang lawak ng lupa ng Villasis ay nabawasan sa 13,980 ektarya.',
+      'Ang mga baryo ng Ibung at Bintawan ay pinaghiwalay upang bumuo ng bayan ng Ibung, na kalaunan ay pinalitan ng pangalang Villaverde. Ang lawak ng lupa ng Santo Tomas ay nabawasan sa 13,980 ektarya.',
     'home-ilocanos-arrived': 'Dumating ang mga Ilocano',
     'home-income-classification': 'Klasipikasyon ng Kita',
     'home-infrastructure': 'Imprastraktura',
-    'home-interactive-map-showing-the-location-of-villasis':
-      'Interactive mapa showing the location of Villasis Munisipyo in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Gamitin the plus and minus buttons or keyboard arrows to navigate the mapa.',
+    'home-interactive-map-showing-the-location-of-santotomas':
+      'Interactive mapa showing the location of Santo Tomas Munisipyo in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Gamitin the plus and minus buttons or keyboard arrows to navigate the mapa.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is kinakailangan to tingnan the interactive mapa.',
     'home-land-area': 'Lawak ng Lupa',
-    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'home-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'home-loading': 'Naglo-load',
     'home-loading-updates': 'Naglo-load ng mga update...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'home-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'home-municipality': 'Munisipalidad',
-    'home-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'home-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'home-once-the-largest': 'Dating Pinakamalaki',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -9320,7 +9320,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick i-access to frequently requested pangmunisipyo mga serbisyo',
     'home-quick-links': 'Mga Mabilisang Link',
-    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-santotomas-y-llanderal': 'Ramon Santo Tomas y Llanderal',
     'home-real-property-tax': 'Buwis sa Tunay na Ari-arian',
     'home-resolution-framework': 'Balangkas ng Resolusyon',
     'home-resources': 'Mga Mapagkukunan',
@@ -9329,26 +9329,26 @@ const translations = {
     'home-sitemap': 'Mapa ng Site',
     'home-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'home-social-services': 'Serbisyong Panlipunan',
-    'home-villasis': 'Villasis',
-    'home-villasis-at-a-glance': 'Villasis sa Isang Tingin',
-    'home-villasis-municipal-hall-pangasinan-3708':
-      'Villasis Pangmunisipyo Hall, Pangasinan 3708',
-    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-villasis-was-the-largest-municipality-in-the':
-      'Ang Villasis ang pinakamalaking munisipalidad sa probinsya hanggang sa pinaghiwalay ang Caliat at Bintawan upang maging Quezon at Villaverde.',
+    'home-santotomas': 'Santo Tomas',
+    'home-santotomas-at-a-glance': 'Santo Tomas sa Isang Tingin',
+    'home-santotomas-municipal-hall-pangasinan-3708':
+      'Santo Tomas Pangmunisipyo Hall, Pangasinan 3708',
+    'home-santotomas-pangasinan-3708': 'Santo Tomas, Pangasinan 3708',
+    'home-santotomas-was-the-largest-municipality-in-the':
+      'Ang Santo Tomas ang pinakamalaking munisipalidad sa probinsya hanggang sa pinaghiwalay ang Caliat at Bintawan upang maging Quezon at Villaverde.',
     'home-tax-payments': 'Pagbabayad ng Buwis',
     'home-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'home-the-1889-redevelopment-created-a-grid-of-100':
       'Ang muling pagbuo noong 1889 ay lumikha ng grid na may 100 parisukat na bloke, bawat isa ay may kabuuang lawak na isang ektarya, na may mga kalye na patungo sa hilaga-timog at silangan-kanluran.',
     'home-total-municipal-area': 'Kabuuang Lawak ng Munisipalidad',
     'home-urban-planning': 'Pagpaplano ng Lungsod',
-    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'home-view-all': 'Tingnan Lahat',
     'home-view-all-officials': 'Tingnan All Mga opisyal',
-    'home-view-villasis-on-openstreetmap': 'Tingnan Villasis on OpenStreetMap',
+    'home-view-santotomas-on-openstreetmap': 'Tingnan Santo Tomas on OpenStreetMap',
     'home-view-statistics': 'Tingnan ang mga Estadistika',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-villasis': 'Weather and Mapa of Villasis',
+    'home-weather-and-map-of-santotomas': 'Weather and Mapa of Santo Tomas',
     'hrm-10-minutes': '10 minuto',
     'hrm-105-days-for-female-employees': '105 araw para sa mga babaeng empleyado',
     'hrm-12-days': '1-2 araw',
@@ -9393,8 +9393,8 @@ const translations = {
     'hrm-education': 'Edukasyon',
     'hrm-employee-id': 'Empleyado ID',
     'hrm-employee-id-for-current-employees': 'Empleyado ID (for kasalukuyang mga empleyado)',
-    'hrm-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'hrm-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'hrm-environment': 'Kapaligiran',
     'hrm-fee-free': 'Bayad: Libre',
     'hrm-fee-free-for-current-employees': 'Bayad: Libre for kasalukuyang mga empleyado',
@@ -9415,7 +9415,7 @@ const translations = {
     'hrm-hrmo-staff': 'HRMO Kawani',
     'hrm-human-resource-management-section': 'Pamamahala ng Yamang Tao Seksyon',
     'hrm-human-resource-management-section-mayors-office':
-      'Pamamahala ng Yamang Tao Seksyon, Opisina ng Punong Bayan, Munisipyo, Villasis, Pangasinan',
+      'Pamamahala ng Yamang Tao Seksyon, Opisina ng Punong Bayan, Munisipyo, Santo Tomas, Pangasinan',
     'hrm-important-notes': 'Mahahalagang Paalala',
     'hrm-infrastructure': 'Imprastraktura',
     'hrm-issuance-of-certificate-of-employment': 'Pagbibigay ng Sertipiko ng Trabaho',
@@ -9431,7 +9431,7 @@ const translations = {
     'hrm-leave-processing': 'Pagproseso ng Leave',
     'hrm-leave-type': 'Uri ng Leave',
     'hrm-legislative': 'Lehislatura',
-    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'hrm-location': 'Lokasyon',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': 'Opisina ng Punong Bayan',
@@ -9446,7 +9446,7 @@ const translations = {
     'hrm-office-personnel': 'Mga Tauhan ng Opisina',
     'hrm-official-certification-of-current-or-previous':
       'Opisyal certification of kasalukuyang or nakaraang employment status',
-    'hrm-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'hrm-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'hrm-official-record-of-employment-history-for-lgu':
       'Opisyal na rekord ng kasaysayan ng trabaho para sa mga empleyado ng LGU',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -9528,8 +9528,8 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'infra-education': 'Edukasyon',
-    'infra-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'infra-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'infra-engineering-services': 'Mga Serbisyo sa Inhinyeriya',
     'infra-environment': 'Kapaligiran',
     'infra-fee': 'Bayad:',
@@ -9537,13 +9537,13 @@ const translations = {
     'infra-health': 'Kalusugan',
     'infra-home': 'Tahanan',
     'infra-infrastructure': 'Imprastraktura',
-    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'infra-municipal-engineering-office': 'Opisina ng Inhinyero ng Munisipalidad',
     'infra-municipal-general-services-office':
       'Opisina ng Pangkalahatang Serbisyo ng Munisipalidad',
     'infra-municipal-planning-development': 'Pangmunisipyo Planning & Development',
     'infra-occupancy-permit': 'Permit sa Paninirahan',
-    'infra-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'infra-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Balangkas ng Ordinansa',
     'infra-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -9593,8 +9593,8 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detalyadong talakayan at debate sa iminumungkahing ordinansa',
     'leg-education': 'Edukasyon',
-    'leg-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'leg-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'leg-environment': 'Kapaligiran',
     'leg-expressions-of-the-legislative-bodys-will-or':
       "Expressions ng ang legislative body's ay o opinion sa tiyak na mga usapin, often used para sa commendations, mga kahilingan, o patakaran positions.",
@@ -9633,7 +9633,7 @@ const translations = {
       'Ang ordinansa ay nagkakabisa at ipinapatupad sa loob ng munisipyo',
     'leg-ordinances': 'Mga Ordinansa',
     'leg-ordinances-and-resolutions-of-the-sangguniang':
-      'Mga ordinansa at resolusyon ng Sangguniang Bayan ng Villasis',
+      'Mga ordinansa at resolusyon ng Sangguniang Bayan ng Santo Tomas',
     'leg-posting-publication': 'Pag-post / Publikasyon',
     'leg-posting-transmittal': 'Pag-post / Transmittal',
     'leg-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -9715,7 +9715,7 @@ const translations = {
     'magri-certification-of-farm-location-and-area-cultivated':
       'Sertipikasyon ng lokasyon ng bukid at lugar na sinasaka',
     'magri-certification-that-individual-is-a-registered':
-      'Sertipikasyon na ang indibidwal ay isang rehistradong magsasaka sa Villasis',
+      'Sertipikasyon na ang indibidwal ay isang rehistradong magsasaka sa Santo Tomas',
     'magri-certifications': 'Mga Sertipikasyon',
     'magri-certified-seeds-distribution': 'Sertipikado Seeds Distribution',
     'magri-citizens-charter': "Citizen's Charter",
@@ -9744,13 +9744,13 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Pamamahagi ng mga tilapia, karpa, at iba pang fingerling',
     'magri-education': 'Edukasyon',
-    'magri-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'magri-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'magri-environment': 'Kapaligiran',
     'magri-farm-location-certification': 'Sertipikasyon ng Lokasyon ng Bukid',
     'magri-farm-machinery-services': 'Farm Machinery Mga serbisyo',
     'magri-farm-registration-certifications-and-agricultural':
-      'Pagpaparehistro ng bukid, mga sertipikasyon, at mga programang agrikultural para sa mga magsasaka ng Villasis',
+      'Pagpaparehistro ng bukid, mga sertipikasyon, at mga programang agrikultural para sa mga magsasaka ng Santo Tomas',
     'magri-farmer-certification': 'Sertipikasyon ng Magsasaka',
     'magri-farmers-field-school': 'Paaralan sa Bukid ng mga Magsasaka',
     'magri-farmers-organization': 'Organisasyon ng mga Magsasaka',
@@ -9785,7 +9785,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Kontrata ng Pag-upa',
     'magri-legislative': 'Lehislatura',
-    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'magri-linkage-to-organic-markets-and-buyers':
       'Koneksyon sa mga organikong pamilihan at mamimili',
     'magri-livestock': 'Mga Hayop',
@@ -9802,14 +9802,14 @@ const translations = {
     'magri-mun-agriculture': 'Mun. Agrikultura',
     'magri-municipal-agriculture-office': 'Opisina ng Agrikultura ng Munisipalidad',
     'magri-municipal-agriculture-office-municipal-hall':
-      'Kagawaran ng Agrikultura ng Munisipyo Opisina, Munisipyo, Villasis, Pangasinan',
+      'Kagawaran ng Agrikultura ng Munisipyo Opisina, Munisipyo, Santo Tomas, Pangasinan',
     'magri-municipal-hall': 'Munisipyo',
     'magri-no-payment-required': 'No Pagbabayad Kinakailangan',
     'magri-office': 'Opisina',
     'magri-office-information': 'Impormasyon ng Opisina',
     'magri-official-certifications-issued-by-the-municipal':
       'Mga opisyal na sertipikasyon na ibinibigay ng Opisina ng Agrikultura ng Munisipyo',
-    'magri-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'magri-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'magri-official-production-records-for-loan-and':
       'Mga opisyal na rekord ng produksyon para sa layunin ng pautang at seguro',
     'magri-old-rsbsa-form-reference-number': 'Luma RSBSA Form / Reference Number',
@@ -9876,8 +9876,8 @@ const translations = {
       'Suporta para sa mga kasanayan sa organikong pagsasaka at sertipikasyon',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Suporta para sa PGS at third-party na organikong sertipikasyon',
-    'magri-support-programs-for-corn-farmers-in-villasis':
-      'Mga programa ng suporta para sa mga magsasaka ng mais sa Villasis',
+    'magri-support-programs-for-corn-farmers-in-santotomas':
+      'Mga programa ng suporta para sa mga magsasaka ng mais sa Santo Tomas',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Mga programa ng suporta para sa mga magsasaka ng bigas sa ilalim ng Rice Competitiveness Enhancement Fund (RCEF)',
     'magri-support-services-for-fisherfolk-and-aquaculture':
@@ -9954,8 +9954,8 @@ const translations = {
     'market-duration': 'Tagal',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'market-education': 'Edukasyon',
-    'market-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'market-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'market-entrance-fees': 'Mga Bayad sa Pagpasok',
     'market-entrance-fees-are-based-on-goods-being-sold':
       'Ang mga bayad sa pagpasok ay batay sa mga kalakal na ibinebenta',
@@ -9999,7 +9999,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key tauhan handling pampubliko market mga serbisyo',
     'market-legislative': 'Lehislatura',
-    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'market-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'market-location': 'Lokasyon',
     'market-market-clearance': 'Clearance ng Pamilihan',
     'market-market-collector': 'Kolektor ng Pamilihan',
@@ -10011,7 +10011,7 @@ const translations = {
     'market-office-head': 'Pinuno ng Opisina',
     'market-office-information': 'Impormasyon ng Opisina',
     'market-office-personnel': 'Mga Tauhan ng Opisina',
-    'market-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'market-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Balangkas ng Ordinansa',
     'market-other-merchandise': 'Iba pang Paninda',
@@ -10043,8 +10043,8 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Ligtas and punan out Pamilihang Bayan reklamo form and isumite to the Market Supervisor',
     'market-seedo-head': 'SEEDO Pinuno',
-    'market-seedo-office-public-market-villasis-pangasinan':
-      'SEEDO Opisina, Pamilihang Bayan, Villasis, Pangasinan',
+    'market-seedo-office-public-market-santotomas-pangasinan':
+      'SEEDO Opisina, Pamilihang Bayan, Santo Tomas, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Pamilihang Bayan',
     'market-select-a-service-to-view-the-detailed-process-and':
       'Pumili ng serbisyo upang makita ang detalyadong proseso at mga kinakailangan',
@@ -10118,8 +10118,8 @@ const translations = {
     'mbudget-documents-required': 'Mga Dokumentong Kinakailangan',
     'mbudget-duration': 'Tagal',
     'mbudget-education': 'Edukasyon',
-    'mbudget-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mbudget-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure lahat ng mga dokumento ay kumpletong bago pagsusumite',
     'mbudget-environment': 'Kapaligiran',
@@ -10135,15 +10135,15 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key tauhan handling budget opisina mga serbisyo',
     'mbudget-legislative': 'Lehislatura',
-    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mbudget-local-school-board-ordinance': 'Lokal School Lupon Ordinansa',
     'mbudget-location': 'Lokasyon',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Badyet',
     'mbudget-municipal-budget-office': 'Opisina ng Badyet ng Munisipalidad',
-    'mbudget-municipal-budget-office-municipal-hall-villasis':
-      'Pangmunisipyo Opisina ng Badyet, Munisipyo, Villasis, Pangasinan',
+    'mbudget-municipal-budget-office-municipal-hall-santotomas':
+      'Pangmunisipyo Opisina ng Badyet, Munisipyo, Santo Tomas, Pangasinan',
     'mbudget-municipal-budget-officer': 'Opisyal ng Badyet ng Munisipalidad',
     'mbudget-municipal-hall': 'Munisipyo',
     'mbudget-obligation-request': 'Kahilingan ng Obligasyon',
@@ -10155,7 +10155,7 @@ const translations = {
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasyon ng Opisina',
     'mbudget-office-personnel': 'Mga Tauhan ng Opisina',
-    'mbudget-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mbudget-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mbudget-official-receipt': 'Opisyal na Resibo',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10284,8 +10284,8 @@ const translations = {
     'mc-duration': 'Tagal',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Edukasyon',
-    'mc-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mc-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mc-environment': 'Kapaligiran',
     'mc-fee': 'Bayad',
     'mc-fifteen-15-days': 'labinlimang (15) araw',
@@ -10293,7 +10293,7 @@ const translations = {
       'Sundin these steps to magparehistro your kasal sertipiko',
     'mc-for-delayed-registration': 'For Naantalang Pagpaparehistro',
     'mc-for-engaged-couples-intending-to-get-married-in':
-      'Para sa mga magkasintahang nagbabalak magpakasal sa Villasis',
+      'Para sa mga magkasintahang nagbabalak magpakasal sa Santo Tomas',
     'mc-for-timely-registration-within-1530-days':
       'Para sa Napapanahong Pagpaparehistro (Sa Loob ng 15/30 Araw)',
     'mc-forms-for-marriage-license-application': 'Mga form for kasal lisensya aplikasyon',
@@ -10318,18 +10318,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the kasal lisensya',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Lehislatura',
-    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mc-license-validity': 'Bisa ng Lisensya',
     'mc-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'mc-marriage-certificate-local-registration': 'Sertipiko ng Kasal (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Kawani',
     'mc-mto-collection-officer': 'MTO Collection Opisyal',
-    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipyo, Ikalawang Palapag Villasis, Pangasinan',
+    'mc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipyo, Ikalawang Palapag Santo Tomas, Pangasinan',
     'mc-nationwide': 'Buong Bansa',
     'mc-need-help': 'Kailangan Tulong?',
     'mc-office-information': 'Impormasyon ng Opisina',
-    'mc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mc-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mc-official-receipt': 'Opisyal na Resibo',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -10465,8 +10465,8 @@ const translations = {
       'I-download the kasal lisensya aplikasyon form',
     'mcr-duration': 'Tagal',
     'mcr-education': 'Edukasyon',
-    'mcr-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mcr-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mcr-environment': 'Kapaligiran',
     'mcr-fee': 'Bayad',
     'mcr-fee-per-copy': 'Bayad bawat Kopya',
@@ -10487,7 +10487,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal na Kakayahang Mag-asawa mula sa Embahada',
     'mcr-legislative': 'Lehislatura',
-    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mcr-location': 'Lokasyon',
     'mcr-marriage-certificate': 'Sertipiko ng Kasal',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -10508,7 +10508,7 @@ const translations = {
     'mcr-municipal-civil-registrar': 'Tagapagrehistro Sibil ng Munisipalidad',
     'mcr-municipal-civil-registrars-office': 'Pangmunisipyo Opisina ng Tagapagrehistro Sibil',
     'mcr-municipal-civil-registrars-office-2nd-floor':
-      'Pangmunisipyo Opisina ng Tagapagrehistro Sibil, Ikalawang Palapag, Munisipyo, Villasis, Pangasinan',
+      'Pangmunisipyo Opisina ng Tagapagrehistro Sibil, Ikalawang Palapag, Munisipyo, Santo Tomas, Pangasinan',
     'mcr-municipal-hall-2f': 'Pangmunisipyo Hall, 2F',
     'mcr-nbipolice-clearance': 'NBI/Police Clearance',
     'mcr-negative-certification-from-psa': 'Negatibong Sertipikasyon mula sa PSA',
@@ -10519,7 +10519,7 @@ const translations = {
     'mcr-office-head': 'Pinuno ng Opisina',
     'mcr-office-information': 'Impormasyon ng Opisina',
     'mcr-office-personnel': 'Mga Tauhan ng Opisina',
-    'mcr-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mcr-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mcr-official-receipt': 'Opisyal na Resibo',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Pagbabayad',
@@ -10546,11 +10546,11 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Pagwawasto ng Klerikal na Error',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Irehistro ang mga kapanganakan at pagkamatay sa loob ng 30 araw upang maiwasan ang mga multa',
-    'mcr-registration-of-birth-for-children-born-in-villasis':
-      'Pagpaparehistro ng kapanganakan para sa mga batang ipinanganak sa Villasis, Pangasinan',
+    'mcr-registration-of-birth-for-children-born-in-santotomas':
+      'Pagpaparehistro ng kapanganakan para sa mga batang ipinanganak sa Santo Tomas, Pangasinan',
     'mcr-registration-of-death': 'Registration of Kamatayan',
     'mcr-registration-of-death-for-persons-who-died-in':
-      'Pagpaparehistro ng pagkamatay para sa mga taong namatay sa Villasis, Pangasinan',
+      'Pagpaparehistro ng pagkamatay para sa mga taong namatay sa Santo Tomas, Pangasinan',
     'mcr-registration-of-live-birth': 'Pagpaparehistro ng Kapanganakan',
     'mcr-registration-of-marriage': 'Registration of Kasal',
     'mcr-registration-officer': 'Opisyal ng Pagpaparehistro',
@@ -10559,7 +10559,7 @@ const translations = {
     'mcr-representatives-must-have-authorization-letter':
       'Ang mga kinatawan ay dapat may sulat ng awtorisasyon at mga balidong ID',
     'mcr-request-for-certified-true-copies-of-civil':
-      'Humiling for sertipikado totoo mga kopya of civil registry mga dokumento registered in Villasis',
+      'Humiling for sertipikado totoo mga kopya of civil registry mga dokumento registered in Santo Tomas',
     'mcr-requirements': 'Mga Kinakailangan',
     'mcr-resolution-framework': 'Balangkas ng Resolusyon',
     'mcr-resources': 'Mga Mapagkukunan',
@@ -10631,8 +10631,8 @@ const translations = {
     'mgs-duration': 'Tagal',
     'mgs-education': 'Edukasyon',
     'mgs-electricity': 'Kuryente',
-    'mgs-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mgs-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mgs-environment': 'Kapaligiran',
     'mgs-equipment-accountability-is-strictly-enforced':
       'Ang pananagutan sa kagamitan ay mahigpit na ipinapatupad',
@@ -10656,7 +10656,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key tauhan handling pangkalahatan mga serbisyo operations',
     'mgs-legislative': 'Lehislatura',
-    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mgs-light-vehicle': 'Magaan na Sasakyan',
     'mgs-light-vehicles': 'Mga Magaan na Sasakyan',
     'mgs-location': 'Lokasyon',
@@ -10670,13 +10670,13 @@ const translations = {
     'mgs-motorcycles': 'Mga Motorsiklo',
     'mgs-municipal-general-services-office': 'Opisina ng Pangkalahatang Serbisyo ng Munisipalidad',
     'mgs-municipal-general-services-office-municipal-hall':
-      'Pangmunisipyo Opisina ng Pangkalahatang Serbisyo, Munisipyo, Villasis, Pangasinan',
+      'Pangmunisipyo Opisina ng Pangkalahatang Serbisyo, Munisipyo, Santo Tomas, Pangasinan',
     'mgs-municipal-hall': 'Munisipyo',
     'mgs-none': 'Wala',
     'mgs-office': 'Opisina',
     'mgs-office-information': 'Impormasyon ng Opisina',
     'mgs-office-personnel': 'Mga Tauhan ng Opisina',
-    'mgs-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mgs-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Pool ng mga Operator',
     'mgs-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10753,8 +10753,8 @@ const translations = {
     'mgs-volunteer-with-us': 'Mag-volunteer sa amin',
     'mgs-water': 'Tubig',
     'mpdo-12-days': '1-2 Araw',
-    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
-      'Ikalawang Palapag, Munisipyo, Villasis, Pangasinan',
+    'mpdo-2nd-floor-municipal-hall-santotomas-pangasinan':
+      'Ikalawang Palapag, Munisipyo, Santo Tomas, Pangasinan',
     'mpdo-30-days': '30+ Araw',
     'mpdo-510-days': '5-10 Araw',
     'mpdo-8am-5pm': '8AM - 5PM',
@@ -10802,8 +10802,8 @@ const translations = {
     'mpdo-downloadable-resources': 'Mga Nada-download na Mapagkukunan',
     'mpdo-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'mpdo-education': 'Edukasyon',
-    'mpdo-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mpdo-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mpdo-environment': 'Kapaligiran',
     'mpdo-environmental-compliance-certificate-if-required':
       'Sertipiko ng Pagsunod sa Kapaligiran (if kinakailangan)',
@@ -10826,7 +10826,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Lupa Gamitin Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Buwis sa Ari-arian Resibo',
     'mpdo-legislative': 'Lehislatura',
-    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mpdo-location': 'Lokasyon',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -10837,7 +10837,7 @@ const translations = {
       'Opisina ng Pagpaplano at Pagpapaunlad ng Munisipalidad',
     'mpdo-office': 'Opisina',
     'mpdo-office-information': 'Impormasyon ng Opisina',
-    'mpdo-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mpdo-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mpdo-ongoing': 'Kasalukuyan',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -10960,8 +10960,8 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       "Emergency na tulong pinansyal para sa iba't ibang pangangailangan",
     'mswdo-employment-facilitation-ef': 'Pagpapadali ng Trabaho (EF)',
-    'mswdo-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mswdo-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mswdo-enrollment-requirements': 'Mga Kinakailangan sa Pagpapatala',
     'mswdo-environment': 'Kapaligiran',
     'mswdo-families-in-crisis-situations': 'Mga pamilya sa mga sitwasyon ng krisis',
@@ -11001,7 +11001,7 @@ const translations = {
     'mswdo-infrastructure': 'Imprastraktura',
     'mswdo-interest': 'Interes',
     'mswdo-legal-assistance': 'Tulong Legal',
-    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdo-livelihood': 'Kabuhayan',
     'mswdo-loan-amount': 'Halaga ng Pautang',
     'mswdo-location': 'Lokasyon',
@@ -11011,7 +11011,7 @@ const translations = {
     'mswdo-medical-assistance': 'Tulong Medikal',
     'mswdo-microenterprise-development-md': 'Pagpapaunlad ng Microenterprise (MD)',
     'mswdo-mswdo-head': 'MSWDO Pinuno',
-    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'mswdo-municipal-social-welfare-and-development-office':
       'Kagawaran ng Kapakanan ng Munisipyo and Development Opisina',
     'mswdo-municipal-social-welfare-officer': 'Opisyal ng Kagalingang Panlipunan ng Munisipalidad',
@@ -11027,7 +11027,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Masustansyang meryenda at pagkain sa oras ng day care.',
     'mswdo-office-hours': 'Oras ng Opisina',
-    'mswdo-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mswdo-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Balangkas ng Ordinansa',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -11204,8 +11204,8 @@ const translations = {
     'mswdosvc-educational-assistance': 'Tulong Pang-edukasyon',
     'mswdosvc-emergency-cases-are-given-priority':
       'Ang mga kaso ng emergency ay binibigyan ng prayoridad',
-    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'mswdosvc-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Pag-encode at pagproseso ng PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
       'Pag-encode at pagproseso ng Senior Citizen ID',
@@ -11248,7 +11248,7 @@ const translations = {
       'Mga pangunahing tauhan na humahawak ng mga serbisyo ng kagalingang panlipunan',
     'mswdosvc-legal-assistance-referral': 'Legal tulong referral',
     'mswdosvc-legislative': 'Lehislatura',
-    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood tulong programs',
     'mswdosvc-location': 'Lokasyon',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -11258,8 +11258,8 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical tulong)',
     'mswdosvc-mswdo-head': 'MSWDO Pinuno',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
-      'MSWDO Opisina, Ikalawang Palapag, Munisipyo, Villasis, Pangasinan',
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-santotomas':
+      'MSWDO Opisina, Ikalawang Palapag, Munisipyo, Santo Tomas, Pangasinan',
     'mswdosvc-mswdo-services': 'Mga Serbisyo ng MSWDO',
     'mswdosvc-municipal-hall-2nd-floor': 'Pangmunisipyo Hall, Ikalawang Palapag',
     'mswdosvc-municipal-social-welfare-development-office':
@@ -11268,7 +11268,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Pinuno ng Opisina / Social Welfare Officer',
     'mswdosvc-office-information': 'Impormasyon ng Opisina',
     'mswdosvc-office-personnel': 'Mga Tauhan ng Opisina',
-    'mswdosvc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'mswdosvc-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Balangkas ng Ordinansa',
     'mswdosvc-osca-focal-person': 'OSCA Focal Tao',
@@ -11283,7 +11283,7 @@ const translations = {
     'mswdosvc-processing-information': 'Impormasyon sa Pagproseso',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       'Mga programa at serbisyo para sa kagalingan at proteksyon ng mga kababaihan',
-    'mswdosvc-proof-of-residence-in-villasis': 'Patunay ng paninirahan sa Villasis',
+    'mswdosvc-proof-of-residence-in-santotomas': 'Patunay ng paninirahan sa Santo Tomas',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Pagbibigay ng agarang interbensyon/tulong',
     'mswdosvc-public-safety': 'Kaligtasang Pampubliko',
@@ -11379,21 +11379,21 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'news-education': 'Edukasyon',
-    'news-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'news-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'news-environment': 'Kapaligiran',
-    'news-fetching-news-and-updates-from-villasis':
-      'Kinukuha ang mga balita at update mula sa Villasis.',
+    'news-fetching-news-and-updates-from-santotomas':
+      'Kinukuha ang mga balita at update mula sa Santo Tomas.',
     'news-freedom-of-information': 'Kalayaan sa Impormasyon',
     'news-health': 'Kalusugan',
     'news-home': 'Tahanan',
     'news-infrastructure': 'Imprastraktura',
-    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'news-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'news-loading': 'Naglo-load',
     'news-loading-news': 'Naglo-load ng balita...',
     'news-news': 'Balita',
     'news-news-updates': 'Balita at mga Update',
-    'news-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'news-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Balangkas ng Ordinansa',
     'news-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11406,7 +11406,7 @@ const translations = {
     'news-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'news-social-services': 'Serbisyong Panlipunan',
     'news-stay-informed-about-the-latest-happenings-in':
-      'Manatiling may kaalaman tungkol sa mga pinakabagong pangyayari sa Villasis',
+      'Manatiling may kaalaman tungkol sa mga pinakabagong pangyayari sa Santo Tomas',
     'news-tax-payments': 'Pagbabayad ng Buwis',
     'news-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'news-volunteer-with-us': 'Mag-volunteer sa amin',
@@ -11420,8 +11420,8 @@ const translations = {
     'officials-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'officials-education': 'Edukasyon',
     'officials-elected-officials': 'Mga Halal na Opisyal',
-    'officials-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'officials-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'officials-environment': 'Kapaligiran',
     'officials-executive-branch': 'Ehekutibong Sangay',
     'officials-freedom-of-information': 'Kalayaan sa Impormasyon',
@@ -11439,13 +11439,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Imprastraktura',
-    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'officials-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'officials-meet-the-leaders-serving-the-municipality-of':
-      'Meet the leaders serving the Munisipyo of Villasis',
+      'Meet the leaders serving the Munisipyo of Santo Tomas',
     'officials-municipal-mayor': 'Punong Bayan',
     'officials-municipal-vice-mayor': 'Bise Punong Bayan',
-    'officials-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'officials-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Balangkas ng Ordinansa',
     'officials-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11461,10 +11461,10 @@ const translations = {
     'officials-social-services': 'Serbisyong Panlipunan',
     'officials-tax-payments': 'Pagbabayad ng Buwis',
     'officials-terms-of-use': 'Mga Tuntunin ng Paggamit',
-    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'officials-volunteer-with-us': 'Mag-volunteer sa amin',
-    'offline-emergency-hotlines-villasis-pangasinan':
-      'Mga Emergency Hotline - Villasis, Pangasinan',
+    'offline-emergency-hotlines-santotomas-pangasinan':
+      'Mga Emergency Hotline - Santo Tomas, Pangasinan',
     'offline-fire-bfp': 'Sunog (BFP)',
     'offline-municipal-hall': 'Munisipyo',
     'offline-police-pnp': 'Pulis (PNP)',
@@ -11482,16 +11482,16 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'ord-education': 'Edukasyon',
-    'ord-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'ord-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'ord-environment': 'Kapaligiran',
     'ord-freedom-of-information': 'Kalayaan sa Impormasyon',
     'ord-health': 'Kalusugan',
     'ord-home': 'Tahanan',
     'ord-infrastructure': 'Imprastraktura',
     'ord-legislative': 'Lehislatura',
-    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'ord-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'ord-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Balangkas ng Ordinansa',
     'ord-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11512,10 +11512,10 @@ const translations = {
     'privacy-agriculture': 'Agrikultura',
     'privacy-analytics-cookies': 'Mga Analytics Cookie:',
     'privacy-analytics-data': 'Datos ng Analytics:',
-    'privacy-bettervillasisorg-is-a-general-audience-website':
-      'Ang BetterVillasis.org ay isang website para sa pangkalahatang madla na nagbibigay ng civic na impormasyon. Hindi namin sinasadyang kinokolekta ang personal na impormasyon mula sa mga bata under 18 years ng age nang walang parental pahintulot.',
-    'privacy-bettervillasisorg-we-us-or-our-is-committed-to':
-      'BetterVillasis.org (\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"we,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"us,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" or \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"our\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\") is committed to protecting your privacy and ensuring the security of your personal impormasyon. This Privacy Patakaran explains how we kolektahin, gamitin, ibunyag, and safeguard your impormasyon when you bisitahin our website.',
+    'privacy-bettersantotomasorg-is-a-general-audience-website':
+      'Ang BetterSantoTomas.org ay isang website para sa pangkalahatang madla na nagbibigay ng civic na impormasyon. Hindi namin sinasadyang kinokolekta ang personal na impormasyon mula sa mga bata under 18 years ng age nang walang parental pahintulot.',
+    'privacy-bettersantotomasorg-we-us-or-our-is-committed-to':
+      'BetterSantoTomas.org (\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"we,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"us,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" or \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"our\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\") is committed to protecting your privacy and ensuring the security of your personal impormasyon. This Privacy Patakaran explains how we kolektahin, gamitin, ibunyag, and safeguard your impormasyon when you bisitahin our website.',
     'privacy-blgf-portal': 'BLGF Portal',
     'privacy-browser-type-and-version': 'Uri at bersyon ng browser',
     'privacy-business': 'Negosyo',
@@ -11546,8 +11546,8 @@ const translations = {
     'privacy-education': 'Edukasyon',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Mag-email address (when you makipag-ugnayan us or isumite feedback)',
-    'privacy-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'privacy-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'privacy-environment': 'Kapaligiran',
     'privacy-essential-cookies': 'Mga Mahahalagang Cookie:',
     'privacy-exercising-your-rights': 'Paggamit ng Iyong mga Karapatan',
@@ -11580,7 +11580,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Mga kinakailangan:',
     'privacy-legislative': 'Lehislatura',
     'privacy-legitimate-interest': 'Legitimate Interes:',
-    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'privacy-managing-cookies': 'Pamamahala ng mga Cookie',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Ang mga mahahalagang pagbabago ay maaaring ianunsyo sa aming website',
@@ -11589,7 +11589,7 @@ const translations = {
     'privacy-national-privacy-commission': 'Pambansa Privacy Komisyon',
     'privacy-not': 'hindi',
     'privacy-number-of-visitors-and-page-views': 'Bilang ng mga bisita at page view',
-    'privacy-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'privacy-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ng Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
@@ -11651,7 +11651,7 @@ const translations = {
     'privacy-under-the-data-privacy-act-of-2012-you-have-the':
       'Under ang Data Privacy Act ng 2012, ikaw ay maaari ang following mga karapatan regarding iyong personal na impormasyon:',
     'privacy-volunteer-with-us': 'Mag-volunteer sa amin',
-    'privacy-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'privacy-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'privacy-we-collect-minimal-information-necessary-to':
       'We kolektahin minimal impormasyon necessary to operate this civic platform effectively:',
     'privacy-we-do-not-sell-trade-or-rent-your-personal':
@@ -11733,8 +11733,8 @@ const translations = {
     'propdec-education': 'Edukasyon',
     'propdec-effectivity-of-assessment': 'Effectivity of Pagtatasa',
     'propdec-effectivity-quarter-and-year': 'Quarter at Taon ng Bisa',
-    'propdec-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'propdec-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'propdec-environment': 'Kapaligiran',
     'propdec-estimated-economic-life': 'Tinatayang Buhay Pang-ekonomiya',
     'propdec-for-building-declaration': 'For Gusali Declaration',
@@ -11744,7 +11744,7 @@ const translations = {
     'propdec-freedom-of-information': 'Kalayaan sa Impormasyon',
     'propdec-full-name-of-owner': 'Buong Name of May-ari',
     'propdec-government': 'Pamahalaan',
-    'propdec-ground-floor-municipal-hall-villasis': 'Unang Palapag, Munisipyo, Villasis',
+    'propdec-ground-floor-municipal-hall-santotomas': 'Unang Palapag, Munisipyo, Santo Tomas',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles ari-arian pagtatasa, buwis declaration, and real ari-arian mga rekord.',
     'propdec-health': 'Kalusugan',
@@ -11760,7 +11760,7 @@ const translations = {
     'propdec-land-declaration': 'Deklarasyon ng Lupa',
     'propdec-land-tax-declaration': 'Lupa Deklarasyon ng Buwis',
     'propdec-legislative': 'Lehislatura',
-    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'propdec-list-of-machineries-with-specifications': 'Listahan ng mga Makinarya na may Detalye',
     'propdec-location': 'Lokasyon',
     'propdec-machinery-declaration': 'Deklarasyon ng Makinarya',
@@ -11773,7 +11773,7 @@ const translations = {
     'propdec-occupancy-permit': 'Permit sa Paninirahan',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Opisina',
-    'propdec-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'propdec-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Balangkas ng Ordinansa',
     'propdec-owner-information': 'Impormasyon ng May-ari',
@@ -11802,7 +11802,7 @@ const translations = {
     'propdec-tax-clearance-certificate': 'Tax Clearance Sertipiko',
     'propdec-tax-declaration': 'Deklarasyon ng Buwis',
     'propdec-tax-declaration-form-for-real-property-assessment':
-      'Form ng tax declaration para sa pagtatasa ng tunay na ari-arian sa Villasis, Pangasinan',
+      'Form ng tax declaration para sa pagtatasa ng tunay na ari-arian sa Santo Tomas, Pangasinan',
     'propdec-tax-payments': 'Pagbabayad ng Buwis',
     'propdec-tax-payments-2': 'Buwis at Pagbabayad',
     'propdec-taxableexempt-status': 'Katayuang Buwisable/Exempt',
@@ -11823,16 +11823,16 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'reso-education': 'Edukasyon',
-    'reso-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'reso-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'reso-environment': 'Kapaligiran',
     'reso-freedom-of-information': 'Kalayaan sa Impormasyon',
     'reso-health': 'Kalusugan',
     'reso-home': 'Tahanan',
     'reso-infrastructure': 'Imprastraktura',
     'reso-legislative': 'Lehislatura',
-    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'reso-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'reso-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Balangkas ng Ordinansa',
     'reso-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -11850,16 +11850,16 @@ const translations = {
     'reso-volunteer-with-us': 'Mag-volunteer sa amin',
     'safety-accessibility': 'Aksesibilidad',
     'safety-agriculture': 'Agrikultura',
-    'safety-bfp-villasis': 'BFP Villasis',
-    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-santotomas': 'BFP Santo Tomas',
+    'safety-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Negosyo',
     'safety-certificates': 'Mga Sertipiko',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Mag-ambag ng code sa amin',
-    'safety-dilg-villasis': 'DILG Villasis',
-    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-santotomas': 'DILG Santo Tomas',
+    'safety-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'safety-disaster-assistance': 'Tulong sa Sakuna',
     'safety-disaster-preparedness': 'Paghahanda sa Sakuna',
     'safety-education': 'Edukasyon',
@@ -11867,8 +11867,8 @@ const translations = {
     'safety-emergency-hotlines': 'Mga Emergency Hotline',
     'safety-emergency-response-and-disaster-preparedness':
       'Mga programa ng pagtugon sa emergency at paghahanda sa sakuna.',
-    'safety-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'safety-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'safety-environment': 'Kapaligiran',
     'safety-fee': 'Bayad:',
     'safety-for-emergencies-and-inquiries-contact-these':
@@ -11881,31 +11881,31 @@ const translations = {
     'safety-infrastructure': 'Imprastraktura',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'safety-magro-villasis': 'MAGRO Villasis',
-    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'safety-magro-santotomas': 'MAGRO Santo Tomas',
+    'safety-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'safety-mayors-office': 'Opisina ng Punong Bayan',
     'safety-mayors-office-0917-595-1931': 'Opisina ng Punong Bayan 0917 595 1931',
-    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
-    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'safety-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'safety-medical': 'Medikal',
     'safety-medical-emergency-hotlines': 'Mga Medikal na Emergency Hotline',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-villasis': 'MSWDO Villasis',
-    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-villasis': 'NUVELCO Villasis',
-    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'safety-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
+    'safety-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'safety-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
     'safety-office': 'Opisina:',
-    'safety-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'safety-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Balangkas ng Ordinansa',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-villasis': 'PNP Villasis',
-    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-santotomas': 'PNP Santo Tomas',
+    'safety-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'safety-privacy-policy': 'Patakaran sa Pagkapribado',
     'safety-public-safety': 'Kaligtasang Pampubliko',
     'safety-public-safety-services': 'Pampubliko Safety Mga serbisyo',
@@ -11917,8 +11917,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Mga relief goods at suporta sa ebakwasyon',
     'safety-resolution-framework': 'Balangkas ng Resolusyon',
     'safety-resources': 'Mga Mapagkukunan',
-    'safety-rhu-villasis': 'RHU Villasis',
-    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-santotomas': 'RHU Santo Tomas',
+    'safety-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -11953,8 +11953,8 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'sitemap-education': 'Edukasyon',
     'sitemap-elected-officials': 'Mga Halal na Opisyal',
-    'sitemap-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'sitemap-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'sitemap-engineering-office': 'Opisina ng Inhinyero',
     'sitemap-environment': 'Kapaligiran',
     'sitemap-external-resources': 'Mga Panlabas na Mapagkukunan',
@@ -11971,17 +11971,17 @@ const translations = {
     'sitemap-infrastructure': 'Imprastraktura',
     'sitemap-legislative': 'Lehislatura',
     'sitemap-legislative-documents': 'Mga Dokumentong Lehislatibo',
-    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'sitemap-local-civil-registrar': 'Lokal na Tagapagrehistro Sibil',
     'sitemap-main-navigation': 'Pangunahing Nabigasyon',
     'sitemap-municipal-offices': 'Mga Opisina ng Munisipyo',
-    'sitemap-navigate-all-pages-and-services-of-better-villasis':
-      'Navigate all pages and mga serbisyo of BetterVillasis',
+    'sitemap-navigate-all-pages-and-services-of-better-santotomas':
+      'Navigate all pages and mga serbisyo of BetterSantoTomas',
     'sitemap-navigation': 'Nabigasyon',
     'sitemap-new-business-application': 'Bago Business Aplikasyon',
     'sitemap-news': 'Balita',
-    'sitemap-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
-    'sitemap-official-villasis-website': 'Opisyal Villasis Website',
+    'sitemap-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
+    'sitemap-official-santotomas-website': 'Opisyal Santo Tomas Website',
     'sitemap-online-payment-order': 'Online Pagbabayad Order',
     'sitemap-online-services': 'Mga Online na Serbisyo',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -12063,8 +12063,8 @@ const translations = {
     'slaughter-duration': 'Tagal',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'slaughter-education': 'Edukasyon',
-    'slaughter-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'slaughter-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'slaughter-environment': 'Kapaligiran',
     'slaughter-facility-maintenance': 'Pagpapanatili ng Pasilidad',
     'slaughter-fee': 'Bayad',
@@ -12087,7 +12087,7 @@ const translations = {
     'slaughter-large': 'Malaki',
     'slaughter-large-cattle-registration-certificate': 'Malaki Cattle Registration Sertipiko',
     'slaughter-legislative': 'Lehislatura',
-    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'slaughter-location': 'Lokasyon',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspeksyon Sertipiko is kinakailangan for meat transport',
@@ -12098,7 +12098,7 @@ const translations = {
     'slaughter-office-head': 'Pinuno ng Opisina',
     'slaughter-office-information': 'Impormasyon ng Opisina',
     'slaughter-office-personnel': 'Mga Tauhan ng Opisina',
-    'slaughter-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'slaughter-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Pamamahala ng Operasyon',
     'slaughter-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12125,7 +12125,7 @@ const translations = {
     'slaughter-see-fee-schedule': 'See bayad schedule',
     'slaughter-seedo-head': 'SEEDO Pinuno',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Katayan',
-    'slaughter-seedo-slaughterhouse-villasis-pangasinan': 'SEEDO Katayan, Villasis, Pangasinan',
+    'slaughter-seedo-slaughterhouse-santotomas-pangasinan': 'SEEDO Katayan, Santo Tomas, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a serbisyo to tingnan the detailed iproseso, mga kinakailangan, and mga bayad',
     'slaughter-services': 'Mga Serbisyo',
@@ -12175,17 +12175,17 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'social-education': 'Edukasyon',
-    'social-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'social-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'social-environment': 'Kapaligiran',
     'social-fee': 'Bayad:',
     'social-freedom-of-information': 'Kalayaan sa Impormasyon',
     'social-health': 'Kalusugan',
     'social-home': 'Tahanan',
     'social-infrastructure': 'Imprastraktura',
-    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'social-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'social-mswdo-services': 'Mga Serbisyo ng MSWDO',
-    'social-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'social-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Balangkas ng Ordinansa',
     'social-privacy-policy': 'Patakaran sa Pagkapribado',
@@ -12242,8 +12242,8 @@ const translations = {
     'stats-economic-sectors': 'Mga Sektor ng Ekonomiya',
     'stats-economy': 'Ekonomiya',
     'stats-education': 'Edukasyon',
-    'stats-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'stats-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'stats-environment': 'Kapaligiran',
     'stats-finance': 'Pananalapi',
     'stats-financial-standing-for-fiscal-year-2023':
@@ -12268,11 +12268,11 @@ const translations = {
     'stats-key-economic-data-and-business-statistics': 'Key economic datos and business statistics',
     'stats-key-indicators-trend-20162024': 'Trend ng mga Pangunahing Tagapagpahiwatig (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'stats-local-4055': 'Lokal 40.55%',
     'stats-municipal-data': 'Datos ng Munisipyo',
     'stats-municipal-income': 'Kita ng Munisipalidad',
-    'stats-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'stats-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'stats-ordinance-framework': 'Balangkas ng Ordinansa',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Pangkalahatang-ideya',
@@ -12302,7 +12302,7 @@ const translations = {
     'stats-sitemap': 'Mapa ng Site',
     'stats-skip-to-main-content': 'Lumaktaw sa pangunahing nilalaman',
     'stats-social-services': 'Serbisyong Panlipunan',
-    'stats-villasis-competitive-index': 'Competitive Index ng Villasis',
+    'stats-santotomas-competitive-index': 'Competitive Index ng Santo Tomas',
     'stats-tax-payments': 'Pagbabayad ng Buwis',
     'stats-terms-of-use': 'Mga Tuntunin ng Paggamit',
     'stats-trade-amp-commerce': 'Kalakalan at Komersyo',
@@ -12322,8 +12322,8 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'svc-education': 'Edukasyon',
-    'svc-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'svc-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'svc-environment': 'Kapaligiran',
     'svc-freedom-of-information': 'Kalayaan sa Impormasyon',
     'svc-getting-married': 'Pagpapakasal',
@@ -12332,9 +12332,9 @@ const translations = {
     'svc-health': 'Kalusugan',
     'svc-home': 'Tahanan',
     'svc-infrastructure': 'Imprastraktura',
-    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'svc-need-financial-help': 'Kailangan Financial Tulong',
-    'svc-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'svc-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Balangkas ng Ordinansa',
     'svc-person-with-disability': 'Taong may Kapansanan',
@@ -12362,21 +12362,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'tax-education': 'Edukasyon',
-    'tax-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'tax-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'tax-environment': 'Kapaligiran',
     'tax-freedom-of-information': 'Kalayaan sa Impormasyon',
     'tax-health': 'Kalusugan',
     'tax-home': 'Tahanan',
     'tax-infrastructure': 'Imprastraktura',
-    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'tax-municipal-accounting-office': 'Opisina ng Accounting ng Munisipalidad',
     'tax-municipal-assessors-office': 'Opisina ng Tagapagtasa ng Munisipalidad',
     'tax-municipal-budget-office': 'Opisina ng Badyet ng Munisipalidad',
     'tax-municipal-treasurers-office': 'Opisina ng Ingat-yaman ng Munisipalidad',
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation mga kahilingan, barangay budget suriin, and SEF budget preparation',
-    'tax-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'tax-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'tax-online-payment-order': 'Online Pagbabayad Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12418,7 +12418,7 @@ const translations = {
     'terms-all-information-on-this-website-is-provided-as-is':
       'Ang lahat ng impormasyon sa website na ito ay ibinibigay \\\\\\"AS IS\\\\\\" nang walang warranty ng anumang uri, maging hayag o ipinahiwatig. Kabilang dito ngunit hindi limitado sa:',
     'terms-although-volunteers-aim-to-keep-the-website':
-      'Bagaman naglalayong panatilihing accessible sa functional ang website ng mga boluntaryo, Hindi magagarantiya ng BetterVillasis.org na ang website ay magiging:',
+      'Bagaman naglalayong panatilihing accessible sa functional ang website ng mga boluntaryo, Hindi magagarantiya ng BetterSantoTomas.org na ang website ay magiging:',
     'terms-any-bugs-viruses-or-other-harmful-components':
       'Any bugs, viruses, or iba pang harmful components transmitted through the site',
     'terms-any-errors-omissions-or-outdated-information':
@@ -12428,16 +12428,16 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasyon',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na channel ng pamahalaan. Residents sa stakeholders ay encouraged sa conduct kanilang own independent research sa beripikasyon ng lahat ng impormasyon found here sa sa consult opisyal na LGU Villasis mga opisina sa government mga ahensya kapag making important decisions.',
+      'Bilang isang inisyatibang pinapatakbo ng mga boluntaryo, ang website na ito ay hindi pumapalit sa mga opisyal na channel ng pamahalaan. Residents sa stakeholders ay encouraged sa conduct kanilang own independent research sa beripikasyon ng lahat ng impormasyon found here sa sa consult opisyal na LGU Santo Tomas mga opisina sa government mga ahensya kapag making important decisions.',
     'terms-as-is-disclaimer':
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magagamit or naa-access at all times',
-    'terms-bettervillasisorg-is-a-civic-platform-dedicated-to':
-      'Ang BetterVillasis.org ay isang civic platform na nakatuon sa pagbibigay-kapangyarihan sa mga tao ng Villasis sa pamamagitan ng pagbibigay ng transparent na access sa ang mga serbisyo, mga programa, sa pampublikong funds ng LGU Villasis.',
-    'terms-bettervillasisorg-provides-public-domain':
-      'Ang BetterVillasis.org ay nagbibigay ng impormasyon sa pampublikong domain upang suportahan ang civic engagement, transparency, sa maaari kaalamang pakikilahok sa lokal na governance.',
-    'terms-bettervillasisorg-values-accuracy-public-safety-and':
-      'Pinahahalagahan ng BetterVillasis.org ang katumpakan, kaligtasan ng publiko, sa paggalang sa mga karapatan. Sa kabila ng mga pagsisikap na maaari mabuting layunin, ang ilang nilalaman ay maaaringcome outdated, incomplete, o raise legitimate mga alalahanin.',
+    'terms-bettersantotomasorg-is-a-civic-platform-dedicated-to':
+      'Ang BetterSantoTomas.org ay isang civic platform na nakatuon sa pagbibigay-kapangyarihan sa mga tao ng Santo Tomas sa pamamagitan ng pagbibigay ng transparent na access sa ang mga serbisyo, mga programa, sa pampublikong funds ng LGU Santo Tomas.',
+    'terms-bettersantotomasorg-provides-public-domain':
+      'Ang BetterSantoTomas.org ay nagbibigay ng impormasyon sa pampublikong domain upang suportahan ang civic engagement, transparency, sa maaari kaalamang pakikilahok sa lokal na governance.',
+    'terms-bettersantotomasorg-values-accuracy-public-safety-and':
+      'Pinahahalagahan ng BetterSantoTomas.org ang katumpakan, kaligtasan ng publiko, sa paggalang sa mga karapatan. Sa kabila ng mga pagsisikap na maaari mabuting layunin, ang ilang nilalaman ay maaaringcome outdated, incomplete, o raise legitimate mga alalahanin.',
     'terms-blgf-portal': 'BLGF Portal',
     'terms-business': 'Negosyo',
     'terms-by-accessing-and-using-this-website-you':
@@ -12474,8 +12474,8 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by pampubliko interes and civic responsibility.',
     'terms-education': 'Edukasyon',
-    'terms-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'terms-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'terms-environment': 'Kapaligiran',
     'terms-errorfree-or-uninterrupted': 'Walang error o walang pagkaantala',
     'terms-external-references': 'Mga Panlabas na Sanggunian',
@@ -12493,7 +12493,7 @@ const translations = {
       'Ganap na tugma sa lahat ng device, browser, o assistive technology',
     'terms-governing-law': 'Namamahalang Batas',
     'terms-government': 'Pamahalaan',
-    'terms-guidelines-for-using-bettervillasisorg': 'Mga alituntunin for using BetterVillasis.org',
+    'terms-guidelines-for-using-bettersantotomasorg': 'Mga alituntunin for using BetterSantoTomas.org',
     'terms-health': 'Kalusugan',
     'terms-home': 'Tahanan',
     'terms-if-any-provision-of-these-terms-is-found-to-be':
@@ -12515,13 +12515,13 @@ const translations = {
     'terms-legislative': 'Lehislatura',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in mabuti faith by volunteers.',
-    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'terms-limitation-of-liability': 'Limitasyon ng Pananagutan',
     'terms-modifications': 'Mga Pagbabago',
     'terms-no-professional-advice': 'Walang Propesyonal na Payo',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual ari-arian rights',
-    'terms-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'terms-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Balangkas ng Ordinansa',
     'terms-our-response-process': 'Our Response Iproseso',
@@ -12531,7 +12531,7 @@ const translations = {
     'terms-public-domain-content-and-volunteer-operation':
       'Pampubliko Domain Content and Volunteer Operation',
     'terms-public-domain-content-may-be-freely-used-copied':
-      'Pampubliko domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterVillasis.org and LGU Villasis is encouraged as a civic courtesy.',
+      'Pampubliko domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterSantoTomas.org and LGU Santo Tomas is encouraged as a civic courtesy.',
     'terms-public-safety': 'Kaligtasang Pampubliko',
     'terms-quick-links': 'Mga Mabilisang Link',
     'terms-resolution-framework': 'Balangkas ng Resolusyon',
@@ -12589,12 +12589,12 @@ const translations = {
     'terms-verify-information-directly-from-original-and':
       'Verify impormasyon directly mula sa original sa opisyal na sources',
     'terms-volunteer-with-us': 'Mag-volunteer sa amin',
-    'terms-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'terms-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'terms-warranties-of-merchantability': 'Mga garantiya ng kakayahang ibenta',
     'terms-website-availability': 'Pagkakaroon ng Website',
     'terms-when-reaching-out-kindly-include': 'When reaching out, kindly isama:',
     'terms-while-volunteers-make-every-effort-to-secure':
-      'Bagaman ang mga boluntaryo ay nagsusumikap na pangalagaan ang BetterVillasis.org mula sa mga online na banta at panatilihing tumpak ang impormasyon, walang sistema ang maaaring garantiyahan na perpektong ligtas, walang error, o ganap na napapanahon sa lahat ng oras.',
+      'Bagaman ang mga boluntaryo ay nagsusumikap na pangalagaan ang BetterSantoTomas.org mula sa mga online na banta at panatilihing tumpak ang impormasyon, walang sistema ang maaaring garantiyahan na perpektong ligtas, walang error, o ganap na napapanahon sa lahat ng oras.',
     'terms-you-are-strongly-encouraged-to': 'Lubos kang hinihikayat na:',
     'terms-your-contact-information-for-followup': 'Your makipag-ugnayan impormasyon for follow-up',
     'terms-your-use-of-or-reliance-on-this-website-or-its':
@@ -12649,8 +12649,8 @@ const translations = {
     'treas-discount': 'Diskwento:',
     'treas-discountpenalty': 'Diskwento/Multa',
     'treas-education': 'Edukasyon',
-    'treas-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'treas-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'treas-environment': 'Kapaligiran',
     'treas-fee': 'Bayad:',
     'treas-fee-collection': 'Koleksyon ng Bayad',
@@ -12659,8 +12659,8 @@ const translations = {
     'treas-free': 'Libre',
     'treas-freedom-of-information': 'Kalayaan sa Impormasyon',
     'treas-government': 'Pamahalaan',
-    'treas-ground-floor-municipal-hall-villasis-pangasinan':
-      'Unang Palapag, Munisipyo, Villasis, Pangasinan',
+    'treas-ground-floor-municipal-hall-santotomas-pangasinan':
+      'Unang Palapag, Munisipyo, Santo Tomas, Pangasinan',
     'treas-health': 'Kalusugan',
     'treas-home': 'Tahanan',
     'treas-hours': 'Oras',
@@ -12680,7 +12680,7 @@ const translations = {
     'treas-keep-all-official-receipts-for-records': 'Itago all opisyal mga resibo for mga rekord',
     'treas-late-payment': 'Huling Pagbabayad',
     'treas-legislative': 'Lehislatura',
-    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'treas-location': 'Lokasyon',
     'treas-march-31': 'Marso 31',
     'treas-maximum-72-36-months': 'Pinakamataas na 72% (36 buwan)',
@@ -12691,7 +12691,7 @@ const translations = {
     'treas-no-discountpenalty': 'Walang diskwento/multa',
     'treas-office': 'Opisina',
     'treas-office-information': 'Impormasyon ng Opisina',
-    'treas-official-lgu-villasis-portal': 'Opisyal na Portal ng LGU Villasis',
+    'treas-official-lgu-santotomas-portal': 'Opisyal na Portal ng LGU Santo Tomas',
     'treas-official-receipt': 'Opisyal na Resibo',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Balangkas ng Ordinansa',
@@ -12731,7 +12731,7 @@ const translations = {
     'treas-tax-assessment-inquiry': 'Buwis Pagtatasa Pagtatanong',
     'treas-tax-clearance': 'Tax Clearance',
     'treas-tax-collection-fee-payments-and-financial':
-      'Tax koleksyon, fee mga pagbabayad, sa financial mga serbisyo para sa Villasis mga residente',
+      'Tax koleksyon, fee mga pagbabayad, sa financial mga serbisyo para sa Santo Tomas mga residente',
     'treas-tax-declaration-assessment': 'Deklarasyon ng Buwis / Pagtatasa',
     'treas-tax-payments': 'Pagbabayad ng Buwis',
     'treas-tax-payments-2': 'Buwis at Pagbabayad',
@@ -12774,8 +12774,8 @@ const translations = {
     'tricycle-contact': 'Makipag-ugnayan',
     'tricycle-contribute-code-with-us': 'Mag-ambag ng code sa amin',
     'tricycle-education': 'Edukasyon',
-    'tricycle-empowering-the-people-of-villasis-with-transparent':
-      'Pagbibigay-kapangyarihan sa mga mamamayan ng Villasis na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Villasis.',
+    'tricycle-empowering-the-people-of-santotomas-with-transparent':
+      'Pagbibigay-kapangyarihan sa mga mamamayan ng Santo Tomas na may transparent na access sa mga serbisyo, programa, at pampublikong pondo ng LGU Santo Tomas.',
     'tricycle-encoding-of-application': 'Encoding of Aplikasyon',
     'tricycle-environment': 'Kapaligiran',
     'tricycle-franchise-steps': 'Mga Hakbang sa Prangkisa',
@@ -12795,7 +12795,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspeksyon of Tricycle Yunit',
     'tricycle-legislative': 'Lehislatura',
     'tricycle-mayors-approval': "Mayor's Pag-apruba",
-    'tricycle-municipal-hall-villasis-pangasinan': 'Munisipyo, Villasis, Pangasinan',
+    'tricycle-municipal-hall-santotomas-pangasinan': 'Munisipyo, Santo Tomas, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Punong Bayan approves the aplikasyon form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -12883,60 +12883,60 @@ const translations = {
     'tax-property': 'Buwis sa Ari-arian',
     'tax-property-desc': 'Taunang buwis sa lupa at mga pagpapabuti',
 
-    // Villasis Quiz
-    'accessibility-villasis-quiz': 'Villasis Quiz',
-    'acct-villasis-quiz': 'Villasis Quiz',
-    'agri-villasis-quiz': 'Villasis Quiz',
-    'assessor-villasis-quiz': 'Villasis Quiz',
-    'birth-villasis-quiz': 'Villasis Quiz',
-    'biz-villasis-quiz': 'Villasis Quiz',
-    'bpls-villasis-quiz': 'Villasis Quiz',
-    'budget-villasis-quiz': 'Villasis Quiz',
-    'cert-villasis-quiz': 'Villasis Quiz',
-    'civil-villasis-quiz': 'Villasis Quiz',
-    'contact-villasis-quiz': 'Villasis Quiz',
-    'death-villasis-quiz': 'Villasis Quiz',
-    'edu-villasis-quiz': 'Villasis Quiz',
-    'eng-villasis-quiz': 'Villasis Quiz',
-    'env-villasis-quiz': 'Villasis Quiz',
-    'err403-villasis-quiz': 'Villasis Quiz',
-    'err404-villasis-quiz': 'Villasis Quiz',
-    'err500-villasis-quiz': 'Villasis Quiz',
-    'faq-villasis-quiz': 'Villasis Quiz',
-    'gensvc-villasis-quiz': 'Villasis Quiz',
-    'gov-villasis-quiz': 'Villasis Quiz',
-    'health-villasis-quiz': 'Villasis Quiz',
-    'home-villasis-quiz': 'Villasis Quiz',
-    'hr-villasis-quiz': 'Villasis Quiz',
-    'infra-villasis-quiz': 'Villasis Quiz',
-    'legis-villasis-quiz': 'Villasis Quiz',
-    'magri-villasis-quiz': 'Villasis Quiz',
-    'market-villasis-quiz': 'Villasis Quiz',
-    'marriage-villasis-quiz': 'Villasis Quiz',
-    'mbudget-villasis-quiz': 'Villasis Quiz',
-    'mcivil-villasis-quiz': 'Villasis Quiz',
-    'mgensvc-villasis-quiz': 'Villasis Quiz',
-    'mswdo-villasis-quiz': 'Villasis Quiz',
-    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
-    'news-villasis-quiz': 'Villasis Quiz',
-    'officials-villasis-quiz': 'Villasis Quiz',
-    'ord-villasis-quiz': 'Villasis Quiz',
-    'plan-villasis-quiz': 'Villasis Quiz',
-    'privacy-villasis-quiz': 'Villasis Quiz',
-    'propdec-villasis-quiz': 'Villasis Quiz',
-    'reso-villasis-quiz': 'Villasis Quiz',
-    'safety-villasis-quiz': 'Villasis Quiz',
-    'sitemap-villasis-quiz': 'Villasis Quiz',
-    'slaughter-villasis-quiz': 'Villasis Quiz',
-    'social-villasis-quiz': 'Villasis Quiz',
-    'stats-villasis-quiz': 'Villasis Quiz',
-    'svc-villasis-quiz': 'Villasis Quiz',
-    'tax-villasis-quiz': 'Villasis Quiz',
-    'terms-villasis-quiz': 'Villasis Quiz',
-    'treas-villasis-quiz': 'Villasis Quiz',
-    'tricycle-villasis-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-villasis-pangasinan':
-      'Gaano mo kakilala ang Villasis, Pangasinan?',
+    // Santo Tomas Quiz
+    'accessibility-santotomas-quiz': 'Santo Tomas Quiz',
+    'acct-santotomas-quiz': 'Santo Tomas Quiz',
+    'agri-santotomas-quiz': 'Santo Tomas Quiz',
+    'assessor-santotomas-quiz': 'Santo Tomas Quiz',
+    'birth-santotomas-quiz': 'Santo Tomas Quiz',
+    'biz-santotomas-quiz': 'Santo Tomas Quiz',
+    'bpls-santotomas-quiz': 'Santo Tomas Quiz',
+    'budget-santotomas-quiz': 'Santo Tomas Quiz',
+    'cert-santotomas-quiz': 'Santo Tomas Quiz',
+    'civil-santotomas-quiz': 'Santo Tomas Quiz',
+    'contact-santotomas-quiz': 'Santo Tomas Quiz',
+    'death-santotomas-quiz': 'Santo Tomas Quiz',
+    'edu-santotomas-quiz': 'Santo Tomas Quiz',
+    'eng-santotomas-quiz': 'Santo Tomas Quiz',
+    'env-santotomas-quiz': 'Santo Tomas Quiz',
+    'err403-santotomas-quiz': 'Santo Tomas Quiz',
+    'err404-santotomas-quiz': 'Santo Tomas Quiz',
+    'err500-santotomas-quiz': 'Santo Tomas Quiz',
+    'faq-santotomas-quiz': 'Santo Tomas Quiz',
+    'gensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'gov-santotomas-quiz': 'Santo Tomas Quiz',
+    'health-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-santotomas-quiz': 'Santo Tomas Quiz',
+    'hr-santotomas-quiz': 'Santo Tomas Quiz',
+    'infra-santotomas-quiz': 'Santo Tomas Quiz',
+    'legis-santotomas-quiz': 'Santo Tomas Quiz',
+    'magri-santotomas-quiz': 'Santo Tomas Quiz',
+    'market-santotomas-quiz': 'Santo Tomas Quiz',
+    'marriage-santotomas-quiz': 'Santo Tomas Quiz',
+    'mbudget-santotomas-quiz': 'Santo Tomas Quiz',
+    'mcivil-santotomas-quiz': 'Santo Tomas Quiz',
+    'mgensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'news-santotomas-quiz': 'Santo Tomas Quiz',
+    'officials-santotomas-quiz': 'Santo Tomas Quiz',
+    'ord-santotomas-quiz': 'Santo Tomas Quiz',
+    'plan-santotomas-quiz': 'Santo Tomas Quiz',
+    'privacy-santotomas-quiz': 'Santo Tomas Quiz',
+    'propdec-santotomas-quiz': 'Santo Tomas Quiz',
+    'reso-santotomas-quiz': 'Santo Tomas Quiz',
+    'safety-santotomas-quiz': 'Santo Tomas Quiz',
+    'sitemap-santotomas-quiz': 'Santo Tomas Quiz',
+    'slaughter-santotomas-quiz': 'Santo Tomas Quiz',
+    'social-santotomas-quiz': 'Santo Tomas Quiz',
+    'stats-santotomas-quiz': 'Santo Tomas Quiz',
+    'svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'tax-santotomas-quiz': 'Santo Tomas Quiz',
+    'terms-santotomas-quiz': 'Santo Tomas Quiz',
+    'treas-santotomas-quiz': 'Santo Tomas Quiz',
+    'tricycle-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-how-well-do-you-know-santotomas-pangasinan':
+      'Gaano mo kakilala ang Santo Tomas, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       'Suriin ang iyong kaalaman sa pamana, pagkakakilanlan sa kultura, at kahalagahang heograpiko ng munisipalidad sa pamamagitan ng isang interactive na pagtatasa ng kaalaman na idinisenyo upang ipakita ang isa sa mga pinakatanyag na lokalidad ng Pangasinan.',
     'home-take-the-quiz': 'Subukin ang Quiz',
@@ -12958,7 +12958,7 @@ const translations = {
     'nav-terms': 'Dagiti Kondision',
     'nav-accessibility': 'Aksesibilidad',
     'stats-title': 'Estadistika ti Munisipalidad',
-    'stats-subtitle': 'Datos ken estadistika maipapan iti Villasis, Pangasinan',
+    'stats-subtitle': 'Datos ken estadistika maipapan iti Santo Tomas, Pangasinan',
     'stats-demographics': 'Pakabuklan ti Demograpiya',
     'stats-economic': 'Dagiti Pagilasinan ti Ekonomiya',
     'stats-barangay': 'Populasion Sigun iti Barangay',
@@ -12980,7 +12980,7 @@ const translations = {
     'breadcrumb-sitemap': 'Mapa ti Site',
     'breadcrumb-privacy': 'Pagannurotan ti Pagkapribado',
     'breadcrumb-terms': 'Dagiti Kondision ti Panagusar',
-    'hero-welcome': 'Naragsak a Panagsangbay iti Villasis. Ti Puso ken Ruangan ti Pangasinan.',
+    'hero-welcome': 'Naragsak a Panagsangbay iti Santo Tomas. Ti Puso ken Ruangan ti Pangasinan.',
     'hero-subtitle':
       'Ayan ti panagsabat ti nabaknang a tawid, ipagpannakkel a taraon, ken moderno a panagrang-ay iti nagsasabtan ti Amianan.',
     'hero-explore-town': 'Sukisoken ti Ilitayo',
@@ -12990,7 +12990,7 @@ const translations = {
     'hero-search-placeholder': 'Agsapul ti serbisio...',
     'hero-find-service': 'Agsapul ti Serbisio',
     'appointment-cta-heading':
-      'Panagpasayaat ti Serbisio ti Appointment ti Opisina ti Alkalde ti LGU Villasis',
+      'Panagpasayaat ti Serbisio ti Appointment ti Opisina ti Alkalde ti LGU Santo Tomas',
     'appointment-cta-subtitle': 'Awan pila. Awan agpapasubli. Nasayaat nga appointment laeng.',
     'appointment-schedule-btn': 'Ag-iskedyul ti Appointment',
     'appointment-create-btn': 'Agaramid ti Account',
@@ -13031,16 +13031,16 @@ const translations = {
     'contact-municipal-hall': 'Munisipio',
     'contact-location': 'Lokasion',
     'contact-directions': 'Alaen ti Direksion',
-    'footer-title': 'BetterVillasis',
+    'footer-title': 'BetterSantoTomas',
     'footer-desc':
-      'Maysa a portal ti impormasion a mangipangpangruna ti serbisio para iti Munisipalidad ti Villasis, Pangasinan.',
+      'Maysa a portal ti impormasion a mangipangpangruna ti serbisio para iti Munisipalidad ti Santo Tomas, Pangasinan.',
     'footer-quick-links': 'Dagiti Napartak a Silpo',
     'footer-all-services': 'Amin a Serbisio',
     'footer-officials': 'Dagiti Opisial',
     'footer-contact-us': 'Kontaken Dakami',
     'footer-faq': 'Masansan a Maisaludsod',
     'footer-contact': 'Kontak',
-    'footer-copyright': 'BetterVillasis. Amin a karbengan ket naireserbado.',
+    'footer-copyright': 'BetterSantoTomas. Amin a karbengan ket naireserbado.',
     'accessibility-statement': 'Pahayag ti Aksesibilidad',
     'footer-privacy': 'Pagannurotan ti Pagkapribado',
     'footer-terms': 'Dagiti Kondision ti Panagusar',
@@ -13048,7 +13048,7 @@ const translations = {
     'footer-volunteer': 'Ag-volunteer kadakami',
     'footer-contribute': 'Ag-ambag ti code kadakami',
     'services-title': 'Direktorio ti Serbisio ti Munisipalidad',
-    'services-subtitle': 'Kitaen amin a serbisio nga i-alok ti Munisipalidad ti Villasis',
+    'services-subtitle': 'Kitaen amin a serbisio nga i-alok ti Munisipalidad ti Santo Tomas',
     'search-placeholder': 'Agsapul ti serbisio...',
     'search-no-results': 'Awan ti nasarakan a serbisio',
     'search-try-different': 'Padasem ti sabali a keyword wenno kitaem dagiti kategorya iti baba',
@@ -13127,7 +13127,7 @@ const translations = {
     'cert-page-badge': 'Dagiti Sertipiko',
     'cert-birth': 'Sertipiko ti Pannakayanak',
     'cert-birth-desc':
-      'Mangala ti certified copy ti sertipiko ti pannakayanak a nakarehistro idiay Villasis',
+      'Mangala ti certified copy ti sertipiko ti pannakayanak a nakarehistro idiay Santo Tomas',
     'cert-marriage': 'Sertipiko ti Kasar',
     'cert-marriage-desc': 'Agrehistro wenno agkiddaw ti certified true copy ti sertipiko ti kasar',
     'cert-death': 'Sertipiko ti Ipapatay',
@@ -13175,12 +13175,12 @@ const translations = {
     'health-stat-hospitals': 'Dagiti Kangrunaan nga Ospital',
     'health-stat-bhs': 'Dagiti Barangay Health Station',
     'health-stat-mho': 'Opisina ti Salun-at ti Munisipalidad',
-    'health-section-hospitals': 'Dagiti Ospital idiay Villasis',
+    'health-section-hospitals': 'Dagiti Ospital idiay Santo Tomas',
     'health-section-mho': 'Opisina ti Salun-at ti Munisipalidad',
     'health-section-bhs': 'Dagiti Barangay Health Station',
     'health-bhs-subtitle':
-      '22 a Barangay Health Stations/Centers a mangserserbisio iti amin a barangay ti Villasis',
-    'health-mho-title': 'Opisina ti Salun-at ti Munisipalidad ti Villasis',
+      '22 a Barangay Health Stations/Centers a mangserserbisio iti amin a barangay ti Santo Tomas',
+    'health-mho-title': 'Opisina ti Salun-at ti Munisipalidad ti Santo Tomas',
     'health-mho-desc':
       'Ti Municipal Health Office ket mangted ti kangrunaan a serbisio ti salun-at a mairaman ti lying-in facility ken serbisio ti laboratorio. Daytoy ti kangrunaan a public health center ti munisipalidad.',
     'health-service-lying-in': 'Lying-in Facility',
@@ -13202,7 +13202,7 @@ const translations = {
     'agri-office-mao-desc':
       'Panagrehistro iti RSBSA, sertipikasion, programa ti irik/mais, livestock, serbisio ti panagkalap',
     'ord-page-title': 'Balangkas ti Ordinansa',
-    'ord-page-desc': 'Dagiti ordinansa a naipasa ti Sangguniang Bayan ng Villasis',
+    'ord-page-desc': 'Dagiti ordinansa a naipasa ti Sangguniang Bayan ng Santo Tomas',
     'ord-page-badge': 'Lehislatura',
     'ord-what-is': 'Ania ti Ordinansa?',
     'ord-what-is-p1':
@@ -13218,13 +13218,13 @@ const translations = {
     'ord-cat-zoning': 'Zoning ken Panagusar ti Daga',
     'ord-2025-title': 'Dagiti Ordinansa ti Munisipalidad (2023 – 2026)',
     'ord-2025-subtitle':
-      'Dagiti opisial nga ordinansa a naipasa ti Sangguniang Bayan ti Villasis (2023 – 2026)',
+      'Dagiti opisial nga ordinansa a naipasa ti Sangguniang Bayan ti Santo Tomas (2023 – 2026)',
     'ord-table-number': 'Numero ti Ordinansa',
     'ord-table-title': 'Titulo',
     'ord-table-date': 'Petsa ti Sesion',
     'ord-view-all': 'Kitaen Amin nga Ordinansa iti SB Website',
     'reso-page-title': 'Balangkas ti Resolusion',
-    'reso-page-desc': 'Dagiti resolusion a naipasa ti Sangguniang Bayan ng Villasis',
+    'reso-page-desc': 'Dagiti resolusion a naipasa ti Sangguniang Bayan ng Santo Tomas',
     'reso-page-badge': 'Lehislatura',
     'reso-what-is': 'Ania ti Resolusion?',
     'reso-what-is-p1':
@@ -13240,16 +13240,16 @@ const translations = {
     'reso-type-appropriation': 'Apropriyasion',
     'reso-2026-title': 'Dagiti Resolusion ti 2026',
     'reso-2026-subtitle':
-      'Dagiti opisial a resolusion a naipasa ti Sangguniang Bayan ng Villasis iti 2026',
+      'Dagiti opisial a resolusion a naipasa ti Sangguniang Bayan ng Santo Tomas iti 2026',
     'reso-2025-title': 'Dagiti Resolusion ti 2025',
     'reso-2025-subtitle':
-      'Dagiti opisial a resolusion a naipasa ti Sangguniang Bayan ng Villasis iti 2025',
+      'Dagiti opisial a resolusion a naipasa ti Sangguniang Bayan ng Santo Tomas iti 2025',
     'reso-table-number': 'Numero ti Resolusion',
     'reso-table-title': 'Titulo',
     'reso-table-date': 'Petsa ti Sesion',
     'reso-view-all': 'Kitaen Amin a Resolusion iti SB Website',
     'biz-page-title': 'Serbisio ti Negosio',
-    'biz-page-desc': 'Dagiti permit, lisensya, ken suporta para kadagiti negosio idiay Villasis',
+    'biz-page-desc': 'Dagiti permit, lisensya, ken suporta para kadagiti negosio idiay Santo Tomas',
     'biz-page-badge': 'Negosio',
     'biz-permit-new': 'Permit ti Negosio (Baro)',
     'biz-permit-new-desc': "Agaplikar ti baro a mayor's permit para iti negosio",
@@ -13338,13 +13338,13 @@ const translations = {
     'env-tree-desc': 'Permit para iti panagputol ken panagikkat ti kayo',
     'section-responsible-offices': 'Dagiti Responsable nga Opisina',
     'gov-title': 'Estruktura ken Opisial ti Gobierno',
-    'gov-subtitle': 'Ammoen dagiti lider ken opisina a mangserserbisio iti Villasis',
+    'gov-subtitle': 'Ammoen dagiti lider ken opisina a mangserserbisio iti Santo Tomas',
     'gov-executive': 'Ehekutibo a Sanga',
     'gov-sb-members': 'Dagiti Kameng ti Sangguniang Bayan',
-    'gov-sb-subtitle': 'Dagiti Konsehal a mangserserbisio kadagiti umili ti Villasis',
+    'gov-sb-subtitle': 'Dagiti Konsehal a mangserserbisio kadagiti umili ti Santo Tomas',
     'gov-departments': 'Dagiti Ulo ti Departamento ken Kangrunaan nga Opisina',
     'gov-dept-subtitle': 'Dagiti opisina ti munisipalidad a mangted ti serbisio kadagiti umili',
-    'gov-barangays': 'Dagiti Barangay ti Villasis',
+    'gov-barangays': 'Dagiti Barangay ti Santo Tomas',
     'gov-barangays-count': '22 a Barangay a mangserserbisio iti komunidad tayo',
     'gov-organizational-chart': 'Tsart ti Organisasion',
     'gov-term': 'Termino',
@@ -13435,7 +13435,7 @@ const translations = {
     'legislative-approved': 'Naaprubaran',
     'legislative-enacted': 'Naisabatas',
     'news-title': 'Damag ken Anunsiasion',
-    'news-subtitle': 'Kabarbaro a damag manipud iti Munisipalidad ti Villasis',
+    'news-subtitle': 'Kabarbaro a damag manipud iti Munisipalidad ti Santo Tomas',
     'news-latest': 'Kabarbaro a Damag',
     'news-announcements': 'Dagiti Anunsiasion',
     'news-events': 'Dagiti Pasamak',
@@ -13534,10 +13534,10 @@ const translations = {
       'Amin a functionality ket magun-od babaen laeng ti keyboard.',
     'a11y-all-images-have-descriptive-alt-text':
       'Amin a ladawan ket addaan ti deskripsion nga alt text.',
-    'a11y-better-villasis-is-committed-to-ensuring-digital':
-      'Ti BetterVillasis ay nakatuon iti pagtiyak ti digital na accessibility para iti dagiti taong maaari kapansanan. Patuloy naming pinapabuti ti karanasan ti gumagamit para iti lahat iti inilalapat ti dagiti kaugnay na pamantayan ti accessibility.',
-    'a11y-better-villasis-is-committed-to-ensuring-that-our':
-      'Ti BetterVillasis ay nakatuon iti pagtiyak na ti aming dagiti digital na serbisio ay naa-access ti lahat ti umili, anuman ti kakayahan. Kami view accessibility saan as isang feature, ngunit as isang fundamental right.',
+    'a11y-better-santotomas-is-committed-to-ensuring-digital':
+      'Ti BetterSantoTomas ay nakatuon iti pagtiyak ti digital na accessibility para iti dagiti taong maaari kapansanan. Patuloy naming pinapabuti ti karanasan ti gumagamit para iti lahat iti inilalapat ti dagiti kaugnay na pamantayan ti accessibility.',
+    'a11y-better-santotomas-is-committed-to-ensuring-that-our':
+      'Ti BetterSantoTomas ay nakatuon iti pagtiyak na ti aming dagiti digital na serbisio ay naa-access ti lahat ti umili, anuman ti kakayahan. Kami view accessibility saan as isang feature, ngunit as isang fundamental right.',
     'a11y-blgf-portal': 'BLGF Portal',
     'a11y-business': 'Negosio',
     'a11y-certificates': 'Dagiti Sertipiko',
@@ -13548,8 +13548,8 @@ const translations = {
     'a11y-conformant': 'Sumurot',
     'a11y-css3': 'CSS3',
     'a11y-education': 'Edukasion',
-    'a11y-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'a11y-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'a11y-environment': 'Aglawlaw',
     'a11y-freedom-of-information': 'Wayawaya ti Impormasion',
     'a11y-health': 'Salun-at',
@@ -13561,13 +13561,13 @@ const translations = {
     'a11y-javascript': 'JavaScript',
     'a11y-keyboard-navigation': 'Nabigasion ti Keyboard',
     'a11y-last-updated-november-29-2025': 'Naudi na-update: November 29, 2025',
-    'a11y-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'a11y-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'a11y-meets-wcag-aa-contrast-requirements':
       'Matungpal dagiti kasapulan ti kontraste ti WCAG AA.',
     'a11y-no-time-limits': 'Awan Limitasion ti Tiempo',
     'a11y-no-time-limits-on-reading-or-interacting':
       'Awan limitasion ti tiempo iti panagbasa wenno panakipaset.',
-    'a11y-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'a11y-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'a11y-open-data-philippines': 'Open Data Philippines',
     'a11y-ordinance-framework': 'Balangkas ti Ordinansa',
     'a11y-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -13591,7 +13591,7 @@ const translations = {
     'a11y-text-alternatives': 'Dagiti Alternatibo a Teksto',
     'a11y-typescript': 'TypeScript',
     'a11y-volunteer-with-us': 'Ag-volunteer kadakami',
-    'a11y-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'a11y-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'a11y-wcag-21-level-aa': 'WCAG 2.1 Level AA',
     'a11y-works-on-all-devices-and-screen-sizes':
       'Agtrabtrabaho iti amin a device ken kadakkel ti screen.',
@@ -13649,8 +13649,8 @@ const translations = {
     'acct-dtr-leave-forms-ot-authorization': 'DTR, dagiti form ti Leave, awtorisasyon ti OT',
     'acct-duration': 'Kaatiddog',
     'acct-education': 'Edukasion',
-    'acct-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'acct-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'acct-environment': 'Aglawlaw',
     'acct-evangeline-b-ramos': 'Evangeline B. Ramos',
     'acct-financial-reports-are-submitted-monthly-to-coa':
@@ -13676,20 +13676,20 @@ const translations = {
     'acct-key-personnel-handling-accounting-services':
       'Key dagiti tauhan humahawak ti dagiti serbisio ti accounting',
     'acct-legislative': 'Lehislatura',
-    'acct-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'acct-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'acct-location': 'Lokasion',
     'acct-mary-jane-c-salvador': 'Mary Jane C. Salvador',
     'acct-mun-accounting': 'Mun. Accounting',
     'acct-municipal-accountant': 'Accountant ti Munisipalidad',
     'acct-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
-    'acct-municipal-accounting-office-municipal-hall-villasis':
-      'Munisipal Opisina ti Accounting, Munisipalidad, Villasis, Pangasinan',
+    'acct-municipal-accounting-office-municipal-hall-santotomas':
+      'Munisipal Opisina ti Accounting, Munisipalidad, Santo Tomas, Pangasinan',
     'acct-municipal-hall': 'Munisipio',
     'acct-obligation-request-obr': 'Kiddaw ti Obligasyon (ObR)',
     'acct-office': 'Opisina',
     'acct-office-information': 'Impormasion ti Opisina',
     'acct-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'acct-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'acct-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'acct-ongoing': 'Agtultuloy',
     'acct-open-data-philippines': 'Open Data Philippines',
     'acct-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -13785,15 +13785,15 @@ const translations = {
     'agri-cmci-dti-portal': 'CMCI DTI Portal',
     'agri-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'agri-education': 'Edukasion',
-    'agri-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'agri-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'agri-environment': 'Aglawlaw',
     'agri-freedom-of-information': 'Wayawaya ti Impormasion',
     'agri-health': 'Salun-at',
     'agri-home': 'Pagtaengan',
     'agri-infrastructure': 'Imprastraktura',
-    'agri-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'agri-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'agri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'agri-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'agri-open-data-philippines': 'Open Data Philippines',
     'agri-ordinance-framework': 'Balangkas ti Ordinansa',
     'agri-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -13828,7 +13828,7 @@ const translations = {
       'Panagpatasa ken pagpapahalaga ti dagiti tunay na kukua para iti layunin ti pagbubuwis',
     'assessor-assessors-staff-will-conduct-onsite-inspection':
       'Ti kawani ti Assessor ay magsasagawa ti on-site na inspeksyon ken pagsukat ti kukua.',
-    'assessor-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'assessor-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'assessor-availability': 'Pannakagun-od',
     'assessor-blgf-portal': 'BLGF Portal',
     'assessor-bring-original-documents': 'Iyeg orihinal dagiti dokumento',
@@ -13842,7 +13842,7 @@ const translations = {
     'assessor-certification-of-the-total-land-area-based-on-tax':
       'Certification of the dagup daga lugar based on buwis dagiti rekord.',
     'assessor-certification-that-a-person-has-no-declared':
-      'Sertipikasion na ti isang tao ay walang idineklaang kukua iti Villasis.',
+      'Sertipikasion na ti isang tao ay walang idineklaang kukua iti Santo Tomas.',
     'assessor-certifications': 'Dagiti Sertipikasion',
     'assessor-certified-true-copy-of-tax-declaration':
       'Nasertipikaran a Pudno a Kopia of Deklarasion ti Buwis',
@@ -13856,8 +13856,8 @@ const translations = {
     'assessor-duplicate-copy': 'Duplikadong Kopya',
     'assessor-education': 'Edukasion',
     'assessor-email': 'Email',
-    'assessor-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'assessor-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'assessor-environment': 'Aglawlaw',
     'assessor-fee': 'Bayad',
     'assessor-fee-2': 'Bayad:',
@@ -13884,15 +13884,15 @@ const translations = {
     'assessor-land-reclassification': 'Reklasipikasyon ti Daga',
     'assessor-land-reclassification-changes-the-category-of':
       'Land reclassification dagiti pagbabago ti category ti daga para iti panagpatasa dagiti layunin, na affects ti naaangkop panagpatasa level iti tax rate.',
-    'assessor-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'assessor-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'assessor-lis-pendens': 'Lis Pendens',
     'assessor-list-of-all-properties-declared-under-a-persons':
       'Listahan ti lahat ti ari-ariang idineklara iti pangalan ti isang tao.',
     'assessor-location': 'Lokasion',
     'assessor-mortgage-annotation': 'Anotasyon ti Mortgage',
     'assessor-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
-    'assessor-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
+    'assessor-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipalidad, Umuna a Kadsaaran, Santo Tomas, Pangasinan 3708',
     'assessor-new-owner': 'Baro a Akinkukua',
     'assessor-new-tax-declaration': 'Baro Deklarasion ti Buwis',
     'assessor-new-tax-declaration-is-issued-reflecting-the':
@@ -13904,7 +13904,7 @@ const translations = {
     'assessor-office-hours': 'Oras ti Opisina',
     'assessor-official-copy-of-tax-declaration-for-legal-and':
       'Opisyal na kopya ti tax declaration para iti legal ken layuning pangbangko.',
-    'assessor-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'assessor-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'assessor-open-data-philippines': 'Open Data Philippines',
     'assessor-ordinance-framework': 'Balangkas ti Ordinansa',
     'assessor-ownercreditor': 'Akinkukua/Pinagkakautangan',
@@ -14006,8 +14006,8 @@ const translations = {
     'bc-documents-needed-for-your-application':
       'Dagiti dokumento a kasapulan para iti aplikasionmo',
     'bc-education': 'Edukasion',
-    'bc-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'bc-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'bc-environment': 'Aglawlaw',
     'bc-fee': 'Bayad',
     'bc-fill-out-request-form': 'Punnuam ti Form ti Dawat',
@@ -14026,13 +14026,13 @@ const translations = {
     'bc-legislative': 'Lehislatura',
     'bc-local-civil-registrar': 'Lokal a Civil Registrar',
     'bc-marriage-certificate': 'Sertipiko ti Kasar',
-    'bc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
+    'bc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipalidad, Maikadua a Kadsaaran Santo Tomas, Pangasinan',
     'bc-need-help': 'Kasapulan Tulong?',
     'bc-office-information': 'Impormasion ti Opisina',
     'bc-official-certified-copy-of-birth-certificate':
-      'Opisial a sertipikado a kopia ti sertipiko ti pannakayanak a nakarehistro idiay Villasis',
-    'bc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+      'Opisial a sertipikado a kopia ti sertipiko ti pannakayanak a nakarehistro idiay Santo Tomas',
+    'bc-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'bc-open-data-philippines': 'Open Data Philippines',
     'bc-ordinance-framework': 'Balangkas ti Ordinansa',
     'bc-ownerrepresentative': 'Akinkukua/Pannakabagi',
@@ -14092,8 +14092,8 @@ const translations = {
     'biz-cmci-dti-portal': 'CMCI DTI Portal',
     'biz-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'biz-education': 'Edukasion',
-    'biz-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'biz-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'biz-environment': 'Aglawlaw',
     'biz-freedom-of-information': 'Wayawaya ti Impormasion',
     'biz-health': 'Salun-at',
@@ -14101,13 +14101,13 @@ const translations = {
       'Panagparti ti baboy, baka, kambing, ken kalabaw na may dagiti serbisio ti inspeksyon ti karne',
     'biz-home': 'Pagtaengan',
     'biz-infrastructure': 'Imprastraktura',
-    'biz-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'biz-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'biz-market-clearance-entrance-fees-vendor-services':
       'Market clearance, dagiti bayad iti pagpasok, dagiti serbisio iti vendor, ken panagipaay ti CTC',
     'biz-new-business-application': 'Baro Business Aplikasion',
     'biz-new-permits-renewals-mayors-clearance-and-other':
       "Baro a dagiti permiso, dagiti pag-renew, Mayor's clearance, iti iba pang permiso iti negosyos",
-    'biz-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'biz-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'biz-open-data-philippines': 'Open Data Philippines',
     'biz-ordinance-framework': 'Balangkas ti Ordinansa',
     'biz-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -14150,7 +14150,7 @@ const translations = {
     'bpl-annual-renewal-of-existing-business-permit':
       'Taunang panagpabaro ti umiiral na permiso iti negosio (Enero 1-20 nang walang karagdagang singil)',
     'bpl-application-for-new-business-permit-for':
-      'Aplikasyon para iti baro a permiso iti negosio para iti dagiti negosyong nag-ooperate iti Villasis',
+      'Aplikasyon para iti baro a permiso iti negosio para iti dagiti negosyong nag-ooperate iti Santo Tomas',
     'bpl-application-form-all-requirements': 'Aplikasion form, all dagiti kasapulan',
     'bpl-assessment-sheet': 'Panagpatasa sheet',
     'bpl-barangay-business-clearance': 'Business Clearance ti Barangay',
@@ -14171,7 +14171,7 @@ const translations = {
     'bpl-business-permit-services': 'Permiso ti Negosio Dagiti serbisio',
     'bpl-business-permits-licensing-section': 'Business Dagiti permiso & Licensing Seksion',
     'bpl-business-permits-licensing-section-municipal-hall':
-      'Business Dagiti permiso & Licensing Seksion, Munisipalidad, Villasis, Pangasinan',
+      'Business Dagiti permiso & Licensing Seksion, Munisipalidad, Santo Tomas, Pangasinan',
     'bpl-cda-registration-for-cooperatives': 'CDA Registration (para iti dagiti kooperatiba)',
     'bpl-certificates': 'Dagiti Sertipiko',
     'bpl-citizens-charter': "Citizen's Charter",
@@ -14192,8 +14192,8 @@ const translations = {
     'bpl-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'bpl-duration': 'Kaatiddog',
     'bpl-education': 'Edukasion',
-    'bpl-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'bpl-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'bpl-environment': 'Aglawlaw',
     'bpl-fee': 'Bayad',
     'bpl-fees-vary-based-on-business-type-capitalization':
@@ -14228,7 +14228,7 @@ const translations = {
       'Late renewal incurs 25% karagdagan a singir + 2% binulan interes',
     'bpl-legislative': 'Lehislatura',
     'bpl-letter-of-intent': 'Surat of Intent',
-    'bpl-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'bpl-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'bpl-licensing-officer': 'Opisyal ti Lisensia',
     'bpl-list-of-activitiesprogram': 'Listahan ti dagiti aktibidad/programa',
     'bpl-location': 'Lokasion',
@@ -14250,7 +14250,7 @@ const translations = {
     'bpl-office': 'Opisina',
     'bpl-office-information': 'Impormasion ti Opisina',
     'bpl-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'bpl-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'bpl-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'bpl-official-receipt': 'Opisial a Resibo',
     'bpl-open-data-philippines': 'Open Data Philippines',
     'bpl-order-of-payment': 'Order of Panagbayad',
@@ -14346,14 +14346,14 @@ const translations = {
     'budget-contractor': 'Kontratista',
     'budget-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'budget-debt-service': 'Serbisio iti Utang',
-    'budget-dpwh-infrastructure-projects-in-villasis':
-      'Dagiti Proyekto ti Imprastraktura ti DPWH iti Villasis',
+    'budget-dpwh-infrastructure-projects-in-santotomas':
+      'Dagiti Proyekto ti Imprastraktura ti DPWH iti Santo Tomas',
     'budget-dpwh-transparency-portal': 'DPWH Transparency Portal',
     'budget-economic-services': 'Dagiti Serbisio a Pang-ekonomiya',
     'budget-education': 'Edukasion',
     'budget-egb-construction-corporation': 'EGB Construction Corporation',
-    'budget-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'budget-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'budget-environment': 'Aglawlaw',
     'budget-expenditure-allocation': 'Alokasion ti Gastos',
     'budget-external-sources': 'Dagiti Akinruar a Pagtaudan',
@@ -14378,14 +14378,14 @@ const translations = {
     'budget-interest-charges': 'Interes & Dagiti singir',
     'budget-jan-mar': 'Ene - Mar',
     'budget-legislative': 'Lehislatura',
-    'budget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'budget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'budget-local-sources': 'Dagiti Lokal a Pagtaudan',
-    'budget-magat-river-bagahabag-section-villasis-pangasinan':
-      'Ilog Magat, Seksyon ti Bagahabag, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-1-brgy-bangar-villasis':
-      'Magat River, Bangar Seksion 1, Brgy. Bangar, Villasis, Pangasinan',
-    'budget-magat-river-bangar-section-2-brgy-bangar-villasis':
-      'Magat River, Bangar Seksion 2, Brgy. Bangar, Villasis, Pangasinan',
+    'budget-magat-river-bagahabag-section-santotomas-pangasinan':
+      'Ilog Magat, Seksyon ti Bagahabag, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-1-brgy-bangar-santotomas':
+      'Magat River, Bangar Seksion 1, Brgy. Bangar, Santo Tomas, Pangasinan',
+    'budget-magat-river-bangar-section-2-brgy-bangar-santotomas':
+      'Magat River, Bangar Seksion 2, Brgy. Bangar, Santo Tomas, Pangasinan',
     'budget-major-development-projects-serving-the-community':
       'Dagiti kangrunaan a proyekto ti panagrang-ay na nagsisilbi iti komunidad',
     'budget-national-government-projects': 'Nailian Gobierno Projects',
@@ -14433,15 +14433,15 @@ const translations = {
     'cert-cmci-dti-portal': 'CMCI DTI Portal',
     'cert-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'cert-education': 'Edukasion',
-    'cert-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'cert-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'cert-environment': 'Aglawlaw',
     'cert-freedom-of-information': 'Wayawaya ti Impormasion',
     'cert-health': 'Salun-at',
     'cert-home': 'Pagtaengan',
     'cert-infrastructure': 'Imprastraktura',
-    'cert-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'cert-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'cert-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'cert-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'cert-open-data-philippines': 'Open Data Philippines',
     'cert-ordinance-framework': 'Balangkas ti Ordinansa',
     'cert-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -14459,8 +14459,8 @@ const translations = {
     'cert-volunteer-with-us': 'Ag-volunteer kadakami',
     'contact-accessibility': 'Aksesibilidad',
     'contact-agriculture': 'Agrikultura',
-    'contact-bfp-villasis': 'BFP Villasis',
-    'contact-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'contact-bfp-santotomas': 'BFP Santo Tomas',
+    'contact-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'contact-blgf-portal': 'BLGF Portal',
     'contact-break': 'Inana',
     'contact-business': 'Negosio',
@@ -14468,11 +14468,11 @@ const translations = {
     'contact-citizens-charter': "Citizen's Charter",
     'contact-cmci-dti-portal': 'CMCI DTI Portal',
     'contact-contact': 'Kontaken',
-    'contact-dilg-villasis': 'DILG Villasis',
-    'contact-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'contact-dilg-santotomas': 'DILG Santo Tomas',
+    'contact-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'contact-education': 'Edukasion',
-    'contact-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'contact-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'contact-environment': 'Aglawlaw',
     'contact-for-medical-emergencies-and-hospital-inquiries':
       'For medical emergencies and hospital dagiti panagsaludsod.',
@@ -14482,25 +14482,25 @@ const translations = {
     'contact-infrastructure': 'Imprastraktura',
     'contact-kabalikat-civicom': 'KABALIKAT Civicom',
     'contact-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'contact-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'contact-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'contact-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'contact-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'contact-lunch-break': 'Tanghalian',
-    'contact-magro-villasis': 'MAGRO Villasis',
-    'contact-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'contact-magro-santotomas': 'MAGRO Santo Tomas',
+    'contact-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'contact-mayors-office': 'Opisina ti Mayor',
     'contact-mayors-office-0917-595-1931': 'Opisina ti Mayor 0917 595 1931',
-    'contact-mdrrmo-villasis': 'MDRRMO Villasis',
-    'contact-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'contact-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'contact-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'contact-medical-emergency-hotlines': 'Dagiti Medikal na Emergency Hotline',
     'contact-mmg-hospital': 'MMG Hospital',
     'contact-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
     'contact-mobile': 'Mobile',
-    'contact-mswdo-villasis': 'MSWDO Villasis',
-    'contact-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
+    'contact-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'contact-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
     'contact-national-local-holidays': 'Nailian & Lokal Holidays',
-    'contact-nuvelco-villasis': 'NUVELCO Villasis',
-    'contact-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
-    'contact-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'contact-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'contact-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
+    'contact-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'contact-open': 'Ilukatan',
     'contact-open-data-philippines': 'Open Data Philippines',
     'contact-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -14508,8 +14508,8 @@ const translations = {
     'contact-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'contact-plt-hospital': 'PLT Hospital',
     'contact-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'contact-pnp-villasis': 'PNP Villasis',
-    'contact-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'contact-pnp-santotomas': 'PNP Santo Tomas',
+    'contact-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'contact-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'contact-public-safety': 'Kaligtasan Pampubliko',
     'contact-quick-links': 'Dagiti Napartak a Silpo',
@@ -14519,8 +14519,8 @@ const translations = {
     'contact-red-cross-0917-507-9950': 'Red Cross 0917 507 9950',
     'contact-resolution-framework': 'Balangkas ti Resolusion',
     'contact-resources': 'Dagiti Rekurso',
-    'contact-rhu-villasis': 'RHU Villasis',
-    'contact-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'contact-rhu-santotomas': 'RHU Santo Tomas',
+    'contact-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'contact-salubris-hospital': 'Salubris Hospital',
     'contact-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'contact-sangguniang-bayan': 'Sangguniang Bayan',
@@ -14593,8 +14593,8 @@ const translations = {
     'cr-document-owner': 'Akinkukua ti Dokumento',
     'cr-education': 'Edukasion',
     'cr-email': 'Email',
-    'cr-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'cr-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'cr-environment': 'Aglawlaw',
     'cr-fee': 'Bayad',
     'cr-fees': 'Dagiti Bayad',
@@ -14614,14 +14614,14 @@ const translations = {
       'Issuance of kasar dagiti sertipiko and kasar lisensia',
     'cr-late-registration-of-birth-marriage-or-death':
       'Late registration of pannakayanak, kasar, or ipapatay',
-    'cr-lcrvillasisgovph': 'lcr@villasis.gov.ph',
+    'cr-lcrsantotomasgovph': 'lcr@santotomas-pangasinan.com',
     'cr-legal-process-to-legitimize-children-born-out-of':
       'Legal na proseso upang gawing lehitimo ti dagiti batang ipinanganak iti labas ti kasal',
     'cr-legitimation': 'Lehitimasion',
     'cr-legitimation-annotation': 'Anotasyon ti Lehitimasyon',
     'cr-legitimation-is-the-legal-process-by-which':
       "Legitimation is the legal iproseso by which dagiti ubbing born out of wedlock are legitimized by the subsequent kasar of their dagiti nagannak. This is annotated on the child's pannakayanak sertipiko.",
-    'cr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'cr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'cr-license-waiting': 'Paghihintay ti Lisensia',
     'cr-local-civil-registrar': 'Lokal a Civil Registrar',
     'cr-location': 'Lokasion',
@@ -14631,10 +14631,10 @@ const translations = {
     'cr-marriage-license-requirements': 'Lisensia ti Panagkasar Dagiti kasapulan',
     'cr-municipal-civil-registrar': 'Civil Registrar ti Munisipalidad',
     'cr-municipal-civil-registrars-office': 'Munisipal Opisina ti Sibil a Rehistrador',
-    'cr-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
+    'cr-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipalidad, Umuna a Kadsaaran, Santo Tomas, Pangasinan 3708',
     'cr-office-hours': 'Oras ti Opisina',
-    'cr-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'cr-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'cr-open-data-philippines': 'Open Data Philippines',
     'cr-ordinance-framework': 'Balangkas ti Ordinansa',
     'cr-ownerrelative': 'Akinkukua/Kabagian',
@@ -14666,9 +14666,9 @@ const translations = {
     'cr-the-certificate-of-no-marriage-record-cenomar-is':
       'Ti Certificate ti No Marriage Record (CENOMAR) ay isang sertipikasion issued iti pamamagitan ti PSA stating na isang person ay maaari walang record ti marriage. Itong ay commonly kasapulan para iti lisensia iti kasal dagiti aplikasyon, visa dagiti aplikasyon, iti iba pang legal dagiti layunin.',
     'cr-the-local-civil-registrar-handles-the':
-      'Ti Local Civil Registrar handles ti panagparehistro ti deaths iti panagipaay ti dagiti sertipikadong tunay na kopya ti sertipiko ti pagkamatays para iti deaths na occurred iti Villasis.',
+      'Ti Local Civil Registrar handles ti panagparehistro ti deaths iti panagipaay ti dagiti sertipikadong tunay na kopya ti sertipiko ti pagkamatays para iti deaths na occurred iti Santo Tomas.',
     'cr-the-local-civil-registrar-issues-certified-true':
-      'Ti Local Civil Registrar dagiti isyu dagiti sertipikadong tunay na kopya ti sertipiko ti kapanganakans para iti dagiti indibidwal whose births ay registered iti Villasis, Pangasinan.',
+      'Ti Local Civil Registrar dagiti isyu dagiti sertipikadong tunay na kopya ti sertipiko ti kapanganakans para iti dagiti indibidwal whose births ay registered iti Santo Tomas, Pangasinan.',
     'cr-the-local-civil-registrar-processes-petitions-for':
       'The Lokal Sibil a Rehistrador processes petitions for correction of clerical or typographical errors and baliwan of umuna name in civil registry dagiti dokumento under RA 9048 and RA 10172.',
     'cr-the-local-civil-registrar-provides':
@@ -14734,8 +14734,8 @@ const translations = {
     'dc-education': 'Edukasion',
     'dc-embalmer': 'Embalmer',
     'dc-embalmers-certification': 'Sertipikasion ti Embalmer',
-    'dc-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'dc-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'dc-environment': 'Aglawlaw',
     'dc-fee': 'Bayad',
     'dc-fee-summary': 'Buod ti Bayad',
@@ -14764,17 +14764,17 @@ const translations = {
       'Is there a bayad for ipapatay sertipiko registration?',
     'dc-juvy': 'Juvy',
     'dc-legislative': 'Lehislatura',
-    'dc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'dc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'dc-local-civil-registrar': 'Lokal a Civil Registrar',
     'dc-marriage-certificate': 'Sertipiko ti Kasar',
     'dc-mho-certification-of-cause-of-death': 'Sertipikasion ti MHO ti Sanhi ti Pagkamatay',
     'dc-mto-collection-officer': 'MTO Collection Opisyal',
-    'dc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
+    'dc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipalidad, Maikadua a Kadsaaran Santo Tomas, Pangasinan',
     'dc-municipal-health-officer': 'Opisial ti Salun-at ti Munisipalidad',
     'dc-need-help': 'Kasapulan Tulong?',
     'dc-office-information': 'Impormasion ti Opisina',
-    'dc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'dc-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'dc-oliver': 'Oliver',
     'dc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'dc-open-data-philippines': 'Open Data Philippines',
@@ -14853,8 +14853,8 @@ const translations = {
     'edu-education': 'Edukasion',
     'edu-empowering-filipino-students-and-educators-with':
       'Empowering Filipino students and educators with 1,000+ libre and open-source productivity tools across 18 categories — from dokumento processing and design to AI and development.',
-    'edu-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'edu-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'edu-environment': 'Aglawlaw',
     'edu-free-tools-for-education': 'Libreng Tools para iti Education',
     'edu-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -14864,13 +14864,13 @@ const translations = {
     'edu-higher-educational-institutions': 'Dagiti Institusyon ti Mas Mataas na Edukasyon',
     'edu-home': 'Pagtaengan',
     'edu-infrastructure': 'Imprastraktura',
-    'edu-isaiah-christian-academy-of-villasis-inc': 'Isaiah Christian Academy of Villasis, Inc.',
+    'edu-isaiah-christian-academy-of-santotomas-inc': 'Isaiah Christian Academy of Santo Tomas, Inc.',
     'edu-kids-workshop-learning-center': 'Kids Workshop Learning Center',
     'edu-lactawan-elementary-school': 'Lactawan Elementary School',
-    'edu-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'edu-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'edu-nio-jesus-de-praga-learning': 'Niño Jesus de Praga Learning',
     'edu-pangasinan-caregiver-academy': 'Pangasinan Caregiver Academy',
-    'edu-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'edu-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'edu-open-data-philippines': 'Open Data Philippines',
     'edu-ordinance-framework': 'Balangkas ti Ordinansa',
     'edu-pilar-d-galima-elementary-school': 'Pilar D. Galima Elementary School',
@@ -14881,7 +14881,7 @@ const translations = {
     'edu-quick-links': 'Dagiti Napartak a Silpo',
     'edu-resolution-framework': 'Balangkas ti Resolusion',
     'edu-resources': 'Dagiti Rekurso',
-    'edu-saint-louis-college-of-villasis-inc': 'Saint Louis College of Villasis Inc',
+    'edu-saint-louis-college-of-santotomas-inc': 'Saint Louis College of Santo Tomas Inc',
     'edu-saint-louis-school-elementary-department': 'Saint Louis School - Elementary Departamento',
     'edu-saint-louis-school-high-school-department':
       'Saint Louis School - Nangato School Departamento',
@@ -14893,12 +14893,12 @@ const translations = {
     'edu-sitemap': 'Mapa ti Site',
     'edu-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'edu-social-services': 'Serbisio Sosyal',
-    'edu-villasis-east-central-school': 'Villasis East Central School',
-    'edu-villasis-high-school': 'Villasis Nangato School',
-    'edu-villasis-institute-of-technology': 'Villasis Institute of Technology',
-    'edu-villasis-north-elementary-school': 'Villasis North Elementary School',
-    'edu-villasis-south-central-school': 'Villasis South Central School',
-    'edu-villasis-west-elementary-school': 'Villasis West Elementary School',
+    'edu-santotomas-east-central-school': 'Santo Tomas East Central School',
+    'edu-santotomas-high-school': 'Santo Tomas Nangato School',
+    'edu-santotomas-institute-of-technology': 'Santo Tomas Institute of Technology',
+    'edu-santotomas-north-elementary-school': 'Santo Tomas North Elementary School',
+    'edu-santotomas-south-central-school': 'Santo Tomas South Central School',
+    'edu-santotomas-west-elementary-school': 'Santo Tomas West Elementary School',
     'edu-tax-payments': 'Panagbayad ti Buwis',
     'edu-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'edu-tucal-elementary-school': 'Tucal Elementary School',
@@ -14944,8 +14944,8 @@ const translations = {
     'eng-electrical-plans': 'Dagiti Plano ti Elektrikal',
     'eng-electronics-permit': 'Permiso iti Elektroniks',
     'eng-electronics-plans': 'Dagiti Plano ti Elektroniks',
-    'eng-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'eng-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'eng-engineer-iii': 'Inhinyero III',
     'eng-engineering': 'Inhinyeria',
     'eng-engineering-aide': 'Katulong iti Inhinyeria',
@@ -14971,17 +14971,17 @@ const translations = {
       'Key tauhan handling pasdek permiso dagiti aplikasion',
     'eng-latest-real-property-tax-receipt': 'Latest Buwis ti Kukua Resibo',
     'eng-legislative': 'Lehislatura',
-    'eng-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'eng-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'eng-mechanical-permit': 'Permit ti Mekanikal',
     'eng-mun-engineering': 'Mun. Inhinyeria',
     'eng-municipal-engineer': 'Inhinyero ti Munisipalidad',
     'eng-municipal-engineering-office': 'Opisina ti Inhinyero ti Munisipalidad',
-    'eng-municipal-engineering-office-municipal-hall-villasis':
-      'Munisipal Opisina ti Inhinyero, Munisipalidad, Villasis',
+    'eng-municipal-engineering-office-municipal-hall-santotomas':
+      'Munisipal Opisina ti Inhinyero, Munisipalidad, Santo Tomas',
     'eng-office': 'Opisina',
     'eng-office-information': 'Impormasion ti Opisina',
     'eng-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'eng-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'eng-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'eng-open-data-philippines': 'Open Data Philippines',
     'eng-ordinance-framework': 'Balangkas ti Ordinansa',
     'eng-pay-building-permit-fee-and-other-fees-at-the':
@@ -15047,8 +15047,8 @@ const translations = {
       'Pagbuo ti komprehensibong plano ti sistema upang mapagaan ti pagbaha ken protektahan ti kalusugan ti publiko.',
     'env-drainage-sewerage-management': 'Panagtaripato ti Drainage ken Alkantarilya',
     'env-education': 'Edukasion',
-    'env-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'env-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'env-environment': 'Aglawlaw',
     'env-fee': 'Bayad:',
     'env-flood-control-mitigation': 'Flood Control ken Pagpapagaan',
@@ -15063,8 +15063,8 @@ const translations = {
     'env-infrastructure': 'Imprastraktura',
     'env-key-environmental-services-and-initiatives':
       'Dagiti Kangrunaan a Serbisio ken Inisyatiba iti Aglawlaw',
-    'env-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'env-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'env-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'env-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'env-open-data-philippines': 'Open Data Philippines',
     'env-ordinance-framework': 'Balangkas ti Ordinansa',
     'env-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15099,15 +15099,15 @@ const translations = {
     'err403-contact-us': 'Kontaken Dakami',
     'err403-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err403-education': 'Edukasion',
-    'err403-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'err403-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'err403-environment': 'Aglawlaw',
     'err403-freedom-of-information': 'Wayawaya ti Impormasion',
     'err403-go-to-homepage': 'Mapan iti Homepage',
     'err403-health': 'Salun-at',
     'err403-infrastructure': 'Imprastraktura',
-    'err403-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err403-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'err403-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err403-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'err403-open-data-philippines': 'Open Data Philippines',
     'err403-ordinance-framework': 'Balangkas ti Ordinansa',
     'err403-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15134,15 +15134,15 @@ const translations = {
     'err404-cmci-dti-portal': 'CMCI DTI Portal',
     'err404-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err404-education': 'Edukasion',
-    'err404-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'err404-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'err404-environment': 'Aglawlaw',
     'err404-freedom-of-information': 'Wayawaya ti Impormasion',
     'err404-go-to-homepage': 'Mapan iti Homepage',
     'err404-health': 'Salun-at',
     'err404-infrastructure': 'Imprastraktura',
-    'err404-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err404-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'err404-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err404-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'err404-open-data-philippines': 'Open Data Philippines',
     'err404-ordinance-framework': 'Balangkas ti Ordinansa',
     'err404-page-not-found': 'Saan a Nasarakan ti Panid',
@@ -15170,15 +15170,15 @@ const translations = {
     'err500-contact-us': 'Kontaken Dakami',
     'err500-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'err500-education': 'Edukasion',
-    'err500-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'err500-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'err500-environment': 'Aglawlaw',
     'err500-freedom-of-information': 'Wayawaya ti Impormasion',
     'err500-go-to-homepage': 'Mapan iti Homepage',
     'err500-health': 'Salun-at',
     'err500-infrastructure': 'Imprastraktura',
-    'err500-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'err500-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'err500-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'err500-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'err500-open-data-philippines': 'Open Data Philippines',
     'err500-ordinance-framework': 'Balangkas ti Ordinansa',
     'err500-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -15228,11 +15228,11 @@ const translations = {
     'faq-dti-registration-for-sole-proprietorship-or-sec':
       'DTI Registration (para iti sole proprietorship) wenno SEC Registration (para iti korporasyon)',
     'faq-education': 'Edukasion',
-    'faq-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'faq-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'faq-environment': 'Aglawlaw',
-    'faq-for-birth-certificates-registered-in-villasis-it':
-      'For pannakayanak dagiti sertipiko registered in Villasis, it typically takes 15-30 minutes while you aguray, provided the rekord is readily magun-od.',
+    'faq-for-birth-certificates-registered-in-santotomas-it':
+      'For pannakayanak dagiti sertipiko registered in Santo Tomas, it typically takes 15-30 minutes while you aguray, provided the rekord is readily magun-od.',
     'faq-freedom-of-information': 'Wayawaya ti Impormasion',
     'faq-go-to-the-municipal-social-welfare-and':
       'Mapan iti Opisina ti Kagalingang Panlipunan ken Pagpapaunlad ti Munisipalidad (MSWDO) na may dalang:',
@@ -15250,9 +15250,9 @@ const translations = {
       'I found a broken link or error on this website. How do I report it?',
     'faq-infrastructure': 'Imprastraktura',
     'faq-is-this-website-mobilefriendly': 'Ti website ba na ito ay mobile-friendly?',
-    'faq-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'faq-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'faq-location-sketchmap': 'Sketch/Mapa ti Lokasion',
-    'faq-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'faq-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'faq-open-data-philippines': 'Open Data Philippines',
     'faq-openjs-foundation': 'OpenJS Foundation',
     'faq-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -15260,8 +15260,8 @@ const translations = {
     'faq-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'faq-public-safety': 'Kaligtasan Pampubliko',
     'faq-quick-links': 'Dagiti Napartak a Silpo',
-    'faq-ramon-has-made-the-villasis-project-open-source':
-      'Ramon has made the Villasis Project nakalukat source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned umili of Villasis, your participation helps shape the project for all.',
+    'faq-ramon-has-made-the-santotomas-project-open-source':
+      'Ramon has made the Santo Tomas Project nakalukat source under MIT | CC BY 4.0 to empower community-driven development, and contributions are warmly welcomed from everyone; whether you are a developer, datos researcher, designer, content writer, translator, or a concerned umili of Santo Tomas, your participation helps shape the project for all.',
     'faq-ramon-logan-jr': 'Ramon Logan Jr.',
     'faq-resolution-framework': 'Balangkas ti Resolusion',
     'faq-resources': 'Dagiti Rekurso',
@@ -15281,32 +15281,32 @@ const translations = {
     'faq-visit-the-municipal-treasurers-office-at-the':
       'Bisitaen ti Opisina ti Tesorero ti Munisipalidad iti Munisipalidad nga addaan iti Tax Declaration wenno kaudian nga Opisyal a Resibo. Ti panagbayad ket cash. Dagiti buwis iti kukua ket masapul a bayadan quarterly, ngem mabalinmo ti agbayad iti tinawen tapno magun-od ti diskwento.',
     'faq-volunteer-with-us': 'Ag-volunteer kadakami',
-    'faq-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'faq-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'faq-what-are-the-office-hours-of-the-municipal-hall':
       'What ay ti office hours ti ti Munisipalidad?',
     'faq-what-benefits-do-senior-citizens-receive':
       'What benefits do nataengan dagiti umili awaten?',
-    'faq-what-do-i-need-to-start-a-new-business-in-villasis':
-      'What do I kasapulan to rugian a baro business in Villasis?',
+    'faq-what-do-i-need-to-start-a-new-business-in-santotomas':
+      'What do I kasapulan to rugian a baro business in Santo Tomas?',
     'faq-what-is-the-difference-between-psa-and-local':
       'What ay ti difference iti pagitan ti PSA iti lokal na civil registrar dagiti sertipiko?',
     'faq-what-payment-methods-are-accepted': 'What panagbayad dagiti pamamaraan ay accepted?',
     'faq-when-should-i-renew-my-business-permit':
       'Kailan ko dapat i-renew ti aking permiso iti negosio?',
-    'faq-who-developed-better-villasis': 'Sino ti gumawa ti BetterVillasis?',
-    'faq-yes-better-villasis-is-fully-responsive-and':
-      'Yes! BetterVillasis is fully responsibo and optimized for mobile phones, tablets, and desktop computers.',
+    'faq-who-developed-better-santotomas': 'Sino ti gumawa ti BetterSantoTomas?',
+    'faq-yes-better-santotomas-is-fully-responsive-and':
+      'Yes! BetterSantoTomas is fully responsibo and optimized for mobile phones, tablets, and desktop computers.',
     'faq-yes-but-they-must-bring': 'Yes, ngunit sila dapat bring:',
     'gov-accessibility': 'Aksesibilidad',
-    'gov-accountingvillasisgovph': 'accounting@villasis.gov.ph',
+    'gov-accountingsantotomasgovph': 'accounting@santotomas-pangasinan.com',
     'gov-aggub': 'Aggub',
     'gov-agricultural-loans-crop-insurance-fertilizer':
       'Dagiti pautang iti agrikultura, seguro iti pananim, tulong iti pataba',
     'gov-agriculture': 'Agrikultura',
     'gov-agriculture-aquaculture-food-security-overseas':
       'Agrikultura, Akwakultura ken Seguridad iti Makan, Dagiti Usapin ti dagiti Overseas Filipino Worker',
-    'gov-agrivillasisgovph': 'agri@villasis.gov.ph',
-    'gov-assessorvillasisgovph': 'assessor@villasis.gov.ph',
+    'gov-agrisantotomasgovph': 'agri@santotomas-pangasinan.com',
+    'gov-assessorsantotomasgovph': 'assessor@santotomas-pangasinan.com',
     'gov-bagahabag': 'Bagahabag',
     'gov-bangaan': 'Bangaan',
     'gov-bangar': 'Bangar',
@@ -15316,10 +15316,10 @@ const translations = {
     'gov-birth-death-marriage-certificates-cenomar':
       'Pannakayanak, ipapatay, kasar dagiti sertipiko, CENOMAR',
     'gov-blgf-portal': 'BLGF Portal',
-    'gov-bplsvillasisgovph': 'bpls@villasis.gov.ph',
+    'gov-bplssantotomasgovph': 'bpls@santotomas-pangasinan.com',
     'gov-budget-preparation-appropriations-fiscal':
       'Panagisagana ti badyet, dagiti appropriasyon, panagtaripato ti piskal',
-    'gov-budgetvillasisgovph': 'budget@villasis.gov.ph',
+    'gov-budgetsantotomasgovph': 'budget@santotomas-pangasinan.com',
     'gov-building-permits-construction-permits':
       'Pasdek dagiti permiso, construction dagiti permiso, infrastructure',
     'gov-business': 'Negosio',
@@ -15328,7 +15328,7 @@ const translations = {
       'Dagiti permiso iti negosio, clearance ti Mayor, paglilisensya',
     'gov-certificates': 'Dagiti Sertipiko',
     'gov-citizens-charter': "Citizen's Charter",
-    'gov-civilregvillasisgovph': 'civilreg@villasis.gov.ph',
+    'gov-civilregsantotomasgovph': 'civilreg@santotomas-pangasinan.com',
     'gov-cmci-dti-portal': 'CMCI DTI Portal',
     'gov-communal': 'Communal',
     'gov-concepcion': 'Concepcion',
@@ -15344,9 +15344,9 @@ const translations = {
     'gov-education': 'Edukasion',
     'gov-education-science-technology-transportation':
       'Edukasyon, Agham ken Teknolohiya, Transportasyon, Komersyo, Kalakalan ken Industriya',
-    'gov-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
-    'gov-engineervillasisgovph': 'engineer@villasis.gov.ph',
+    'gov-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
+    'gov-engineersantotomasgovph': 'engineer@santotomas-pangasinan.com',
     'gov-entrepreneurship-economic-development-historical':
       'Entrepreneurship & Economic Development, Historical Dagiti rekord & Preservation of Heritage, Culture and the Arts',
     'gov-environment': 'Aglawlaw',
@@ -15357,7 +15357,7 @@ const translations = {
     'gov-games-entertainment-amusement-internal-affairs':
       'Dagiti Laro, Libangan ken Aliwan, Panloob na Usapin',
     'gov-government': 'Gobierno',
-    'gov-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gov-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gov-health': 'Salun-at',
     'gov-health-sanitation-finance-appropriation-and-budget':
       'Salun-ken ken Kalinisan, Paglalaan ti Pananalapi ken Badyet',
@@ -15377,7 +15377,7 @@ const translations = {
     'gov-hon-roland-m-carub-jd': 'Hon. Roland M. Carub, J.D.',
     'gov-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'gov-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
-    'gov-hrmovillasisgovph': 'hrmo@villasis.gov.ph',
+    'gov-hrmosantotomasgovph': 'hrmo@santotomas-pangasinan.com',
     'gov-human-resource-management': 'Panagtaripato ti Tao a Rekurso',
     'gov-indigenous-people-affairs': 'Indigenous Dagiti tao Affairs',
     'gov-infrastructure': 'Imprastraktura',
@@ -15409,15 +15409,15 @@ const translations = {
     'gov-legal-good-governance-justice-human-rights':
       'Legal, Mabuting Panagtaripato, Hustisya, Karapatang Pantao, Panagtaripato ti Aglawlaw',
     'gov-legislative-branch': 'Sanga ti Lehislatura',
-    'gov-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gov-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gov-liga-ng-mga-barangay-president': 'Liga ti dagiti Barangay President',
     'gov-market-clearance-entrance-fees-vendor-services-ctc':
       'Market clearance, dagiti bayad iti pagpasok, dagiti serbisio iti vendor, CTC',
-    'gov-mayorvillasisgovph': 'mayor@villasis.gov.ph',
-    'gov-mdrrmovillasisgovph': 'mdrrmo@villasis.gov.ph',
-    'gov-mhovillasisgovph': 'mho@villasis.gov.ph',
-    'gov-mpdovillasisgovph': 'mpdo@villasis.gov.ph',
-    'gov-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'gov-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
+    'gov-mdrrmosantotomasgovph': 'mdrrmo@santotomas-pangasinan.com',
+    'gov-mhosantotomasgovph': 'mho@santotomas-pangasinan.com',
+    'gov-mpdosantotomasgovph': 'mpdo@santotomas-pangasinan.com',
+    'gov-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'gov-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
     'gov-municipal-agriculture-office': 'Opisina ti Agrikultura ti Munisipalidad',
     'gov-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
@@ -15429,7 +15429,7 @@ const translations = {
     'gov-municipal-offices': 'Dagiti Opisina ti Munisipalidad',
     'gov-municipal-planning-development': 'Munisipal Planning & Development',
     'gov-municipal-treasurers-office': 'Opisina ti Tesorero ti Munisipalidad',
-    'gov-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'gov-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'gov-open-data-philippines': 'Open Data Philippines',
     'gov-ordinance-framework': 'Balangkas ti Ordinansa',
     'gov-osmea': 'Osmeña',
@@ -15468,14 +15468,14 @@ const translations = {
     'gov-tax-payments-real-property-tax-revenue-collection':
       'Tax dagiti panagbayad, buwis iti tunay na kukua, revenue koleksyon',
     'gov-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'gov-the-executive-officials-leading-villasiss-governance':
-      "The executive dagiti opisyal leading Villasis's governance",
-    'gov-treasurervillasisgovph': 'treasurer@villasis.gov.ph',
+    'gov-the-executive-officials-leading-santotomass-governance':
+      "The executive dagiti opisyal leading Santo Tomas's governance",
+    'gov-treasurersantotomasgovph': 'treasurer@santotomas-pangasinan.com',
     'gov-tucal': 'Tucal',
     'gov-uddiawan': 'Uddiawan',
     'gov-vaccination-health-certificates-medical-assistance':
       'Vaccination, health dagiti sertipiko, tulong medikal',
-    'gov-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'gov-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'gov-view-job-vacancies': 'Kitaen Job Vacancies',
     'gov-view-services': 'Kitaen ti dagiti Serbisio',
     'gov-volunteer-with-us': 'Ag-volunteer kadakami',
@@ -15534,8 +15534,8 @@ const translations = {
     'gs-education': 'Edukasion',
     'gs-email': 'Email',
     'gs-emergency-medical-services': 'Emergency Medical Dagiti serbisio',
-    'gs-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'gs-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'gs-emtdriver': 'EMT/Driver',
     'gs-environment': 'Aglawlaw',
     'gs-equipment': 'Ramit',
@@ -15553,7 +15553,7 @@ const translations = {
     'gs-gso-head': 'GSO Puno',
     'gs-gso-personnel': 'GSO Tauhan',
     'gs-gso-staff': 'GSO Kawani',
-    'gs-gsovillasisgovph': 'gso@villasis.gov.ph',
+    'gs-gsosantotomasgovph': 'gso@santotomas-pangasinan.com',
     'gs-health': 'Salun-at',
     'gs-heavy-duty': 'Mabigat na Trabaho',
     'gs-heavy-equipment-operator': 'Operator ti Mabigat na Ramit',
@@ -15563,7 +15563,7 @@ const translations = {
     'gs-industrial': 'Industriyal',
     'gs-infrastructure': 'Imprastraktura',
     'gs-issuance-of-purchase-order-po': 'Panagipaay ti Purchase Order (PO)',
-    'gs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'gs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'gs-light-vehicle-driver': 'Driver ti Magaan na Lugan',
     'gs-location': 'Lokasion',
     'gs-mayors-office': 'Opisina ti Mayor',
@@ -15573,8 +15573,8 @@ const translations = {
     'gs-municipal-accounting': 'Accounting ti Munisipalidad',
     'gs-municipal-engineering': 'Inhinyeria ti Munisipalidad',
     'gs-municipal-general-services-office': 'Opisina ti Sapasap a Serbisio ti Munisipalidad',
-    'gs-municipal-hall-ground-floor-villasis-pangasinan':
-      'Munisipalidad, Umuna a Kadsaaran, Villasis, Pangasinan 3708',
+    'gs-municipal-hall-ground-floor-santotomas-pangasinan':
+      'Munisipalidad, Umuna a Kadsaaran, Santo Tomas, Pangasinan 3708',
     'gs-municipal-treasurer': 'Tesorero ti Munisipalidad',
     'gs-municipal-vehicles-available-for-official-use-and':
       'Munisipal vehicles magun-od for opisial usaren and publiko rental',
@@ -15583,7 +15583,7 @@ const translations = {
     'gs-office-hours': 'Oras ti Opisina',
     'gs-office-personnel': 'Dagiti Tauhan ti Opisina',
     'gs-office-staff-and-service-personnel': 'Opisina kawani and serbisio tauhan',
-    'gs-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'gs-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'gs-official-receipt-approved-request': 'Opisial Resibo, Naaprubaran Agkiddaw',
     'gs-open-data-philippines': 'Open Data Philippines',
     'gs-operator': 'Operator',
@@ -15678,21 +15678,21 @@ const translations = {
     'health-curifang-bhs': 'Curifang BHS',
     'health-dadap-bhs': 'Dadap BHS',
     'health-education': 'Edukasion',
-    'health-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'health-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'health-environment': 'Aglawlaw',
     'health-freedom-of-information': 'Wayawaya ti Impormasion',
     'health-health': 'Salun-at',
     'health-home': 'Pagtaengan',
     'health-infrastructure': 'Imprastraktura',
     'health-lactawan-bhs': 'Lactawan BHS',
-    'health-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'health-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'health-medical-mission-group-hospital-health-services':
       'Medical Mission Group Hospital & Health Dagiti serbisio Cooperative',
     'health-nangalisan-bhs': 'Nangalisan BHS',
-    'health-national-highway-villasis': 'Nailian Highway, Villasis',
+    'health-national-highway-santotomas': 'Nailian Highway, Santo Tomas',
     'health-ocapon-bhs': 'Ocapon BHS',
-    'health-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'health-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'health-open-data-philippines': 'Open Data Philippines',
     'health-ordinance-framework': 'Balangkas ti Ordinansa',
     'health-osmea-bhs': 'Osmeña BHS',
@@ -15732,7 +15732,7 @@ const translations = {
     'health-volunteer-with-us': 'Ag-volunteer kadakami',
     'home-13980-hectares': '13,980 hectares',
     'home-16270-km': '162.70 km²',
-    'home-1st-class': 'Umuna a Klase',
+    'home-4th Class': 'Umuna a Klase',
     'home-2024-census': '2024 Senso',
     'home-28': '28°',
     'home-29': '29°',
@@ -15744,7 +15744,7 @@ const translations = {
     'home-bintauan': 'Bintauan',
     'home-birth-certificate': 'Sertipiko ti Pannakayanak',
     'home-blgf-portal': 'BLGF Portal',
-    'home-brief-history-of-villasis': 'Ababa a Pakasaritaan ti Villasis',
+    'home-brief-history-of-santotomas': 'Ababa a Pakasaritaan ti Santo Tomas',
     'home-browse-complete-directory': 'Browse kompleto directory',
     'home-browse-services': 'Ag-browse kadagiti Serbisio',
     'home-business': 'Negosio',
@@ -15755,12 +15755,12 @@ const translations = {
     'home-contact-us': 'Kontaken Dakami',
     'home-create-account': 'Gumawa ti Account',
     'home-education': 'Edukasion',
-    'home-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'home-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'home-environment': 'Aglawlaw',
     'home-father-alejandro-vidal': 'Padre Alejandro Vidal',
-    'home-fetching-the-latest-news-from-villasis':
-      'Kinukuha ti pinakabagong damag manipud iti Villasis.',
+    'home-fetching-the-latest-news-from-santotomas':
+      'Kinukuha ti pinakabagong damag manipud iti Santo Tomas.',
     'home-find-a-service': 'Find a Serbisio',
     'home-freedom-of-information': 'Wayawaya ti Impormasion',
     'home-governor-general-antonio-urbiztondo-declared':
@@ -15777,26 +15777,26 @@ const translations = {
     'home-history-1853':
       'Dimteng dagiti umuna nga Ilocano, inyeg ni Don Diego Lumicao, maysa a dati a gobernadorcillo.',
     'home-history-1889':
-      'Nabaliwan ti nagan iti Villasis tapno padayawan ni Gobernador Heneral Ramon Villasis y Llanderal. Ti ili ket naipasayaat manen babaen ni Padre Juan Villaverde nga addaan 14 a magkakahanay a nalawa a kalsada, tunggal maysa ket 20 metro ti kalawa na, a mangbukel iti 100 a kuadrado a bloke.',
+      'Nabaliwan ti nagan iti Santo Tomas tapno padayawan ni Gobernador Heneral Ramon Santo Tomas y Llanderal. Ti ili ket naipasayaat manen babaen ni Padre Juan Villaverde nga addaan 14 a magkakahanay a nalawa a kalsada, tunggal maysa ket 20 metro ti kalawa na, a mangbukel iti 100 a kuadrado a bloke.',
     'home-history-1957':
-      'Dagiti baryo ti Ibung ken Bintawan ket naisina tapno mangbukel iti ili ti Ibung, a nabaliwan ti nagan iti Villaverde. Ti kalawa ti daga ti Villasis ket nabassitan iti 13,980 ektarya.',
+      'Dagiti baryo ti Ibung ken Bintawan ket naisina tapno mangbukel iti ili ti Ibung, a nabaliwan ti nagan iti Villaverde. Ti kalawa ti daga ti Santo Tomas ket nabassitan iti 13,980 ektarya.',
     'home-ilocanos-arrived': 'Dimteng dagiti Ilocano',
     'home-income-classification': 'Klasipikasion ti Kita',
     'home-infrastructure': 'Imprastraktura',
-    'home-interactive-map-showing-the-location-of-villasis':
-      'Interactive mapa showing the location of Villasis Munisipalidad in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Usaren the plus and minus buttons or keyboard arrows to navigate the mapa.',
+    'home-interactive-map-showing-the-location-of-santotomas':
+      'Interactive mapa showing the location of Santo Tomas Munisipalidad in Pangasinan, Philippines. The mapa is centered at coordinates 16.5167°N, 121.1833 °E. Usaren the plus and minus buttons or keyboard arrows to navigate the mapa.',
     'home-javascript-is-required-to-view-the-interactive-map':
       'JavaScript is kasapulan to kitaen the interactive mapa.',
     'home-land-area': 'Kalawa ti Daga',
-    'home-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'home-lguvillasisnvgmailcom': 'ilovevillasis@gmail.com',
+    'home-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'home-lgusantotomasnvgmailcom': 'ilovesantotomas@gmail.com',
     'home-loading': 'Agkarkarga',
     'home-loading-updates': 'Naglo-load ti dagiti update...',
     'home-lungab': 'lungab',
     'home-lungabang': 'Lungabang',
-    'home-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'home-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'home-municipality': 'Munisipalidad',
-    'home-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'home-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'home-once-the-largest': 'Idi Kadakkelan',
     'home-open-data-philippines': 'Open Data Philippines',
     'home-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -15807,7 +15807,7 @@ const translations = {
     'home-quick-access-to-frequently-requested-municipal':
       'Quick ag-access to frequently requested munisipal dagiti serbisio',
     'home-quick-links': 'Dagiti Napartak a Silpo',
-    'home-ramon-villasis-y-llanderal': 'Ramon Villasis y Llanderal',
+    'home-ramon-santotomas-y-llanderal': 'Ramon Santo Tomas y Llanderal',
     'home-real-property-tax': 'Buwis ti Pudno a Sanikua',
     'home-resolution-framework': 'Balangkas ti Resolusion',
     'home-resources': 'Dagiti Rekurso',
@@ -15816,25 +15816,25 @@ const translations = {
     'home-sitemap': 'Mapa ti Site',
     'home-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'home-social-services': 'Serbisio Sosyal',
-    'home-villasis': 'Villasis',
-    'home-villasis-at-a-glance': 'Villasis iti Isang Tingin',
-    'home-villasis-municipal-hall-pangasinan-3708': 'Villasis Munisipal Hall, Pangasinan 3708',
-    'home-villasis-pangasinan-3708': 'Villasis, Pangasinan 3708',
-    'home-villasis-was-the-largest-municipality-in-the':
-      'Ti Villasis ti kadakkelan a munisipalidad iti probinsia agingga a naisina ti Caliat ken Bintawan tapno agbalin a Quezon ken Villaverde.',
+    'home-santotomas': 'Santo Tomas',
+    'home-santotomas-at-a-glance': 'Santo Tomas iti Isang Tingin',
+    'home-santotomas-municipal-hall-pangasinan-3708': 'Santo Tomas Munisipal Hall, Pangasinan 3708',
+    'home-santotomas-pangasinan-3708': 'Santo Tomas, Pangasinan 3708',
+    'home-santotomas-was-the-largest-municipality-in-the':
+      'Ti Santo Tomas ti kadakkelan a munisipalidad iti probinsia agingga a naisina ti Caliat ken Bintawan tapno agbalin a Quezon ken Villaverde.',
     'home-tax-payments': 'Panagbayad ti Buwis',
     'home-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'home-the-1889-redevelopment-created-a-grid-of-100':
       'Ti panagpasayaat idi 1889 ket nangaramid iti grid a 100 a kuadrado a bloke, tunggal maysa ket addaan dagup a kalawa a maysa nga ektarya, nga addaan kadagiti kalsada a mapan iti amianan-abagatan ken daya-laud.',
     'home-total-municipal-area': 'Dagup a Kalawa ti Munisipalidad',
     'home-urban-planning': 'Panagplano ti Ili',
-    'home-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'home-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'home-view-all': 'Kitaen Amin',
     'home-view-all-officials': 'Kitaen All Dagiti opisyal',
-    'home-view-villasis-on-openstreetmap': 'Kitaen Villasis on OpenStreetMap',
+    'home-view-santotomas-on-openstreetmap': 'Kitaen Santo Tomas on OpenStreetMap',
     'home-view-statistics': 'Kitaen ti dagiti Estadistika',
     'home-villaverde': 'Villaverde',
-    'home-weather-and-map-of-villasis': 'Weather and Mapa of Villasis',
+    'home-weather-and-map-of-santotomas': 'Weather and Mapa of Santo Tomas',
     'hrm-10-minutes': '10 minuto',
     'hrm-105-days-for-female-employees': '105 aldaw para iti dagiti babaeng empleyado',
     'hrm-12-days': '1-2 aldaw',
@@ -15879,8 +15879,8 @@ const translations = {
     'hrm-education': 'Edukasion',
     'hrm-employee-id': 'Empleado ID',
     'hrm-employee-id-for-current-employees': 'Empleado ID (for agdama dagiti empleado)',
-    'hrm-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'hrm-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'hrm-environment': 'Aglawlaw',
     'hrm-fee-free': 'Bayad: Libre',
     'hrm-fee-free-for-current-employees': 'Bayad: Libre for agdama dagiti empleado',
@@ -15902,7 +15902,7 @@ const translations = {
     'hrm-hrmo-staff': 'HRMO Kawani',
     'hrm-human-resource-management-section': 'Panagtaripato ti Tao a Rekurso Seksion',
     'hrm-human-resource-management-section-mayors-office':
-      'Panagtaripato ti Tao a Rekurso Seksion, Opisina ti Mayor, Munisipalidad, Villasis, Pangasinan',
+      'Panagtaripato ti Tao a Rekurso Seksion, Opisina ti Mayor, Munisipalidad, Santo Tomas, Pangasinan',
     'hrm-important-notes': 'Napateg a Paammo',
     'hrm-infrastructure': 'Imprastraktura',
     'hrm-issuance-of-certificate-of-employment': 'Panagipaay ti Sertipiko ti Trabaho',
@@ -15918,7 +15918,7 @@ const translations = {
     'hrm-leave-processing': 'Panagproseso ti Leave',
     'hrm-leave-type': 'Uri ti Leave',
     'hrm-legislative': 'Lehislatura',
-    'hrm-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'hrm-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'hrm-location': 'Lokasion',
     'hrm-maternity-leave': 'Maternity Leave',
     'hrm-mayors-office': 'Opisina ti Mayor',
@@ -15933,7 +15933,7 @@ const translations = {
     'hrm-office-personnel': 'Dagiti Tauhan ti Opisina',
     'hrm-official-certification-of-current-or-previous':
       'Opisial certification of agdama or napalabas employment status',
-    'hrm-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'hrm-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'hrm-official-record-of-employment-history-for-lgu':
       'Opisyal na rekord ti kasaysayan ti trabaho para iti dagiti empleyado ti LGU',
     'hrm-official-statement-of-accumulated-leave-credits':
@@ -16015,8 +16015,8 @@ const translations = {
     'infra-cmci-dti-portal': 'CMCI DTI Portal',
     'infra-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'infra-education': 'Edukasion',
-    'infra-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'infra-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'infra-engineering-services': 'Dagiti Serbisio iti Inhinyeria',
     'infra-environment': 'Aglawlaw',
     'infra-fee': 'Bayad:',
@@ -16024,12 +16024,12 @@ const translations = {
     'infra-health': 'Salun-at',
     'infra-home': 'Pagtaengan',
     'infra-infrastructure': 'Imprastraktura',
-    'infra-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'infra-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'infra-municipal-engineering-office': 'Opisina ti Inhinyero ti Munisipalidad',
     'infra-municipal-general-services-office': 'Opisina ti Sapasap a Serbisio ti Munisipalidad',
     'infra-municipal-planning-development': 'Munisipal Planning & Development',
     'infra-occupancy-permit': 'Permit ti Panagnaed',
-    'infra-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'infra-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'infra-open-data-philippines': 'Open Data Philippines',
     'infra-ordinance-framework': 'Balangkas ti Ordinansa',
     'infra-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -16079,8 +16079,8 @@ const translations = {
     'leg-detailed-discussion-and-debate-on-the-proposed':
       'Detalyadong talakayan ken debate iti iminumungkahing ordinansa',
     'leg-education': 'Edukasion',
-    'leg-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'leg-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'leg-environment': 'Aglawlaw',
     'leg-expressions-of-the-legislative-bodys-will-or':
       "Expressions ti ti legislative body's ay wenno opinion iti tiyak na dagiti usapin, often used para iti commendations, dagiti kiddaw, wenno patakaran positions.",
@@ -16119,7 +16119,7 @@ const translations = {
       'Ti ordinansa ay nagkakabisa ken ipinapatupad iti loob ti munisipyo',
     'leg-ordinances': 'Dagiti Ordinansa',
     'leg-ordinances-and-resolutions-of-the-sangguniang':
-      'Dagiti ordinansa ken resolusion ti Sangguniang Bayan ti Villasis',
+      'Dagiti ordinansa ken resolusion ti Sangguniang Bayan ti Santo Tomas',
     'leg-posting-publication': 'Panag-post / Publikasyon',
     'leg-posting-transmittal': 'Panag-post / Transmittal',
     'leg-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -16201,7 +16201,7 @@ const translations = {
     'magri-certification-of-farm-location-and-area-cultivated':
       'Sertipikasion ti lokasion ti bukid ken lugar na sinasaka',
     'magri-certification-that-individual-is-a-registered':
-      'Sertipikasion na ti indibidwal ay isang rehistradong mannalon iti Villasis',
+      'Sertipikasion na ti indibidwal ay isang rehistradong mannalon iti Santo Tomas',
     'magri-certifications': 'Dagiti Sertipikasion',
     'magri-certified-seeds-distribution': 'Nasertipikaran Seeds Distribution',
     'magri-citizens-charter': "Citizen's Charter",
@@ -16230,13 +16230,13 @@ const translations = {
     'magri-distribution-of-tilapia-carp-and-other-fingerlings':
       'Panagipakat ti dagiti tilapia, karpa, ken iba pang fingerling',
     'magri-education': 'Edukasion',
-    'magri-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'magri-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'magri-environment': 'Aglawlaw',
     'magri-farm-location-certification': 'Sertipikasion ti Lokasion ti Bukid',
     'magri-farm-machinery-services': 'Farm Machinery Dagiti serbisio',
     'magri-farm-registration-certifications-and-agricultural':
-      'Panagparehistro ti bukid, dagiti sertipikasion, ken dagiti programang agrikultural para iti dagiti mannalon ti Villasis',
+      'Panagparehistro ti bukid, dagiti sertipikasion, ken dagiti programang agrikultural para iti dagiti mannalon ti Santo Tomas',
     'magri-farmer-certification': 'Sertipikasion ti Mannalon',
     'magri-farmers-field-school': 'Eskuelaan iti Bukid ti dagiti Mannalon',
     'magri-farmers-organization': 'Organisasyon ti dagiti Mannalon',
@@ -16270,7 +16270,7 @@ const translations = {
     'magri-land-title-tax-declaration-lease-contract':
       'Land Title / Tax Declaration / Kontrata ti Panagabang',
     'magri-legislative': 'Lehislatura',
-    'magri-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'magri-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'magri-linkage-to-organic-markets-and-buyers':
       'Koneksyon iti dagiti organikong tiendaan ken mamimili',
     'magri-livestock': 'Dagiti Hayop',
@@ -16287,14 +16287,14 @@ const translations = {
     'magri-mun-agriculture': 'Mun. Agrikultura',
     'magri-municipal-agriculture-office': 'Opisina ti Agrikultura ti Munisipalidad',
     'magri-municipal-agriculture-office-municipal-hall':
-      'Departamento ti Agrikultura ti Munisipalidad Opisina, Munisipalidad, Villasis, Pangasinan',
+      'Departamento ti Agrikultura ti Munisipalidad Opisina, Munisipalidad, Santo Tomas, Pangasinan',
     'magri-municipal-hall': 'Munisipio',
     'magri-no-payment-required': 'No Panagbayad Kasapulan',
     'magri-office': 'Opisina',
     'magri-office-information': 'Impormasion ti Opisina',
     'magri-official-certifications-issued-by-the-municipal':
       'Dagiti opisyal na sertipikasyon na ibinibigay ti Opisina ti Agrikultura ti Munisipalidad',
-    'magri-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'magri-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'magri-official-production-records-for-loan-and':
       'Dagiti opisyal na rekord ti produksyon para iti layunin ti pautang ken seguro',
     'magri-old-rsbsa-form-reference-number': 'Daan RSBSA Form / Reference Number',
@@ -16361,8 +16361,8 @@ const translations = {
       'Suporta para iti dagiti kasanayan iti organikong pagsasaka ken sertipikasion',
     'magri-support-for-pgs-and-thirdparty-organic':
       'Suporta para iti PGS ken third-party na organikong sertipikasion',
-    'magri-support-programs-for-corn-farmers-in-villasis':
-      'Dagiti programa ti suporta para iti dagiti mannalon ti mais iti Villasis',
+    'magri-support-programs-for-corn-farmers-in-santotomas':
+      'Dagiti programa ti suporta para iti dagiti mannalon ti mais iti Santo Tomas',
     'magri-support-programs-for-rice-farmers-under-the-rice':
       'Dagiti programa ti suporta para iti dagiti mannalon ti bigas iti ilalim ti Rice Competitiveness Enhancement Fund (RCEF)',
     'magri-support-services-for-fisherfolk-and-aquaculture':
@@ -16438,8 +16438,8 @@ const translations = {
     'market-duration': 'Kaatiddog',
     'market-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'market-education': 'Edukasion',
-    'market-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'market-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'market-entrance-fees': 'Dagiti Bayad iti Pagpasok',
     'market-entrance-fees-are-based-on-goods-being-sold':
       'Ti dagiti bayad iti pagpasok ay batay iti dagiti kalakal na ibinebenta',
@@ -16483,7 +16483,7 @@ const translations = {
     'market-key-personnel-handling-public-market-services':
       'Key tauhan handling publiko market dagiti serbisio',
     'market-legislative': 'Lehislatura',
-    'market-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'market-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'market-location': 'Lokasion',
     'market-market-clearance': 'Clearance ti Tiendaan',
     'market-market-collector': 'Kolektor ti Tiendaan',
@@ -16495,7 +16495,7 @@ const translations = {
     'market-office-head': 'Pinuno ti Opisina',
     'market-office-information': 'Impormasion ti Opisina',
     'market-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'market-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'market-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'market-open-data-philippines': 'Open Data Philippines',
     'market-ordinance-framework': 'Balangkas ti Ordinansa',
     'market-other-merchandise': 'Iba pang Paninda',
@@ -16527,8 +16527,8 @@ const translations = {
     'market-secure-and-fill-out-public-market-complaint-form':
       'Natalged and punuan out Publiko a Tiendaan reklamo form and isumite to the Market Supervisor',
     'market-seedo-head': 'SEEDO Puno',
-    'market-seedo-office-public-market-villasis-pangasinan':
-      'SEEDO Opisina, Publiko a Tiendaan, Villasis, Pangasinan',
+    'market-seedo-office-public-market-santotomas-pangasinan':
+      'SEEDO Opisina, Publiko a Tiendaan, Santo Tomas, Pangasinan',
     'market-seedo-public-market': 'SEEDO - Publiko a Tiendaan',
     'market-select-a-service-to-view-the-detailed-process-and':
       'Agpili ti serbisio tapno makita ti detalyado a proseso ken dagiti kasapulan',
@@ -16601,8 +16601,8 @@ const translations = {
     'mbudget-documents-required': 'Dagiti Dokumento a Kasapulan',
     'mbudget-duration': 'Kaatiddog',
     'mbudget-education': 'Edukasion',
-    'mbudget-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mbudget-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mbudget-ensure-all-documents-are-complete-before':
       'Ensure lahat ti dagiti dokumento ay kumpletong baro panagisumite',
     'mbudget-environment': 'Aglawlaw',
@@ -16618,15 +16618,15 @@ const translations = {
     'mbudget-key-personnel-handling-budget-office-services':
       'Key tauhan handling budget opisina dagiti serbisio',
     'mbudget-legislative': 'Lehislatura',
-    'mbudget-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mbudget-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mbudget-local-school-board-ordinance': 'Lokal School Lupon Ordinansa',
     'mbudget-location': 'Lokasion',
     'mbudget-marcial-l-ramos-cpa': 'Marcial L. Ramos, CPA',
     'mbudget-melisa-claire-leal': 'Melisa Claire Leal',
     'mbudget-mun-budget': 'Mun. Badyet',
     'mbudget-municipal-budget-office': 'Opisina ti Badyet ti Munisipalidad',
-    'mbudget-municipal-budget-office-municipal-hall-villasis':
-      'Munisipal Opisina ti Badyet, Munisipalidad, Villasis, Pangasinan',
+    'mbudget-municipal-budget-office-municipal-hall-santotomas':
+      'Munisipal Opisina ti Badyet, Munisipalidad, Santo Tomas, Pangasinan',
     'mbudget-municipal-budget-officer': 'Opisial ti Badyet ti Munisipalidad',
     'mbudget-municipal-hall': 'Munisipio',
     'mbudget-obligation-request': 'Kiddaw ti Obligasyon',
@@ -16638,7 +16638,7 @@ const translations = {
     'mbudget-office': 'Opisina',
     'mbudget-office-information': 'Impormasion ti Opisina',
     'mbudget-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mbudget-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mbudget-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mbudget-official-receipt': 'Opisial a Resibo',
     'mbudget-open-data-philippines': 'Open Data Philippines',
     'mbudget-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -16767,8 +16767,8 @@ const translations = {
     'mc-duration': 'Kaatiddog',
     'mc-edgar-mc': 'Edgar Mc',
     'mc-education': 'Edukasion',
-    'mc-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mc-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mc-environment': 'Aglawlaw',
     'mc-fee': 'Bayad',
     'mc-fifteen-15-days': 'labinlimang (15) aldaw',
@@ -16776,7 +16776,7 @@ const translations = {
       'Suroten these steps to agparehistro your kasar sertipiko',
     'mc-for-delayed-registration': 'For Nailadaw a Panagparehistro',
     'mc-for-engaged-couples-intending-to-get-married-in':
-      'Para iti dagiti magkasintahang nagbabalak magpakasal iti Villasis',
+      'Para iti dagiti magkasintahang nagbabalak magpakasal iti Santo Tomas',
     'mc-for-timely-registration-within-1530-days':
       'Para iti Napapanahong Panagparehistro (Sa Loob ti 15/30 Aldaw)',
     'mc-forms-for-marriage-license-application': 'Dagiti form for kasar lisensia aplikasion',
@@ -16801,18 +16801,18 @@ const translations = {
     'mc-issuance-of-the-marriage-license': 'Issuance of the kasar lisensia',
     'mc-juvy': 'Juvy',
     'mc-legislative': 'Lehislatura',
-    'mc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mc-license-validity': 'Bisa ti Lisensia',
     'mc-local-civil-registrar': 'Lokal a Civil Registrar',
     'mc-marriage-certificate-local-registration': 'Sertipiko ti Panagkasar (Local Registration)',
     'mc-mswdo-staff': 'MSWDO Kawani',
     'mc-mto-collection-officer': 'MTO Collection Opisyal',
-    'mc-municipal-hall-2nd-floor-villasis-pangasinan':
-      'Munisipalidad, Maikadua a Kadsaaran Villasis, Pangasinan',
+    'mc-municipal-hall-2nd-floor-santotomas-pangasinan':
+      'Munisipalidad, Maikadua a Kadsaaran Santo Tomas, Pangasinan',
     'mc-nationwide': 'Buong Bansa',
     'mc-need-help': 'Kasapulan Tulong?',
     'mc-office-information': 'Impormasion ti Opisina',
-    'mc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mc-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mc-official-receipt': 'Opisial a Resibo',
     'mc-oliver-receiving-officer': 'Oliver - Receiving Opisyal',
     'mc-open-data-philippines': 'Open Data Philippines',
@@ -16949,8 +16949,8 @@ const translations = {
       'I-download the kasar lisensia aplikasion form',
     'mcr-duration': 'Kaatiddog',
     'mcr-education': 'Edukasion',
-    'mcr-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mcr-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mcr-environment': 'Aglawlaw',
     'mcr-fee': 'Bayad',
     'mcr-fee-per-copy': 'Bayad tunggal Kopia',
@@ -16971,7 +16971,7 @@ const translations = {
     'mcr-legal-capacity-to-contract-marriage-from-embassy':
       'Legal na Kakayahang Mag-asawa manipud iti Embahada',
     'mcr-legislative': 'Lehislatura',
-    'mcr-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mcr-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mcr-location': 'Lokasion',
     'mcr-marriage-certificate': 'Sertipiko ti Kasar',
     'mcr-marriage-certificate-of-parents-if-legitimate':
@@ -16992,7 +16992,7 @@ const translations = {
     'mcr-municipal-civil-registrar': 'Civil Registrar ti Munisipalidad',
     'mcr-municipal-civil-registrars-office': 'Munisipal Opisina ti Sibil a Rehistrador',
     'mcr-municipal-civil-registrars-office-2nd-floor':
-      'Munisipal Opisina ti Sibil a Rehistrador, Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
+      'Munisipal Opisina ti Sibil a Rehistrador, Maikadua a Kadsaaran, Munisipalidad, Santo Tomas, Pangasinan',
     'mcr-municipal-hall-2f': 'Munisipal Hall, 2F',
     'mcr-nbipolice-clearance': 'NBI/Police Clearance',
     'mcr-negative-certification-from-psa': 'Negatibong Sertipikasion manipud iti PSA',
@@ -17003,7 +17003,7 @@ const translations = {
     'mcr-office-head': 'Pinuno ti Opisina',
     'mcr-office-information': 'Impormasion ti Opisina',
     'mcr-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mcr-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mcr-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mcr-official-receipt': 'Opisial a Resibo',
     'mcr-open-data-philippines': 'Open Data Philippines',
     'mcr-order-of-payment': 'Order of Panagbayad',
@@ -17030,11 +17030,11 @@ const translations = {
     'mcr-ra-9048-clerical-error-correction': 'RA 9048 - Panagkorehir ti Klerikal na Error',
     'mcr-register-births-and-deaths-within-30-days-to':
       'Irehistro ti dagiti kapanganakan ken pagkamatay iti loob ti 30 aldaw upang maiwasan ti dagiti multa',
-    'mcr-registration-of-birth-for-children-born-in-villasis':
-      'Panagparehistro ti kapanganakan para iti dagiti batang ipinanganak iti Villasis, Pangasinan',
+    'mcr-registration-of-birth-for-children-born-in-santotomas':
+      'Panagparehistro ti kapanganakan para iti dagiti batang ipinanganak iti Santo Tomas, Pangasinan',
     'mcr-registration-of-death': 'Registration of Ipapatay',
     'mcr-registration-of-death-for-persons-who-died-in':
-      'Panagparehistro ti pagkamatay para iti dagiti taong namatay iti Villasis, Pangasinan',
+      'Panagparehistro ti pagkamatay para iti dagiti taong namatay iti Santo Tomas, Pangasinan',
     'mcr-registration-of-live-birth': 'Panagparehistro ti Kapanganakan',
     'mcr-registration-of-marriage': 'Registration of Kasar',
     'mcr-registration-officer': 'Opisyal ti Panagparehistro',
@@ -17043,7 +17043,7 @@ const translations = {
     'mcr-representatives-must-have-authorization-letter':
       'Ti dagiti pannakabagi ay dapat may sulat ti awtorisasyon ken dagiti balidong ID',
     'mcr-request-for-certified-true-copies-of-civil':
-      'Agkiddaw for nasertipikaran pudno dagiti kopia of civil registry dagiti dokumento registered in Villasis',
+      'Agkiddaw for nasertipikaran pudno dagiti kopia of civil registry dagiti dokumento registered in Santo Tomas',
     'mcr-requirements': 'Dagiti Kasapulan',
     'mcr-resolution-framework': 'Balangkas ti Resolusion',
     'mcr-resources': 'Dagiti Rekurso',
@@ -17116,8 +17116,8 @@ const translations = {
     'mgs-duration': 'Kaatiddog',
     'mgs-education': 'Edukasion',
     'mgs-electricity': 'Koriente',
-    'mgs-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mgs-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mgs-environment': 'Aglawlaw',
     'mgs-equipment-accountability-is-strictly-enforced':
       'Ti pananagutan iti ramit ay mahigpit na ipinapatupad',
@@ -17141,7 +17141,7 @@ const translations = {
     'mgs-key-personnel-handling-general-services-operations':
       'Key tauhan handling sapasap dagiti serbisio operations',
     'mgs-legislative': 'Lehislatura',
-    'mgs-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mgs-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mgs-light-vehicle': 'Magaan na Lugan',
     'mgs-light-vehicles': 'Dagiti Magaan na Lugan',
     'mgs-location': 'Lokasion',
@@ -17155,13 +17155,13 @@ const translations = {
     'mgs-motorcycles': 'Dagiti Motorsiklo',
     'mgs-municipal-general-services-office': 'Opisina ti Sapasap a Serbisio ti Munisipalidad',
     'mgs-municipal-general-services-office-municipal-hall':
-      'Munisipal Opisina ti Sapasap a Serbisio, Munisipalidad, Villasis, Pangasinan',
+      'Munisipal Opisina ti Sapasap a Serbisio, Munisipalidad, Santo Tomas, Pangasinan',
     'mgs-municipal-hall': 'Munisipio',
     'mgs-none': 'Awan',
     'mgs-office': 'Opisina',
     'mgs-office-information': 'Impormasion ti Opisina',
     'mgs-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mgs-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mgs-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mgs-open-data-philippines': 'Open Data Philippines',
     'mgs-operators-pool': 'Pool ti dagiti Operator',
     'mgs-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -17237,8 +17237,8 @@ const translations = {
     'mgs-volunteer-with-us': 'Ag-volunteer kadakami',
     'mgs-water': 'Danum',
     'mpdo-12-days': '1-2 Aldaw',
-    'mpdo-2nd-floor-municipal-hall-villasis-pangasinan':
-      'Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
+    'mpdo-2nd-floor-municipal-hall-santotomas-pangasinan':
+      'Maikadua a Kadsaaran, Munisipalidad, Santo Tomas, Pangasinan',
     'mpdo-30-days': '30+ Aldaw',
     'mpdo-510-days': '5-10 Aldaw',
     'mpdo-8am-5pm': '8AM - 5PM',
@@ -17286,8 +17286,8 @@ const translations = {
     'mpdo-downloadable-resources': 'Dagiti Mai-download a Rekurso',
     'mpdo-duly-accomplished-application-form': 'Wastong napunang Application Form',
     'mpdo-education': 'Edukasion',
-    'mpdo-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mpdo-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mpdo-environment': 'Aglawlaw',
     'mpdo-environmental-compliance-certificate-if-required':
       'Sertipiko ti Panagtungpal iti Aglawlaw (if kasapulan)',
@@ -17310,7 +17310,7 @@ const translations = {
     'mpdo-land-use-reclassification': 'Daga Usaren Reclassification',
     'mpdo-latest-real-property-tax-receipt': 'Latest Buwis ti Kukua Resibo',
     'mpdo-legislative': 'Lehislatura',
-    'mpdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mpdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mpdo-location': 'Lokasion',
     'mpdo-locational-clearance': 'Locational Clearance',
     'mpdo-locational-clearance-is-required-before-building':
@@ -17321,7 +17321,7 @@ const translations = {
       'Opisina ti Panagplano ken Panagrang-ay ti Munisipalidad',
     'mpdo-office': 'Opisina',
     'mpdo-office-information': 'Impormasion ti Opisina',
-    'mpdo-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mpdo-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mpdo-ongoing': 'Agtultuloy',
     'mpdo-open-data-philippines': 'Open Data Philippines',
     'mpdo-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -17444,8 +17444,8 @@ const translations = {
     'mswdo-emergency-financial-assistance-for-various-needs':
       "Emergency na tulong pinansyal para iti iba't ibang pangangailangan",
     'mswdo-employment-facilitation-ef': 'Panagpasimple ti Trabaho (EF)',
-    'mswdo-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mswdo-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mswdo-enrollment-requirements': 'Dagiti Kasapulan iti Pagpapatala',
     'mswdo-environment': 'Aglawlaw',
     'mswdo-families-in-crisis-situations': 'Dagiti pamilya iti dagiti sitwasyon ti krisis',
@@ -17485,7 +17485,7 @@ const translations = {
     'mswdo-infrastructure': 'Imprastraktura',
     'mswdo-interest': 'Interes',
     'mswdo-legal-assistance': 'Tulong Legal',
-    'mswdo-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdo-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdo-livelihood': 'Kabuhayan',
     'mswdo-loan-amount': 'Halaga ti Pautang',
     'mswdo-location': 'Lokasion',
@@ -17495,7 +17495,7 @@ const translations = {
     'mswdo-medical-assistance': 'Tulong Medikal',
     'mswdo-microenterprise-development-md': 'Panagrang-ay ti Microenterprise (MD)',
     'mswdo-mswdo-head': 'MSWDO Puno',
-    'mswdo-mswdovillasisgovph': 'mswdo@villasis.gov.ph',
+    'mswdo-mswdosantotomasgovph': 'mswdo@santotomas-pangasinan.com',
     'mswdo-municipal-social-welfare-and-development-office':
       'Departamento ti Pakasaritaan ti Munisipalidad and Development Opisina',
     'mswdo-municipal-social-welfare-officer': 'Opisial ti Welfare Sosyal ti Munisipalidad',
@@ -17511,7 +17511,7 @@ const translations = {
     'mswdo-nutritious-snacks-and-meals-during-day-care-hours':
       'Masustansyang meryenda ken makan iti oras ti day care.',
     'mswdo-office-hours': 'Oras ti Opisina',
-    'mswdo-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mswdo-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mswdo-open-data-philippines': 'Open Data Philippines',
     'mswdo-ordinance-framework': 'Balangkas ti Ordinansa',
     'mswdo-parent-education-on-proper-nutrition-and-child':
@@ -17689,8 +17689,8 @@ const translations = {
     'mswdosvc-educational-assistance': 'Tulong Pang-edukasion',
     'mswdosvc-emergency-cases-are-given-priority':
       'Ti dagiti kaso ti emergency ay binibigyan ti prayoridad',
-    'mswdosvc-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'mswdosvc-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'mswdosvc-encoding-and-processing-of-pwd-id': 'Pag-encode ken panagproseso ti PWD ID',
     'mswdosvc-encoding-and-processing-of-senior-citizen-id':
       'Pag-encode ken panagproseso ti Senior Citizen ID',
@@ -17733,7 +17733,7 @@ const translations = {
       'Dagiti kangrunaan a tauhan na humahawak ti dagiti serbisio ti kagalingang panlipunan',
     'mswdosvc-legal-assistance-referral': 'Legal tulong referral',
     'mswdosvc-legislative': 'Lehislatura',
-    'mswdosvc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'mswdosvc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'mswdosvc-livelihood-assistance-programs': 'Livelihood tulong programs',
     'mswdosvc-location': 'Lokasion',
     'mswdosvc-medical-certificate-indicating-type-of-disability':
@@ -17743,8 +17743,8 @@ const translations = {
     'mswdosvc-medical-certificatehospital-bill-for-medical':
       'Medical Certificate/Hospital Bill (for medical tulong)',
     'mswdosvc-mswdo-head': 'MSWDO Puno',
-    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-villasis':
-      'MSWDO Opisina, Maikadua a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
+    'mswdosvc-mswdo-office-2nd-floor-municipal-hall-santotomas':
+      'MSWDO Opisina, Maikadua a Kadsaaran, Munisipalidad, Santo Tomas, Pangasinan',
     'mswdosvc-mswdo-services': 'Dagiti Serbisio ti MSWDO',
     'mswdosvc-municipal-hall-2nd-floor': 'Munisipal Hall, Maikadua a Kadsaaran',
     'mswdosvc-municipal-social-welfare-development-office':
@@ -17753,7 +17753,7 @@ const translations = {
     'mswdosvc-office-head-social-welfare-officer': 'Pinuno ti Opisina / Social Welfare Officer',
     'mswdosvc-office-information': 'Impormasion ti Opisina',
     'mswdosvc-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'mswdosvc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'mswdosvc-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'mswdosvc-open-data-philippines': 'Open Data Philippines',
     'mswdosvc-ordinance-framework': 'Balangkas ti Ordinansa',
     'mswdosvc-osca-focal-person': 'OSCA Focal Tao',
@@ -17769,7 +17769,7 @@ const translations = {
     'mswdosvc-processing-information': 'Impormasion ti Panagproseso',
     'mswdosvc-programs-and-services-for-womens-welfare-and':
       'Dagiti programa ken serbisio para iti kagalingan ken proteksyon ti dagiti kababaihan',
-    'mswdosvc-proof-of-residence-in-villasis': 'Patunay ti paninirahan iti Villasis',
+    'mswdosvc-proof-of-residence-in-santotomas': 'Patunay ti paninirahan iti Santo Tomas',
     'mswdosvc-provision-of-immediate-interventionassistance':
       'Panagipaay ti agarang interbensyon/tulong',
     'mswdosvc-public-safety': 'Kaligtasan Pampubliko',
@@ -17865,21 +17865,21 @@ const translations = {
     'news-cmci-dti-portal': 'CMCI DTI Portal',
     'news-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'news-education': 'Edukasion',
-    'news-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'news-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'news-environment': 'Aglawlaw',
-    'news-fetching-news-and-updates-from-villasis':
-      'Kinukuha ti dagiti damag ken update manipud iti Villasis.',
+    'news-fetching-news-and-updates-from-santotomas':
+      'Kinukuha ti dagiti damag ken update manipud iti Santo Tomas.',
     'news-freedom-of-information': 'Wayawaya ti Impormasion',
     'news-health': 'Salun-at',
     'news-home': 'Pagtaengan',
     'news-infrastructure': 'Imprastraktura',
-    'news-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'news-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'news-loading': 'Agkarkarga',
     'news-loading-news': 'Naglo-load ti damag...',
     'news-news': 'Damag',
     'news-news-updates': 'Damag ken dagiti Update',
-    'news-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'news-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'news-open-data-philippines': 'Open Data Philippines',
     'news-ordinance-framework': 'Balangkas ti Ordinansa',
     'news-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -17892,7 +17892,7 @@ const translations = {
     'news-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'news-social-services': 'Serbisio Sosyal',
     'news-stay-informed-about-the-latest-happenings-in':
-      'Agtalinaed a may kaalaman tungkol iti dagiti pinakabagong pangyayari iti Villasis',
+      'Agtalinaed a may kaalaman tungkol iti dagiti pinakabagong pangyayari iti Santo Tomas',
     'news-tax-payments': 'Panagbayad ti Buwis',
     'news-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'news-volunteer-with-us': 'Ag-volunteer kadakami',
@@ -17906,8 +17906,8 @@ const translations = {
     'officials-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'officials-education': 'Edukasion',
     'officials-elected-officials': 'Dagiti Nahalal nga Opisial',
-    'officials-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'officials-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'officials-environment': 'Aglawlaw',
     'officials-executive-branch': 'Ehekutibo a Sanga',
     'officials-freedom-of-information': 'Wayawaya ti Impormasion',
@@ -17925,13 +17925,13 @@ const translations = {
     'officials-hon-thomas-dave-c-santos': 'Hon. Thomas Dave C. Santos',
     'officials-hon-walter-d-savedra-sr': 'Hon. Walter D. Savedra, Sr.',
     'officials-infrastructure': 'Imprastraktura',
-    'officials-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'officials-mayorvillasisgovph': 'mayor@villasis.gov.ph',
+    'officials-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'officials-mayorsantotomasgovph': 'mayor@santotomas-pangasinan.com',
     'officials-meet-the-leaders-serving-the-municipality-of':
-      'Meet the leaders serving the Munisipalidad of Villasis',
+      'Meet the leaders serving the Munisipalidad of Santo Tomas',
     'officials-municipal-mayor': 'Mayor ti Munisipalidad',
     'officials-municipal-vice-mayor': 'Bise Mayor ti Munisipalidad',
-    'officials-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'officials-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'officials-open-data-philippines': 'Open Data Philippines',
     'officials-ordinance-framework': 'Balangkas ti Ordinansa',
     'officials-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -17947,10 +17947,10 @@ const translations = {
     'officials-social-services': 'Serbisio Sosyal',
     'officials-tax-payments': 'Panagbayad ti Buwis',
     'officials-terms-of-use': 'Dagiti Kondision ti Panagusar',
-    'officials-vicemayorvillasisgovph': 'vicemayor@villasis.gov.ph',
+    'officials-vicemayorsantotomasgovph': 'vicemayor@santotomas-pangasinan.com',
     'officials-volunteer-with-us': 'Ag-volunteer kadakami',
-    'offline-emergency-hotlines-villasis-pangasinan':
-      'Dagiti Emergency Hotline - Villasis, Pangasinan',
+    'offline-emergency-hotlines-santotomas-pangasinan':
+      'Dagiti Emergency Hotline - Santo Tomas, Pangasinan',
     'offline-fire-bfp': 'Apuy (BFP)',
     'offline-municipal-hall': 'Munisipio',
     'offline-police-pnp': 'Polis (PNP)',
@@ -17968,16 +17968,16 @@ const translations = {
     'ord-cmci-dti-portal': 'CMCI DTI Portal',
     'ord-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'ord-education': 'Edukasion',
-    'ord-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'ord-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'ord-environment': 'Aglawlaw',
     'ord-freedom-of-information': 'Wayawaya ti Impormasion',
     'ord-health': 'Salun-at',
     'ord-home': 'Pagtaengan',
     'ord-infrastructure': 'Imprastraktura',
     'ord-legislative': 'Lehislatura',
-    'ord-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'ord-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'ord-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'ord-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'ord-open-data-philippines': 'Open Data Philippines',
     'ord-ordinance-framework': 'Balangkas ti Ordinansa',
     'ord-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -17999,10 +17999,10 @@ const translations = {
     'privacy-agriculture': 'Agrikultura',
     'privacy-analytics-cookies': 'Dagiti Analytics Cookie:',
     'privacy-analytics-data': 'Datos ti Analytics:',
-    'privacy-bettervillasisorg-is-a-general-audience-website':
-      'Ti BetterVillasis.org ay isang website para iti pangkalahatang madla na nagbibigay ti civic na impormasion. Saan namin sinasadyang kinokolekta ti personal na impormasion manipud iti dagiti bata under 18 years ti age nang walang parental pahintulot.',
-    'privacy-bettervillasisorg-we-us-or-our-is-committed-to':
-      'BetterVillasis.org (\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"we,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"us,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" or \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"our\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\") is committed to protecting your privacy and ensuring the security of your personal impormasion. This Privacy Patakaran explains how we kolektaen, usaren, ipalgak, and safeguard your impormasion when you bisitaen our website.',
+    'privacy-bettersantotomasorg-is-a-general-audience-website':
+      'Ti BetterSantoTomas.org ay isang website para iti pangkalahatang madla na nagbibigay ti civic na impormasion. Saan namin sinasadyang kinokolekta ti personal na impormasion manipud iti dagiti bata under 18 years ti age nang walang parental pahintulot.',
+    'privacy-bettersantotomasorg-we-us-or-our-is-committed-to':
+      'BetterSantoTomas.org (\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"we,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"us,\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" or \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"our\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\") is committed to protecting your privacy and ensuring the security of your personal impormasion. This Privacy Patakaran explains how we kolektaen, usaren, ipalgak, and safeguard your impormasion when you bisitaen our website.',
     'privacy-blgf-portal': 'BLGF Portal',
     'privacy-browser-type-and-version': 'Uri ken bersyon ti browser',
     'privacy-business': 'Negosio',
@@ -18033,8 +18033,8 @@ const translations = {
     'privacy-education': 'Edukasion',
     'privacy-email-address-when-you-contact-us-or-submit':
       'Ag-email address (when you kontaken us or isumite feedback)',
-    'privacy-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'privacy-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'privacy-environment': 'Aglawlaw',
     'privacy-essential-cookies': 'Dagiti Mahahalagang Cookie:',
     'privacy-exercising-your-rights': 'Paggamit ti Iyong dagiti Karapatan',
@@ -18067,7 +18067,7 @@ const translations = {
     'privacy-legal-requirements': 'Legal Dagiti kasapulan:',
     'privacy-legislative': 'Lehislatura',
     'privacy-legitimate-interest': 'Legitimate Interes:',
-    'privacy-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'privacy-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'privacy-managing-cookies': 'Panagtaripato ti dagiti Cookie',
     'privacy-material-changes-may-be-announced-on-our-website':
       'Ti dagiti mahahalagang pagbabago ay maaaring ianunsyo iti aming website',
@@ -18076,7 +18076,7 @@ const translations = {
     'privacy-national-privacy-commission': 'Nailian Privacy Komisyon',
     'privacy-not': 'saan',
     'privacy-number-of-visitors-and-page-views': 'Bilang ti dagiti bisita ken page view',
-    'privacy-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'privacy-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'privacy-open-data-philippines': 'Open Data Philippines',
     'privacy-ordinance-framework': 'Balangkas ti Ordinansa',
     'privacy-our-website-may-contain-links-to-external':
@@ -18138,7 +18138,7 @@ const translations = {
     'privacy-under-the-data-privacy-act-of-2012-you-have-the':
       'Under ti Data Privacy Act ti 2012, ikaw ay maaari ti following dagiti karapatan regarding iyong personal na impormasion:',
     'privacy-volunteer-with-us': 'Ag-volunteer kadakami',
-    'privacy-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'privacy-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'privacy-we-collect-minimal-information-necessary-to':
       'We kolektaen minimal impormasion necessary to operate this civic platform effectively:',
     'privacy-we-do-not-sell-trade-or-rent-your-personal':
@@ -18220,8 +18220,8 @@ const translations = {
     'propdec-education': 'Edukasion',
     'propdec-effectivity-of-assessment': 'Effectivity of Panagpatasa',
     'propdec-effectivity-quarter-and-year': 'Quarter ken Tawen ti Bisa',
-    'propdec-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'propdec-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'propdec-environment': 'Aglawlaw',
     'propdec-estimated-economic-life': 'Tinatayang Buhay Pang-ekonomiya',
     'propdec-for-building-declaration': 'For Pasdek Declaration',
@@ -18231,7 +18231,7 @@ const translations = {
     'propdec-freedom-of-information': 'Wayawaya ti Impormasion',
     'propdec-full-name-of-owner': 'Naan-anay Name of Akinkukua',
     'propdec-government': 'Gobierno',
-    'propdec-ground-floor-municipal-hall-villasis': 'Umuna a Kadsaaran, Munisipalidad, Villasis',
+    'propdec-ground-floor-municipal-hall-santotomas': 'Umuna a Kadsaaran, Munisipalidad, Santo Tomas',
     'propdec-handles-property-assessment-tax-declaration-and':
       'Handles kukua panagpatasa, buwis declaration, and real kukua dagiti rekord.',
     'propdec-health': 'Salun-at',
@@ -18247,7 +18247,7 @@ const translations = {
     'propdec-land-declaration': 'Deklarasyon ti Daga',
     'propdec-land-tax-declaration': 'Daga Deklarasion ti Buwis',
     'propdec-legislative': 'Lehislatura',
-    'propdec-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'propdec-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'propdec-list-of-machineries-with-specifications':
       'Listahan ti dagiti Makinarya na may Detalye',
     'propdec-location': 'Lokasion',
@@ -18261,7 +18261,7 @@ const translations = {
     'propdec-occupancy-permit': 'Permit ti Panagnaed',
     'propdec-octtctcloa-no': 'OCT/TCT/CLOA No.',
     'propdec-office': 'Opisina',
-    'propdec-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'propdec-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'propdec-open-data-philippines': 'Open Data Philippines',
     'propdec-ordinance-framework': 'Balangkas ti Ordinansa',
     'propdec-owner-information': 'Impormasion ti Akinkukua',
@@ -18290,7 +18290,7 @@ const translations = {
     'propdec-tax-clearance-certificate': 'Tax Clearance Sertipiko',
     'propdec-tax-declaration': 'Deklarasion ti Buwis',
     'propdec-tax-declaration-form-for-real-property-assessment':
-      'Form ti tax declaration para iti panagpatasa ti tunay na kukua iti Villasis, Pangasinan',
+      'Form ti tax declaration para iti panagpatasa ti tunay na kukua iti Santo Tomas, Pangasinan',
     'propdec-tax-payments': 'Panagbayad ti Buwis',
     'propdec-tax-payments-2': 'Buwis ken Panagbayad',
     'propdec-taxableexempt-status': 'Katayuang Buwisable/Exempt',
@@ -18311,16 +18311,16 @@ const translations = {
     'reso-cmci-dti-portal': 'CMCI DTI Portal',
     'reso-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'reso-education': 'Edukasion',
-    'reso-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'reso-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'reso-environment': 'Aglawlaw',
     'reso-freedom-of-information': 'Wayawaya ti Impormasion',
     'reso-health': 'Salun-at',
     'reso-home': 'Pagtaengan',
     'reso-infrastructure': 'Imprastraktura',
     'reso-legislative': 'Lehislatura',
-    'reso-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'reso-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'reso-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'reso-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'reso-open-data-philippines': 'Open Data Philippines',
     'reso-ordinance-framework': 'Balangkas ti Ordinansa',
     'reso-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -18338,16 +18338,16 @@ const translations = {
     'reso-volunteer-with-us': 'Ag-volunteer kadakami',
     'safety-accessibility': 'Aksesibilidad',
     'safety-agriculture': 'Agrikultura',
-    'safety-bfp-villasis': 'BFP Villasis',
-    'safety-bfp-villasis-0936-062-0305': 'BFP Villasis 0936 062 0305',
+    'safety-bfp-santotomas': 'BFP Santo Tomas',
+    'safety-bfp-santotomas-0936-062-0305': 'BFP Santo Tomas 0936 062 0305',
     'safety-blgf-portal': 'BLGF Portal',
     'safety-business': 'Negosio',
     'safety-certificates': 'Dagiti Sertipiko',
     'safety-citizens-charter': "Citizen's Charter",
     'safety-cmci-dti-portal': 'CMCI DTI Portal',
     'safety-contribute-code-with-us': 'Ag-ambag ti code kadakami',
-    'safety-dilg-villasis': 'DILG Villasis',
-    'safety-dilg-villasis-0906-188-0868': 'DILG Villasis 0906 188 0868',
+    'safety-dilg-santotomas': 'DILG Santo Tomas',
+    'safety-dilg-santotomas-0906-188-0868': 'DILG Santo Tomas 0906 188 0868',
     'safety-disaster-assistance': 'Tulong iti Didigra',
     'safety-disaster-preparedness': 'Panagisagana iti Kalamidad',
     'safety-education': 'Edukasion',
@@ -18355,8 +18355,8 @@ const translations = {
     'safety-emergency-hotlines': 'Dagiti Emergency Hotline',
     'safety-emergency-response-and-disaster-preparedness':
       'Dagiti programa ti pagtugon iti emergency ken panagisagana iti didigra.',
-    'safety-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'safety-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'safety-environment': 'Aglawlaw',
     'safety-fee': 'Bayad:',
     'safety-for-emergencies-and-inquiries-contact-these':
@@ -18369,31 +18369,31 @@ const translations = {
     'safety-infrastructure': 'Imprastraktura',
     'safety-kabalikat-civicom': 'KABALIKAT Civicom',
     'safety-kabalikat-civicom-0905-447-1061': 'KABALIKAT Civicom 0905 447 1061',
-    'safety-lgu-villasis-facebook': 'LGU Villasis Facebook',
-    'safety-magro-villasis': 'MAGRO Villasis',
-    'safety-magro-villasis-0916-174-4979': 'MAGRO Villasis 0916 174 4979',
+    'safety-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
+    'safety-magro-santotomas': 'MAGRO Santo Tomas',
+    'safety-magro-santotomas-0916-174-4979': 'MAGRO Santo Tomas 0916 174 4979',
     'safety-mayors-office': 'Opisina ti Mayor',
     'safety-mayors-office-0917-595-1931': 'Opisina ti Mayor 0917 595 1931',
-    'safety-mdrrmo-villasis': 'MDRRMO Villasis',
-    'safety-mdrrmo-villasis-0926-383-3744': 'MDRRMO Villasis 0926 383 3744',
+    'safety-mdrrmo-santotomas': 'MDRRMO Santo Tomas',
+    'safety-mdrrmo-santotomas-0926-383-3744': 'MDRRMO Santo Tomas 0926 383 3744',
     'safety-medical': 'Medikal',
     'safety-medical-emergency-hotlines': 'Dagiti Medikal na Emergency Hotline',
     'safety-mmg-hospital': 'MMG Hospital',
     'safety-mmg-hospital-0947-498-1746': 'MMG Hospital 0947 498 1746',
-    'safety-mswdo-villasis': 'MSWDO Villasis',
-    'safety-mswdo-villasis-0916-284-0885': 'MSWDO Villasis 0916 284 0885',
-    'safety-nuvelco-villasis': 'NUVELCO Villasis',
-    'safety-nuvelco-villasis-0935-812-1081': 'NUVELCO Villasis 0935 812 1081',
+    'safety-mswdo-santotomas': 'MSWDO Santo Tomas',
+    'safety-mswdo-santotomas-0916-284-0885': 'MSWDO Santo Tomas 0916 284 0885',
+    'safety-nuvelco-santotomas': 'NUVELCO Santo Tomas',
+    'safety-nuvelco-santotomas-0935-812-1081': 'NUVELCO Santo Tomas 0935 812 1081',
     'safety-office': 'Opisina:',
-    'safety-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'safety-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'safety-open-data-philippines': 'Open Data Philippines',
     'safety-ordinance-framework': 'Balangkas ti Ordinansa',
     'safety-pdrrmo-n-vizcaya': 'PDRRMO N. Vizcaya',
     'safety-pdrrmo-n-vizcaya-0917-122-7150': 'PDRRMO N. Vizcaya 0917 122 7150',
     'safety-plt-hospital': 'PLT Hospital',
     'safety-plt-hospital-0920-833-5766': 'PLT Hospital 0920 833 5766',
-    'safety-pnp-villasis': 'PNP Villasis',
-    'safety-pnp-villasis-0927-400-8033': 'PNP Villasis 0927 400 8033',
+    'safety-pnp-santotomas': 'PNP Santo Tomas',
+    'safety-pnp-santotomas-0927-400-8033': 'PNP Santo Tomas 0927 400 8033',
     'safety-privacy-policy': 'Pagannurotan ti Pagkapribado',
     'safety-public-safety': 'Kaligtasan Pampubliko',
     'safety-public-safety-services': 'Publiko Safety Dagiti serbisio',
@@ -18405,8 +18405,8 @@ const translations = {
     'safety-relief-goods-and-evacuation-support': 'Dagiti relief goods ken suporta iti ebakwasyon',
     'safety-resolution-framework': 'Balangkas ti Resolusion',
     'safety-resources': 'Dagiti Rekurso',
-    'safety-rhu-villasis': 'RHU Villasis',
-    'safety-rhu-villasis-0967-910-3054': 'RHU Villasis 0967 910 3054',
+    'safety-rhu-santotomas': 'RHU Santo Tomas',
+    'safety-rhu-santotomas-0967-910-3054': 'RHU Santo Tomas 0967 910 3054',
     'safety-salubris-hospital': 'Salubris Hospital',
     'safety-salubris-hospital-0917-108-0452': 'Salubris Hospital 0917 108 0452',
     'safety-sangguniang-bayan': 'Sangguniang Bayan',
@@ -18441,8 +18441,8 @@ const translations = {
     'sitemap-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'sitemap-education': 'Edukasion',
     'sitemap-elected-officials': 'Dagiti Nahalal nga Opisial',
-    'sitemap-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'sitemap-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'sitemap-engineering-office': 'Opisina ti Inhinyero',
     'sitemap-environment': 'Aglawlaw',
     'sitemap-external-resources': 'Dagiti Panlabas na Mapagkukunan',
@@ -18459,17 +18459,17 @@ const translations = {
     'sitemap-infrastructure': 'Imprastraktura',
     'sitemap-legislative': 'Lehislatura',
     'sitemap-legislative-documents': 'Dagiti Dokumentong Lehislatibo',
-    'sitemap-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'sitemap-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'sitemap-local-civil-registrar': 'Lokal a Civil Registrar',
     'sitemap-main-navigation': 'Kangrunaan a Nabigasyon',
     'sitemap-municipal-offices': 'Dagiti Opisina ti Munisipalidad',
-    'sitemap-navigate-all-pages-and-services-of-better-villasis':
-      'Navigate all pages and dagiti serbisio of BetterVillasis',
+    'sitemap-navigate-all-pages-and-services-of-better-santotomas':
+      'Navigate all pages and dagiti serbisio of BetterSantoTomas',
     'sitemap-navigation': 'Nabigasyon',
     'sitemap-new-business-application': 'Baro Business Aplikasion',
     'sitemap-news': 'Damag',
-    'sitemap-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
-    'sitemap-official-villasis-website': 'Opisial Villasis Website',
+    'sitemap-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
+    'sitemap-official-santotomas-website': 'Opisial Santo Tomas Website',
     'sitemap-online-payment-order': 'Online Panagbayad Order',
     'sitemap-online-services': 'Dagiti Online na Serbisio',
     'sitemap-open-data-philippines': 'Open Data Philippines',
@@ -18551,8 +18551,8 @@ const translations = {
     'slaughter-duration': 'Kaatiddog',
     'slaughter-economic-enterprise-development-office': 'Economic Enterprise & Development Opisina',
     'slaughter-education': 'Edukasion',
-    'slaughter-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'slaughter-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'slaughter-environment': 'Aglawlaw',
     'slaughter-facility-maintenance': 'Panagtaginayon ti Pasilidad',
     'slaughter-fee': 'Bayad',
@@ -18575,7 +18575,7 @@ const translations = {
     'slaughter-large': 'Dakkel',
     'slaughter-large-cattle-registration-certificate': 'Dakkel Cattle Registration Sertipiko',
     'slaughter-legislative': 'Lehislatura',
-    'slaughter-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'slaughter-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'slaughter-location': 'Lokasion',
     'slaughter-meat-inspection-certificate-is-required-for-meat':
       'Meat Inspeksion Sertipiko is kasapulan for meat transport',
@@ -18586,7 +18586,7 @@ const translations = {
     'slaughter-office-head': 'Pinuno ti Opisina',
     'slaughter-office-information': 'Impormasion ti Opisina',
     'slaughter-office-personnel': 'Dagiti Tauhan ti Opisina',
-    'slaughter-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'slaughter-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'slaughter-open-data-philippines': 'Open Data Philippines',
     'slaughter-operations-management': 'Panagtaripato ti Operasyon',
     'slaughter-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -18613,8 +18613,8 @@ const translations = {
     'slaughter-see-fee-schedule': 'See bayad schedule',
     'slaughter-seedo-head': 'SEEDO Puno',
     'slaughter-seedo-slaughterhouse': 'SEEDO - Pagpartian',
-    'slaughter-seedo-slaughterhouse-villasis-pangasinan':
-      'SEEDO Pagpartian, Villasis, Pangasinan',
+    'slaughter-seedo-slaughterhouse-santotomas-pangasinan':
+      'SEEDO Pagpartian, Santo Tomas, Pangasinan',
     'slaughter-select-a-service-to-view-the-detailed-process':
       'Select a serbisio to kitaen the detailed iproseso, dagiti kasapulan, and dagiti bayad',
     'slaughter-services': 'Dagiti Serbisio',
@@ -18664,17 +18664,17 @@ const translations = {
     'social-cmci-dti-portal': 'CMCI DTI Portal',
     'social-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'social-education': 'Edukasion',
-    'social-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'social-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'social-environment': 'Aglawlaw',
     'social-fee': 'Bayad:',
     'social-freedom-of-information': 'Wayawaya ti Impormasion',
     'social-health': 'Salun-at',
     'social-home': 'Pagtaengan',
     'social-infrastructure': 'Imprastraktura',
-    'social-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'social-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'social-mswdo-services': 'Dagiti Serbisio ti MSWDO',
-    'social-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'social-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'social-open-data-philippines': 'Open Data Philippines',
     'social-ordinance-framework': 'Balangkas ti Ordinansa',
     'social-privacy-policy': 'Pagannurotan ti Pagkapribado',
@@ -18731,8 +18731,8 @@ const translations = {
     'stats-economic-sectors': 'Dagiti Sektor ti Ekonomiya',
     'stats-economy': 'Ekonomiya',
     'stats-education': 'Edukasion',
-    'stats-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'stats-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'stats-environment': 'Aglawlaw',
     'stats-finance': 'Pananalapi',
     'stats-financial-standing-for-fiscal-year-2023':
@@ -18758,11 +18758,11 @@ const translations = {
     'stats-key-indicators-trend-20162024':
       'Trend ti dagiti Kangrunaan a Tagapagpahiwatig (2016-2024)',
     'stats-lactawan': 'Lactawan',
-    'stats-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'stats-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'stats-local-4055': 'Lokal 40.55%',
     'stats-municipal-data': 'Datos ti Munisipalidad',
     'stats-municipal-income': 'Kita ti Munisipalidad',
-    'stats-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'stats-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'stats-ordinance-framework': 'Balangkas ti Ordinansa',
     'stats-osmea': 'Osmeña',
     'stats-overview': 'Pangkabuklan',
@@ -18792,7 +18792,7 @@ const translations = {
     'stats-sitemap': 'Mapa ti Site',
     'stats-skip-to-main-content': 'Lumaktaw iti kangrunaan a linaon',
     'stats-social-services': 'Serbisio Sosyal',
-    'stats-villasis-competitive-index': 'Competitive Index ti Villasis',
+    'stats-santotomas-competitive-index': 'Competitive Index ti Santo Tomas',
     'stats-tax-payments': 'Panagbayad ti Buwis',
     'stats-terms-of-use': 'Dagiti Kondision ti Panagusar',
     'stats-trade-amp-commerce': 'Kalakalan ken Komersyo',
@@ -18812,8 +18812,8 @@ const translations = {
     'svc-cmci-dti-portal': 'CMCI DTI Portal',
     'svc-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'svc-education': 'Edukasion',
-    'svc-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'svc-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'svc-environment': 'Aglawlaw',
     'svc-freedom-of-information': 'Wayawaya ti Impormasion',
     'svc-getting-married': 'Pagpapakasal',
@@ -18822,9 +18822,9 @@ const translations = {
     'svc-health': 'Salun-at',
     'svc-home': 'Pagtaengan',
     'svc-infrastructure': 'Imprastraktura',
-    'svc-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'svc-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'svc-need-financial-help': 'Kasapulan Financial Tulong',
-    'svc-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'svc-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'svc-open-data-philippines': 'Open Data Philippines',
     'svc-ordinance-framework': 'Balangkas ti Ordinansa',
     'svc-person-with-disability': 'Tao nga Addaan Kapansanan',
@@ -18852,21 +18852,21 @@ const translations = {
     'tax-cmci-dti-portal': 'CMCI DTI Portal',
     'tax-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'tax-education': 'Edukasion',
-    'tax-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'tax-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'tax-environment': 'Aglawlaw',
     'tax-freedom-of-information': 'Wayawaya ti Impormasion',
     'tax-health': 'Salun-at',
     'tax-home': 'Pagtaengan',
     'tax-infrastructure': 'Imprastraktura',
-    'tax-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'tax-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'tax-municipal-accounting-office': 'Opisina ti Accounting ti Munisipalidad',
     'tax-municipal-assessors-office': 'Opisina ti Assessor ti Munisipalidad',
     'tax-municipal-budget-office': 'Opisina ti Badyet ti Munisipalidad',
     'tax-municipal-treasurers-office': 'Opisina ti Tesorero ti Munisipalidad',
     'tax-obligation-requests-barangay-budget-review-and':
       'Obligation dagiti kiddaw, barangay budget repasuen, and SEF budget preparation',
-    'tax-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'tax-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'tax-online-payment-order': 'Online Panagbayad Order',
     'tax-open-data-philippines': 'Open Data Philippines',
     'tax-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -18907,7 +18907,7 @@ const translations = {
     'terms-all-information-on-this-website-is-provided-as-is':
       'Ti amin nga impormasion iti daytoy a website ket maipaay a \\\\\\"AS IS\\\\\\" nga awan ti warranty ti aniaman a kita, hayag man wenno ipinahiwatig. Karaman ditoy ngem saan a limitado iti:',
     'terms-although-volunteers-aim-to-keep-the-website':
-      'Bagaman naglalayong panatilihing accessible iti functional ti website ti dagiti boluntaryo, Saan magagarantiya ti BetterVillasis.org na ti website ay magiging:',
+      'Bagaman naglalayong panatilihing accessible iti functional ti website ti dagiti boluntaryo, Saan magagarantiya ti BetterSantoTomas.org na ti website ay magiging:',
     'terms-any-bugs-viruses-or-other-harmful-components':
       'Any bugs, viruses, or sabali harmful components transmitted through the site',
     'terms-any-errors-omissions-or-outdated-information':
@@ -18917,16 +18917,16 @@ const translations = {
     'terms-any-loss-corruption-or-disclosure-of-data-or':
       'Any loss, corruption, or disclosure of datos or impormasion',
     'terms-as-a-volunteerrun-initiative-this-website-does':
-      'Bilang isang inisyatibang pinapatakbo ti dagiti boluntaryo, ti website na ito ay saan pumapalit iti dagiti opisyal na channel ti pamahalaan. Residents iti stakeholders ay encouraged iti conduct kanilang own independent research iti beripikasyon ti lahat ti impormasion found here iti iti consult opisyal na LGU Villasis dagiti opisina iti government dagiti ahensya kapag making important decisions.',
+      'Bilang isang inisyatibang pinapatakbo ti dagiti boluntaryo, ti website na ito ay saan pumapalit iti dagiti opisyal na channel ti pamahalaan. Residents iti stakeholders ay encouraged iti conduct kanilang own independent research iti beripikasyon ti lahat ti impormasion found here iti iti consult opisyal na LGU Santo Tomas dagiti opisina iti government dagiti ahensya kapag making important decisions.',
     'terms-as-is-disclaimer':
       '\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\"As Is\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\" Disclaimer',
     'terms-available-or-accessible-at-all-times': 'Magun-od or magun-od at all times',
-    'terms-bettervillasisorg-is-a-civic-platform-dedicated-to':
-      'Ti BetterVillasis.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Villasis iti pamamagitan ti panagipaay ti transparent na access iti ti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Villasis.',
-    'terms-bettervillasisorg-provides-public-domain':
-      'Ti BetterVillasis.org ay nagbibigay ti impormasion iti pampublikong domain upang suportahan ti civic engagement, transparency, iti maaari kaalamang pakikilahok iti lokal na governance.',
-    'terms-bettervillasisorg-values-accuracy-public-safety-and':
-      'Pinahahalagahan ti BetterVillasis.org ti katumpakan, kaligtasan ti publiko, iti paggalang iti dagiti karapatan. Sa kabila ti dagiti pagsisikap na maaari mabuting layunin, ti ilang nilalaman ay maaaringcome outdated, incomplete, wenno raise legitimate dagiti alalahanin.',
+    'terms-bettersantotomasorg-is-a-civic-platform-dedicated-to':
+      'Ti BetterSantoTomas.org ay isang civic platform na nakatuon iti panagipaay-kapangyarihan iti dagiti tao ti Santo Tomas iti pamamagitan ti panagipaay ti transparent na access iti ti dagiti serbisio, dagiti programa, iti pampublikong funds ti LGU Santo Tomas.',
+    'terms-bettersantotomasorg-provides-public-domain':
+      'Ti BetterSantoTomas.org ay nagbibigay ti impormasion iti pampublikong domain upang suportahan ti civic engagement, transparency, iti maaari kaalamang pakikilahok iti lokal na governance.',
+    'terms-bettersantotomasorg-values-accuracy-public-safety-and':
+      'Pinahahalagahan ti BetterSantoTomas.org ti katumpakan, kaligtasan ti publiko, iti paggalang iti dagiti karapatan. Sa kabila ti dagiti pagsisikap na maaari mabuting layunin, ti ilang nilalaman ay maaaringcome outdated, incomplete, wenno raise legitimate dagiti alalahanin.',
     'terms-blgf-portal': 'BLGF Portal',
     'terms-business': 'Negosio',
     'terms-by-accessing-and-using-this-website-you':
@@ -18963,8 +18963,8 @@ const translations = {
     'terms-editorial-decisions-about-content-rest-with-the':
       'Editorial decisions about content rest with the website team, guided by publiko interes and civic responsibility.',
     'terms-education': 'Edukasion',
-    'terms-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'terms-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'terms-environment': 'Aglawlaw',
     'terms-errorfree-or-uninterrupted': 'Awan ti error wenno walang pagkaantala',
     'terms-external-references': 'Dagiti Panlabas na Sanggunian',
@@ -18982,7 +18982,7 @@ const translations = {
       'Ganap na tugma iti lahat ti device, browser, wenno assistive technology',
     'terms-governing-law': 'Mangituray a Linteg',
     'terms-government': 'Gobierno',
-    'terms-guidelines-for-using-bettervillasisorg': 'Dagiti giya for using BetterVillasis.org',
+    'terms-guidelines-for-using-bettersantotomasorg': 'Dagiti giya for using BetterSantoTomas.org',
     'terms-health': 'Salun-at',
     'terms-home': 'Pagtaengan',
     'terms-if-any-provision-of-these-terms-is-found-to-be':
@@ -19004,13 +19004,13 @@ const translations = {
     'terms-legislative': 'Lehislatura',
     'terms-legitimate-concerns-will-be-reviewed-in-good':
       'Legitimate concerns will be reviewed in nasayaat faith by volunteers.',
-    'terms-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'terms-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'terms-limitation-of-liability': 'Limitasion ti Responsabilidad',
     'terms-modifications': 'Dagiti Pagbabago',
     'terms-no-professional-advice': 'Awan ti Propesyonal na Payo',
     'terms-noninfringement-of-intellectual-property-rights':
       'Non-infringement of intellectual kukua rights',
-    'terms-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'terms-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'terms-open-data-philippines': 'Open Data Philippines',
     'terms-ordinance-framework': 'Balangkas ti Ordinansa',
     'terms-our-response-process': 'Our Response Iproseso',
@@ -19020,7 +19020,7 @@ const translations = {
     'terms-public-domain-content-and-volunteer-operation':
       'Publiko Domain Content and Volunteer Operation',
     'terms-public-domain-content-may-be-freely-used-copied':
-      'Publiko domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterVillasis.org and LGU Villasis is encouraged as a civic courtesy.',
+      'Publiko domain content may be freely used, copied, distributed, and modified without permission or attribution, although attribution to BetterSantoTomas.org and LGU Santo Tomas is encouraged as a civic courtesy.',
     'terms-public-safety': 'Kaligtasan Pampubliko',
     'terms-quick-links': 'Dagiti Napartak a Silpo',
     'terms-resolution-framework': 'Balangkas ti Resolusion',
@@ -19078,12 +19078,12 @@ const translations = {
     'terms-verify-information-directly-from-original-and':
       'Verify impormasion directly manipud iti original iti opisyal na sources',
     'terms-volunteer-with-us': 'Ag-volunteer kadakami',
-    'terms-volunteerbettervillasisorg': 'volunteer@bettervillasis.org',
+    'terms-volunteerbettersantotomasorg': 'volunteer@bettersantotomas.org',
     'terms-warranties-of-merchantability': 'Dagiti garantiya ti kakayahang ibenta',
     'terms-website-availability': 'Pannakagun-od ti Website',
     'terms-when-reaching-out-kindly-include': 'When reaching out, kindly iraman:',
     'terms-while-volunteers-make-every-effort-to-secure':
-      'Nupay ti dagiti boluntaryo ay nagsusumikap na pangalagaan ti BetterVillasis.org manipud iti dagiti online na banta ken panatilihing tumpak ti impormasion, walang sistema ti maaaring garantiyahan na perpektong ligtas, walang error, wenno ganap na napapanahon iti lahat ti oras.',
+      'Nupay ti dagiti boluntaryo ay nagsusumikap na pangalagaan ti BetterSantoTomas.org manipud iti dagiti online na banta ken panatilihing tumpak ti impormasion, walang sistema ti maaaring garantiyahan na perpektong ligtas, walang error, wenno ganap na napapanahon iti lahat ti oras.',
     'terms-you-are-strongly-encouraged-to': 'Lubos kang hinihikayat na:',
     'terms-your-contact-information-for-followup': 'Your kontaken impormasion for follow-up',
     'terms-your-use-of-or-reliance-on-this-website-or-its':
@@ -19138,8 +19138,8 @@ const translations = {
     'treas-discount': 'Diskuento:',
     'treas-discountpenalty': 'Diskwento/Multa',
     'treas-education': 'Edukasion',
-    'treas-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'treas-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'treas-environment': 'Aglawlaw',
     'treas-fee': 'Bayad:',
     'treas-fee-collection': 'Koleksyon ti Bayad',
@@ -19148,8 +19148,8 @@ const translations = {
     'treas-free': 'Libre',
     'treas-freedom-of-information': 'Wayawaya ti Impormasion',
     'treas-government': 'Gobierno',
-    'treas-ground-floor-municipal-hall-villasis-pangasinan':
-      'Umuna a Kadsaaran, Munisipalidad, Villasis, Pangasinan',
+    'treas-ground-floor-municipal-hall-santotomas-pangasinan':
+      'Umuna a Kadsaaran, Munisipalidad, Santo Tomas, Pangasinan',
     'treas-health': 'Salun-at',
     'treas-home': 'Pagtaengan',
     'treas-hours': 'Oras',
@@ -19170,7 +19170,7 @@ const translations = {
       'Itago all opisial dagiti resibo for dagiti rekord',
     'treas-late-payment': 'Huling Panagbayad',
     'treas-legislative': 'Lehislatura',
-    'treas-lgu-villasis-facebook': 'LGU Villasis Facebook',
+    'treas-lgu-santotomas-facebook': 'LGU Santo Tomas Facebook',
     'treas-location': 'Lokasion',
     'treas-march-31': 'Marso 31',
     'treas-maximum-72-36-months': 'Pinakamataas na 72% (36 bulan)',
@@ -19181,7 +19181,7 @@ const translations = {
     'treas-no-discountpenalty': 'Awan ti diskwento/multa',
     'treas-office': 'Opisina',
     'treas-office-information': 'Impormasion ti Opisina',
-    'treas-official-lgu-villasis-portal': 'Opisial a Portal ti LGU Villasis',
+    'treas-official-lgu-santotomas-portal': 'Opisial a Portal ti LGU Santo Tomas',
     'treas-official-receipt': 'Opisial a Resibo',
     'treas-open-data-philippines': 'Open Data Philippines',
     'treas-ordinance-framework': 'Balangkas ti Ordinansa',
@@ -19221,7 +19221,7 @@ const translations = {
     'treas-tax-assessment-inquiry': 'Buwis Panagpatasa Panagsaludsod',
     'treas-tax-clearance': 'Tax Clearance',
     'treas-tax-collection-fee-payments-and-financial':
-      'Tax koleksyon, fee dagiti panagbayad, iti financial dagiti serbisio para iti Villasis dagiti residente',
+      'Tax koleksyon, fee dagiti panagbayad, iti financial dagiti serbisio para iti Santo Tomas dagiti residente',
     'treas-tax-declaration-assessment': 'Deklarasion ti Buwis / Panagpatasa',
     'treas-tax-payments': 'Panagbayad ti Buwis',
     'treas-tax-payments-2': 'Buwis ken Panagbayad',
@@ -19264,8 +19264,8 @@ const translations = {
     'tricycle-contact': 'Kontaken',
     'tricycle-contribute-code-with-us': 'Ag-ambag ti code kadakami',
     'tricycle-education': 'Edukasion',
-    'tricycle-empowering-the-people-of-villasis-with-transparent':
-      'Panangted ti bileg kadagiti umili ti Villasis nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Villasis.',
+    'tricycle-empowering-the-people-of-santotomas-with-transparent':
+      'Panangted ti bileg kadagiti umili ti Santo Tomas nga addaan ti transparente a panag-akses kadagiti serbisio, programa, ken pampubliko a pondo ti LGU Santo Tomas.',
     'tricycle-encoding-of-application': 'Encoding of Aplikasion',
     'tricycle-environment': 'Aglawlaw',
     'tricycle-franchise-steps': 'Dagiti Hakbang iti Prangkisa',
@@ -19285,7 +19285,7 @@ const translations = {
     'tricycle-inspection-of-tricycle-unit': 'Inspeksion of Tricycle Yunit',
     'tricycle-legislative': 'Lehislatura',
     'tricycle-mayors-approval': "Mayor's Panag-apruba",
-    'tricycle-municipal-hall-villasis-pangasinan': 'Munisipalidad, Villasis, Pangasinan',
+    'tricycle-municipal-hall-santotomas-pangasinan': 'Munisipalidad, Santo Tomas, Pangasinan',
     'tricycle-municipal-mayor-approves-the-application-form':
       'Mayor ti Munisipalidad approves the aplikasion form',
     'tricycle-municipal-treasurers-office-collects-the-fees':
@@ -19373,60 +19373,60 @@ const translations = {
     'tax-property': 'Buwis ti Kukua',
     'tax-property-desc': 'Tawenantawen a buwis ti daga ken dagiti pagpasayaat',
 
-    // Villasis Quiz
-    'accessibility-villasis-quiz': 'Villasis Quiz',
-    'acct-villasis-quiz': 'Villasis Quiz',
-    'agri-villasis-quiz': 'Villasis Quiz',
-    'assessor-villasis-quiz': 'Villasis Quiz',
-    'birth-villasis-quiz': 'Villasis Quiz',
-    'biz-villasis-quiz': 'Villasis Quiz',
-    'bpls-villasis-quiz': 'Villasis Quiz',
-    'budget-villasis-quiz': 'Villasis Quiz',
-    'cert-villasis-quiz': 'Villasis Quiz',
-    'civil-villasis-quiz': 'Villasis Quiz',
-    'contact-villasis-quiz': 'Villasis Quiz',
-    'death-villasis-quiz': 'Villasis Quiz',
-    'edu-villasis-quiz': 'Villasis Quiz',
-    'eng-villasis-quiz': 'Villasis Quiz',
-    'env-villasis-quiz': 'Villasis Quiz',
-    'err403-villasis-quiz': 'Villasis Quiz',
-    'err404-villasis-quiz': 'Villasis Quiz',
-    'err500-villasis-quiz': 'Villasis Quiz',
-    'faq-villasis-quiz': 'Villasis Quiz',
-    'gensvc-villasis-quiz': 'Villasis Quiz',
-    'gov-villasis-quiz': 'Villasis Quiz',
-    'health-villasis-quiz': 'Villasis Quiz',
-    'home-villasis-quiz': 'Villasis Quiz',
-    'hr-villasis-quiz': 'Villasis Quiz',
-    'infra-villasis-quiz': 'Villasis Quiz',
-    'legis-villasis-quiz': 'Villasis Quiz',
-    'magri-villasis-quiz': 'Villasis Quiz',
-    'market-villasis-quiz': 'Villasis Quiz',
-    'marriage-villasis-quiz': 'Villasis Quiz',
-    'mbudget-villasis-quiz': 'Villasis Quiz',
-    'mcivil-villasis-quiz': 'Villasis Quiz',
-    'mgensvc-villasis-quiz': 'Villasis Quiz',
-    'mswdo-villasis-quiz': 'Villasis Quiz',
-    'mswdo-svc-villasis-quiz': 'Villasis Quiz',
-    'news-villasis-quiz': 'Villasis Quiz',
-    'officials-villasis-quiz': 'Villasis Quiz',
-    'ord-villasis-quiz': 'Villasis Quiz',
-    'plan-villasis-quiz': 'Villasis Quiz',
-    'privacy-villasis-quiz': 'Villasis Quiz',
-    'propdec-villasis-quiz': 'Villasis Quiz',
-    'reso-villasis-quiz': 'Villasis Quiz',
-    'safety-villasis-quiz': 'Villasis Quiz',
-    'sitemap-villasis-quiz': 'Villasis Quiz',
-    'slaughter-villasis-quiz': 'Villasis Quiz',
-    'social-villasis-quiz': 'Villasis Quiz',
-    'stats-villasis-quiz': 'Villasis Quiz',
-    'svc-villasis-quiz': 'Villasis Quiz',
-    'tax-villasis-quiz': 'Villasis Quiz',
-    'terms-villasis-quiz': 'Villasis Quiz',
-    'treas-villasis-quiz': 'Villasis Quiz',
-    'tricycle-villasis-quiz': 'Villasis Quiz',
-    'home-how-well-do-you-know-villasis-pangasinan':
-      'Kasano ti pannakaammom iti Villasis, Pangasinan?',
+    // Santo Tomas Quiz
+    'accessibility-santotomas-quiz': 'Santo Tomas Quiz',
+    'acct-santotomas-quiz': 'Santo Tomas Quiz',
+    'agri-santotomas-quiz': 'Santo Tomas Quiz',
+    'assessor-santotomas-quiz': 'Santo Tomas Quiz',
+    'birth-santotomas-quiz': 'Santo Tomas Quiz',
+    'biz-santotomas-quiz': 'Santo Tomas Quiz',
+    'bpls-santotomas-quiz': 'Santo Tomas Quiz',
+    'budget-santotomas-quiz': 'Santo Tomas Quiz',
+    'cert-santotomas-quiz': 'Santo Tomas Quiz',
+    'civil-santotomas-quiz': 'Santo Tomas Quiz',
+    'contact-santotomas-quiz': 'Santo Tomas Quiz',
+    'death-santotomas-quiz': 'Santo Tomas Quiz',
+    'edu-santotomas-quiz': 'Santo Tomas Quiz',
+    'eng-santotomas-quiz': 'Santo Tomas Quiz',
+    'env-santotomas-quiz': 'Santo Tomas Quiz',
+    'err403-santotomas-quiz': 'Santo Tomas Quiz',
+    'err404-santotomas-quiz': 'Santo Tomas Quiz',
+    'err500-santotomas-quiz': 'Santo Tomas Quiz',
+    'faq-santotomas-quiz': 'Santo Tomas Quiz',
+    'gensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'gov-santotomas-quiz': 'Santo Tomas Quiz',
+    'health-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-santotomas-quiz': 'Santo Tomas Quiz',
+    'hr-santotomas-quiz': 'Santo Tomas Quiz',
+    'infra-santotomas-quiz': 'Santo Tomas Quiz',
+    'legis-santotomas-quiz': 'Santo Tomas Quiz',
+    'magri-santotomas-quiz': 'Santo Tomas Quiz',
+    'market-santotomas-quiz': 'Santo Tomas Quiz',
+    'marriage-santotomas-quiz': 'Santo Tomas Quiz',
+    'mbudget-santotomas-quiz': 'Santo Tomas Quiz',
+    'mcivil-santotomas-quiz': 'Santo Tomas Quiz',
+    'mgensvc-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-santotomas-quiz': 'Santo Tomas Quiz',
+    'mswdo-svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'news-santotomas-quiz': 'Santo Tomas Quiz',
+    'officials-santotomas-quiz': 'Santo Tomas Quiz',
+    'ord-santotomas-quiz': 'Santo Tomas Quiz',
+    'plan-santotomas-quiz': 'Santo Tomas Quiz',
+    'privacy-santotomas-quiz': 'Santo Tomas Quiz',
+    'propdec-santotomas-quiz': 'Santo Tomas Quiz',
+    'reso-santotomas-quiz': 'Santo Tomas Quiz',
+    'safety-santotomas-quiz': 'Santo Tomas Quiz',
+    'sitemap-santotomas-quiz': 'Santo Tomas Quiz',
+    'slaughter-santotomas-quiz': 'Santo Tomas Quiz',
+    'social-santotomas-quiz': 'Santo Tomas Quiz',
+    'stats-santotomas-quiz': 'Santo Tomas Quiz',
+    'svc-santotomas-quiz': 'Santo Tomas Quiz',
+    'tax-santotomas-quiz': 'Santo Tomas Quiz',
+    'terms-santotomas-quiz': 'Santo Tomas Quiz',
+    'treas-santotomas-quiz': 'Santo Tomas Quiz',
+    'tricycle-santotomas-quiz': 'Santo Tomas Quiz',
+    'home-how-well-do-you-know-santotomas-pangasinan':
+      'Kasano ti pannakaammom iti Santo Tomas, Pangasinan?',
     'home-evaluate-your-familiarity-with-the-municipalitys':
       'Evaluaren ti pannakaammom iti tawid, kultural a pagbigbigan, ken heograpiko a kapatgan ti munisipalidad babaen ti maysa nga interactive a panagsubok ti pannakaammo a naidisinio tapno ipakita ti maysa kadagiti kalatakan a lokalidad ti Pangasinan.',
     'home-take-the-quiz': 'Subokan ti Quiz',
@@ -19479,37 +19479,37 @@ const TranslationEngine = {
       "Special Education Funds": "Pondo sa Espesyal na Edukasyon",
       "Procurement": "Pagbili (Procurement)",
       "DPWH Projects": "Mga Proyekto ng DPWH",
-      "Vegetable Bowl of Pangasinan": "Hardin ng Gulay ng Pangasinan",
-      "Thriving Along the Agno River and MacArthur Highway": "Umuunlad sa Tabi ng Ilog Agno at MacArthur Highway",
-      "Founded: March 4, 1748": "Itinatag: Marso 4, 1748",
-      "Talong Festival · St. Anthony Abbot Parish": "Talong Festival · Parokya ni San Antonio Abad",
-      "5th District · PSGC 0105547000": "Ika-5 Distrito · PSGC 0105547000",
-      "Take Villasis Heritage Quiz": "Sagutan ang Villasis Heritage Quiz",
-      "Read full About Villasis guide": "Basahin ang buong gabay tungkol sa Villasis",
+      "Corn Capital of Eastern Pangasinan": "Hardin ng Gulay ng Pangasinan",
+      "Thriving Along the the 5th Congressional District of Pangasinan": "Umuunlad sa Tabi ng Ilog Agno at MacArthur Highway",
+      "Founded: February 10, 1908": "Itinatag: Pebrero 10, 1908",
+      "Corn Festival · St. Thomas Aquinas Parish": "Corn Festival · Parokya ni Santo Tomas de Aquino",
+      "5th District · PSGC 0105540000": "Ika-5 Distrito · PSGC 0105540000",
+      "Take Santo Tomas Heritage Quiz": "Sagutan ang Santo Tomas Heritage Quiz",
+      "Read full About Santo Tomas guide": "Basahin ang buong gabay tungkol sa Santo Tomas",
       "Official Source: PSA 2024 POPCEN": "Opisyal na Sanggunian: PSA 2024 POPCEN",
-      "Official Source: PSA PSGC 0105547000": "Opisyal na Sanggunian: PSA PSGC 0105547000",
+      "Official Source: PSA PSGC 0105540000": "Opisyal na Sanggunian: PSA PSGC 0105540000",
       "Official Source: DOF / BLGF": "Opisyal na Sanggunian: DOF / BLGF",
       "Official Source: PSA / LMB": "Opisyal na Sanggunian: PSA / LMB",
-      "Official Computed: 65,086 ÷ 75.83 km²": "Opisyal na Kuwenta: 65,086 ÷ 75.83 km²",
-      "21 Barangays": "21 Barangay",
-      "Chronological transitions of municipal leadership in the Municipality of Villasis from 2001 to the present.": "Kronolohikal na paglipat ng pamunuan ng Munisipalidad ng Villasis mula 2001 hanggang kasalukuyan.",
+      "Official Computed: 14,894 ÷ 12.99 km²": "Opisyal na Kuwenta: 14,894 ÷ 12.99 km²",
+      "10 barangays": "21 Barangay",
+      "Chronological transitions of municipal leadership in the Municipality of Santo Tomas from 2001 to the present.": "Kronolohikal na paglipat ng pamunuan ng Munisipalidad ng Santo Tomas mula 2001 hanggang kasalukuyan.",
       "Modern Municipal Leadership (2001 – Present)": "Makabagong Pamunuan ng Munisipyo (2001 – Kasalukuyan)",
       "2025 – Present": "2025 – Kasalukuyan",
       "Incumbent": "Kasalukuyang Nanunungkulan",
       "2 Consecutive Terms": "2 Magkasunod na Termino",
       "3 Consecutive Terms": "3 Magkasunod na Termino",
-      "Incumbent Municipal Mayor of Villasis elected in the May 12, 2025 elections (19,958 votes), continuing local governance, agricultural market modernization, and community services.": "Kasalukuyang Punong Bayan ng Villasis na nahalal noong Mayo 12, 2025 (19,958 boto), nagpapatuloy ng lokal na pamamahala, modernisasyon ng pamilihang pang-agrikultura, at mga serbisyong pangkomunidad.",
-      "Served three consecutive terms leading Villasis through public infrastructure upgrades, COVID-19 response, and growth of the Villasis Bagsakan agricultural trading hub.": "Naglingkod ng tatlong magkasunod na termino na nanguna sa pagpapabuti ng imprastraktura, pagtugon sa COVID-19, at paglago ng Villasis Bagsakan.",
-      "Served two terms as Municipal Mayor, advancing social services, education support, and annual Talong Festival agro-tourism promotions.": "Naglingkod ng dalawang termino bilang Punong Bayan, isinusulong ang serbisyong panlipunan, suporta sa edukasyon, at taunang Talong Festival.",
-      "Served three consecutive terms at the start of the 2000s, modernizing municipal facilities and positioning Villasis as Pangasinan’s premier vegetable trading center.": "Naglingkod ng tatlong magkasunod na termino sa simula ng dekada 2000, nagmodernisa ng mga pasilidad ng munisipyo at nagpatibay sa Villasis bilang pangunahing sentro ng kalakalan ng gulay sa Pangasinan.",
+      "Incumbent Municipal Mayor of Santo Tomas elected in the May 12, 2025 elections (19,958 votes), continuing local governance, agricultural market modernization, and community services.": "Kasalukuyang Punong Bayan ng Santo Tomas na nahalal noong Mayo 12, 2025 (19,958 boto), nagpapatuloy ng lokal na pamamahala, modernisasyon ng pamilihang pang-agrikultura, at mga serbisyong pangkomunidad.",
+      "Served three consecutive terms leading Santo Tomas through public infrastructure upgrades, COVID-19 response, and growth of the Santo Tomas Public Market agricultural trading hub.": "Naglingkod ng tatlong magkasunod na termino na nanguna sa pagpapabuti ng imprastraktura, pagtugon sa COVID-19, at paglago ng Santo Tomas Public Market.",
+      "Served two terms as Municipal Mayor, advancing social services, education support, and annual Corn Festival agro-tourism promotions.": "Naglingkod ng dalawang termino bilang Punong Bayan, isinusulong ang serbisyong panlipunan, suporta sa edukasyon, at taunang Corn Festival.",
+      "Served three consecutive terms at the start of the 2000s, modernizing municipal facilities and positioning Santo Tomas as Pangasinan’s premier vegetable trading center.": "Naglingkod ng tatlong magkasunod na termino sa simula ng dekada 2000, nagmodernisa ng mga pasilidad ng munisipyo at nagpatibay sa Santo Tomas bilang pangunahing sentro ng kalakalan ng gulay sa Pangasinan.",
       "Check step-by-step checklists, fees, processing times, and office hours (Mon–Fri, 8:00 AM – 5:00 PM) across all 17 municipal offices.": "Suriin ang sunud-sunod na checklist, bayarin, oras ng proseso, at oras ng opisina (Lun–Biy, 8:00 AM – 5:00 PM) sa lahat ng 17 tanggapan ng munisipyo.",
       "Birth, marriage, and death certificates, late registration, and clerical corrections at the Local Civil Registrar.": "Mga sertipiko ng kapanganakan, kasal, at kamatayan, huling pagpaparehistro, at pagwawasto sa Local Civil Registrar.",
       "New business registration, annual BPLS renewals, Public Market & Slaughterhouse clearances, and tricycle franchises.": "Bagong pagpaparehistro ng negosyo, taunang pag-renew ng BPLS, clearance sa Pamilihang Bayan at Katayan, at prangkisa ng traysikel.",
       "Real Property Tax (RPT) payments, Community Tax Certificate (Cedula), and tax declarations at the Treasurer & Assessor.": "Pagbabayad ng Amilyar (RPT), Sedula (Community Tax Certificate), at tax declaration sa Ingat-Yaman at Assessor.",
       "Senior Citizen & PWD IDs, Solo Parent ID, Certificate of Indigency, social case studies, and AICS assistance.": "ID ng Senior Citizen at PWD, Solo Parent ID, Certificate of Indigency, social case study, at tulong na AICS.",
-      "Rural Health Unit consultations, maternal & child immunization across 21 barangays, and Villasis RHU I & birthing facility info.": "Konsultasyon sa Rural Health Unit, bakuna para sa ina at bata sa 21 barangay, at impormasyon ng Villasis RHU I at birthing facility.",
+      "Rural Health Unit consultations, maternal & child immunization across 10 barangays, and Santo Tomas RHU I & birthing facility info.": "Konsultasyon sa Rural Health Unit, bakuna para sa ina at bata sa 21 barangay, at impormasyon ng Santo Tomas RHU I at birthing facility.",
       "Verified 2023–2026 Municipal Ordinances and Sangguniang Bayan resolutions reviewed by the Sangguniang Panlalawigan.": "Mga beripikadong Ordinansa ng Munisipyo at resolusyon ng Sangguniang Bayan (2023–2026) na sinuri ng Sangguniang Panlalawigan.",
-      "Financial accountability data for Villasis — CY 2026 appropriations, BLGF fiscal outturn, DPWH Pangasinan 3rd DEO infrastructure, and COA audit reports — all in one place.": "Datos ng pananagutan sa pananalapi ng Villasis — badyet ng CY 2026, ulat ng BLGF, imprastraktura ng DPWH Pangasinan 3rd DEO, at mga ulat ng audit ng COA — sa iisang lugar.",
+      "Financial accountability data for Santo Tomas — CY 2026 appropriations, BLGF fiscal outturn, DPWH Pangasinan 3rd DEO infrastructure, and COA audit reports — all in one place.": "Datos ng pananagutan sa pananalapi ng Santo Tomas — badyet ng CY 2026, ulat ng BLGF, imprastraktura ng DPWH Pangasinan 3rd DEO, at mga ulat ng audit ng COA — sa iisang lugar.",
       "CY 2026 Budget (SP Res. 40-2026)": "Badyet ng CY 2026 (SP Res. 40-2026)",
       "DPWH Pangasinan 5th District": "DPWH Pangasinan Ika-5 Distrito",
       "Municipal Fiscal & Procurement Overview": "Pangkalahatang-ideya ng Pananalapi at Pagbili ng Munisipyo",
@@ -19519,28 +19519,28 @@ const TranslationEngine = {
       "Procurement & Public Works Sectors": "Mga Sektor ng Pagbili at Gawaing Bayan",
       "Disclosed procurement categories via PhilGEPS": "Mga inihayag na kategorya ng pagbili sa PhilGEPS",
       "Roads & Public Infrastructure": "Mga Kalsada at Imprastrakturang Pampubliko",
-      "Municipal road improvements, multi-purpose buildings, and Agno River flood-control works via DPWH Pangasinan 3rd DEO.": "Pagpapabuti ng kalsada, mga multi-purpose building, at proyektong pang-kontrol sa baha sa Ilog Agno sa pamamagitan ng DPWH Pangasinan 3rd DEO.",
+      "Municipal road improvements, multi-purpose buildings, and Eastern Pangasinan flood-control works via DPWH Pangasinan 3rd DEO.": "Pagpapabuti ng kalsada, mga multi-purpose building, at proyektong pang-kontrol sa baha sa Ilog Agno sa pamamagitan ng DPWH Pangasinan 3rd DEO.",
       "Public Market & Bagsakan Facilities": "Pamilihang Bayan at mga Pasilidad ng Bagsakan",
-      "Upgrades, sanitation, and operations supporting the Villasis Bagsakan Market and municipal economic enterprises.": "Pagpapabuti, kalinisan, at operasyon na sumusuporta sa Villasis Bagsakan Market at mga negosyong pampubliko.",
+      "Upgrades, sanitation, and operations supporting the Santo Tomas Municipal Public Market and municipal economic enterprises.": "Pagpapabuti, kalinisan, at operasyon na sumusuporta sa Santo Tomas Municipal Public Market at mga negosyong pampubliko.",
       "Health & Social Welfare Supplies": "Mga Kagamitan sa Kalusugan at Kagalingang Panlipunan",
-      "Medicines, RHU medical supplies, and disaster preparedness kits for the Villasis Rural Health Unit and MDRRMO.": "Mga gamot, kagamitang medikal ng RHU, at kit sa kahandaan sa sakuna para sa Villasis RHU at MDRRMO.",
-      "Seeds, farm inputs, and irrigation support programs for Villasis’s vegetable and rice farming communities.": "Mga binhi, gamit-pagsasaka, at suporta sa irigasyon para sa mga magsasaka ng gulay at palay ng Villasis.",
+      "Medicines, RHU medical supplies, and disaster preparedness kits for the Santo Tomas Rural Health Unit and MDRRMO.": "Mga gamot, kagamitang medikal ng RHU, at kit sa kahandaan sa sakuna para sa Santo Tomas RHU at MDRRMO.",
+      "Seeds, farm inputs, and irrigation support programs for Santo Tomas’s vegetable and rice farming communities.": "Mga binhi, gamit-pagsasaka, at suporta sa irigasyon para sa mga magsasaka ng gulay at palay ng Santo Tomas.",
       "5th District · DPWH Pangasinan 3rd DEO": "Ika-5 Distrito · DPWH Pangasinan 3rd DEO",
       "Public Works and Highway Projects implemented by DPWH Pangasinan 3rd District Engineering Office — select a project area to locate it on the map.": "Mga proyektong kalsada at imprastraktura ng DPWH Pangasinan 3rd DEO — pumili ng proyekto upang makita sa mapa.",
-      "Executive Summaries and Financial Statements covering LGU revenue (₱407.9M in 2024 BLGF), National Tax Allotment (NTA) utilization, and ₱1,249M in municipal assets.": "Mga buod at pahayag sa pananalapi na sumasaklaw sa kita ng LGU (₱407.9M sa 2024 BLGF), paggamit ng NTA, at ₱1,249M na ari-arian ng munisipyo.",
-      "Annual Audit Reports verifying water sanitation budgets and operational expenses for the Villasis Water District.": "Mga Taunang Ulat ng Audit na nagsusuri sa badyet at gastusin ng Villasis Water District.",
-      "Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across all 21 barangays of Villasis.": "Mga tracker ng pananagutan para sa pondo ng SK at pagpapaunlad ng lahat ng 21 barangay ng Villasis.",
+      "Executive Summaries and Financial Statements covering LGU revenue (₱104.12M in 2024 BLGF), National Tax Allotment (NTA) utilization, and ₱1,249M in municipal assets.": "Mga buod at pahayag sa pananalapi na sumasaklaw sa kita ng LGU (₱104.12M sa 2024 BLGF), paggamit ng NTA, at ₱1,249M na ari-arian ng munisipyo.",
+      "Annual Audit Reports verifying water sanitation budgets and operational expenses for the Santo Tomas Water District.": "Mga Taunang Ulat ng Audit na nagsusuri sa badyet at gastusin ng Santo Tomas Water District.",
+      "Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across all 10 barangays of Santo Tomas.": "Mga tracker ng pananagutan para sa pondo ng SK at pagpapaunlad ng lahat ng 21 barangay ng Santo Tomas.",
       "View 21 Barangay Trackers": "Tingnan ang 21 Barangay Tracker",
       "Destinations & Barangays": "Mga Destinasyon at Barangay",
       "EXPLORE BY BARANGAY": "GALUGARIN AYON SA BARANGAY",
       "Click any barangay on the map to view its local landmarks, schools, clinics, and public facilities.": "I-click ang alinmang barangay sa mapa upang makita ang mga palatandaan, paaralan, klinika, at pampublikong pasilidad nito.",
       "VIEW DESTINATION & DIRECTIONS": "TINGNAN ANG DESTINASYON AT DIREKSYON",
-      "ALL 21 BARANGAYS & DESTINATIONS": "LAHAT NG 21 BARANGAY AT DESTINASYON",
-      "21 BARANGAYS": "21 BARANGAY",
-      "Navigate through Villasis’s 21 barangays, municipal facilities, schools, RHU & clinics, and public landmarks. Click any pin to view details and get live turn-by-turn directions.": "Maglibot sa 21 barangay ng Villasis, mga pasilidad ng munisipyo, paaralan, RHU at klinika, at mga palatandaan. I-click ang alinmang pin para sa detalye at direksyon.",
+      "ALL 10 barangays & DESTINATIONS": "LAHAT NG 21 BARANGAY AT DESTINASYON",
+      "10 barangays": "21 BARANGAY",
+      "Navigate through Santo Tomas’s 10 barangays, municipal facilities, schools, RHU & clinics, and public landmarks. Click any pin to view details and get live turn-by-turn directions.": "Maglibot sa 21 barangay ng Santo Tomas, mga pasilidad ng munisipyo, paaralan, RHU at klinika, at mga palatandaan. I-click ang alinmang pin para sa detalye at direksyon.",
       "Reference only. Not live safety guidance.": "Sanggunian lamang. Hindi live na gabay sa kaligtasan.",
       "Explore": "Galugarin",
-      "Villasis Municipal Boundary": "Hangganan ng Munisipyo ng Villasis",
+      "Santo Tomas Municipal Boundary": "Hangganan ng Munisipyo ng Santo Tomas",
       "Municipal Gov & Emergency": "Pamahalaan at Emerhensiya",
       "Municipal Gov & Safety": "Pamahalaan at Kaligtasan",
       "Barangays & Halls": "Mga Barangay at Hall",
@@ -19551,14 +19551,14 @@ const TranslationEngine = {
       "Street Map (OpenStreetMap)": "Mapa ng Kalsada (OpenStreetMap)",
       "Clean Light (Esri)": "Maliwanag na Mapa (Esri)",
       "FULL MAP": "BUONG MAPA",
-      "Live meteorological conditions & municipal hall location • 15.9015°N, 120.5883°E · ZIP 2427": "Live na lagay ng panahon at lokasyon ng munisipyo • 15.9015°N, 120.5883°E · ZIP 2427",
+      "Live meteorological conditions & municipal hall location • 15.8792°N, 120.5883°E · ZIP 2426": "Live na lagay ng panahon at lokasyon ng munisipyo • 15.8792°N, 120.5883°E · ZIP 2426",
       "Live Typhoon Radar (Windy)": "Live na Radar ng Bagyo (Windy)",
       "Street Map": "Mapa ng Kalsada",
       "Emergency Hub": "Hub ng Emerhensiya",
       "Wind & Typhoon": "Hangin at Bagyo",
       "Rain & Thunder": "Ulan at Kulog",
       "Clouds": "Mga Ulap",
-      "Explore civic heritage, agricultural hubs, cultural festivals, and waypoints within the Municipality of Villasis, Pangasinan.": "Tuklasin ang pamanang sibiko, mga sentro ng agrikultura, at mga pampublikong parke sa Munisipalidad ng Villasis, Pangasinan.",
+      "Explore civic heritage, agricultural hubs, cultural festivals, and waypoints within the Municipality of Santo Tomas, Pangasinan.": "Tuklasin ang pamanang sibiko, mga sentro ng agrikultura, at mga pampublikong parke sa Munisipalidad ng Santo Tomas, Pangasinan.",
       "All (4)": "Lahat (4)",
       "Historical & Civic (2)": "Kasaysayan at Sibiko (2)",
       "Markets & Agriculture (1)": "Pamilihan at Agrikultura (1)",
@@ -19569,66 +19569,66 @@ const TranslationEngine = {
       "Catholic Parish": "Parokyang Katoliko",
       "Public Park": "Pampublikong Parke",
       "Parks & Plazas": "Mga Parke at Plaza",
-      "Featured Civic Landmark · Founded March 4, 1748": "Tampok na Palatandaan · Itinatag Marso 4, 1748",
-      "The seat of local governance for the Municipality of Villasis along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza, civic monuments, and public service offices.": "Ang sentro ng lokal na pamahalaan ng Villasis sa kahabaan ng MacArthur Highway sa Zone I, Poblacion, na napapaligiran ng Town Plaza at mga tanggapan ng serbisyo publiko.",
+      "Featured Civic Landmark · Founded February 10, 1908": "Tampok na Palatandaan · Itinatag Pebrero 10, 1908",
+      "The seat of local governance for the Municipality of Santo Tomas along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza, civic monuments, and public service offices.": "Ang sentro ng lokal na pamahalaan ng Santo Tomas sa kahabaan ng MacArthur Highway sa Zone I, Poblacion, na napapaligiran ng Town Plaza at mga tanggapan ng serbisyo publiko.",
       "Houses executive, legislative, treasury, and civil registry offices": "Kinaroroonan ng mga tanggapang ehekutibo, lehislatibo, ingat-yaman, at civil registry",
-      "Directly accessible along MacArthur Highway (ZIP 2427)": "Direktang mapupuntahan sa kahabaan ng MacArthur Highway (ZIP 2427)",
+      "Directly accessible along MacArthur Highway (ZIP 2426)": "Direktang mapupuntahan sa kahabaan ng MacArthur Highway (ZIP 2426)",
       "One of Pangasinan’s largest wholesale agricultural trading centers, connecting local vegetable and crop farmers directly with buyers across Luzon.": "Isa sa pinakamalaking bagsakan at sentro ng kalakalan ng gulay sa Pangasinan na direktang nag-uugnay sa mga magsasaka at mamimili sa buong Luzon.",
       "Fresh farm-gate produce including eggplant, pinakbet vegetables, and corn": "Sariwang ani mula sa sakahan kabilang ang talong, gulay pang-pinakbet, at mais",
-      "Regulated under the Updated Villasis Market Code (Mun. Ord. 168-050922)": "Pinamamahalaan sa ilalim ng Updated Villasis Market Code (Mun. Ord. 168-050922)",
-      "The historic spiritual landmark of Villasis in the heart of Poblacion, anchoring the town’s patronal devotion and community heritage for generations.": "Ang makasaysayang simbahan sa puso ng Poblacion na nagsisilbing sentro ng pananampalataya at pamanang komunidad ng Villasis sa loob ng maraming henerasyon.",
-      "Located beside the Villasis Town Plaza and Municipal Hall": "Matatagpuan sa tabi ng Villasis Town Plaza at Munisipyo",
+      "Regulated under the Updated Santo Tomas Market Code (Mun. Ord. 168-050922)": "Pinamamahalaan sa ilalim ng Updated Santo Tomas Market Code (Mun. Ord. 168-050922)",
+      "The historic spiritual landmark of Santo Tomas in the heart of Poblacion, anchoring the town’s patronal devotion and community heritage for generations.": "Ang makasaysayang simbahan sa puso ng Poblacion na nagsisilbing sentro ng pananampalataya at pamanang komunidad ng Santo Tomas sa loob ng maraming henerasyon.",
+      "Located beside the Santo Tomas Town Plaza and Municipal Hall": "Matatagpuan sa tabi ng Santo Tomas Town Plaza at Munisipyo",
       "Center of annual town fiesta and religious celebrations": "Sentro ng taunang pista ng bayan at mga pagdiriwang na panrelihiyon",
-      "Villasis’s vibrant civic town plaza and landscaped park beside the Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and family gathering spaces.": "Ang masiglang pampublikong parke at plaza ng Villasis sa tabi ng Munisipyo, na may umiilaw na fountain sa gabi, malalagong puno, at pasyalan ng pamilya.",
+      "Santo Tomas’s vibrant civic town plaza and landscaped park beside the Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and family gathering spaces.": "Ang masiglang pampublikong parke at plaza ng Santo Tomas sa tabi ng Munisipyo, na may umiilaw na fountain sa gabi, malalagong puno, at pasyalan ng pamilya.",
       "Illuminated evening fountain and open-air community promenade": "Umiilaw na fountain sa gabi at maluwag na pasyalan ng komunidad",
-      "Directly fronting Villasis Town Hall in Zone I, Poblacion": "Nasa tapat mismo ng Villasis Town Hall sa Zone I, Poblacion",
-      "Recent headlines about Villasis, Pangasinan, gathered from Google News.": "Mga kamakailang balita tungkol sa Villasis, Pangasinan mula sa Google News.",
-      "View All Villasis Headlines & LGU Updates": "Tingnan Lahat ng Balita at Update ng LGU Villasis",
+      "Directly fronting Santo Tomas Town Hall in Zone I, Poblacion": "Nasa tapat mismo ng Santo Tomas Town Hall sa Zone I, Poblacion",
+      "Recent headlines about Santo Tomas, Pangasinan, gathered from Google News.": "Mga kamakailang balita tungkol sa Santo Tomas, Pangasinan mula sa Google News.",
+      "View All Santo Tomas Headlines & LGU Updates": "Tingnan Lahat ng Balita at Update ng LGU Santo Tomas",
       "Official LGU Portal & Updates": "Opisyal na Portal at mga Update ng LGU",
-      "Official announcements from LGU Villasis": "Mga opisyal na anunsyo mula sa LGU Villasis",
-      "Stay informed with official advisories, municipal ordinances, public notices, and community programs from the Municipality of Villasis, Pangasinan.": "Manatiling updated sa mga opisyal na abiso, ordinansa, pampublikong paunawa, at programa ng Munisipalidad ng Villasis, Pangasinan.",
+      "Official announcements from LGU Santo Tomas": "Mga opisyal na anunsyo mula sa LGU Santo Tomas",
+      "Stay informed with official advisories, municipal ordinances, public notices, and community programs from the Municipality of Santo Tomas, Pangasinan.": "Manatiling updated sa mga opisyal na abiso, ordinansa, pampublikong paunawa, at programa ng Munisipalidad ng Santo Tomas, Pangasinan.",
       "Official municipal announcements & advisories": "Mga opisyal na anunsyo at abiso ng munisipyo",
-      "Talong Festival, barangay programs & events": "Talong Festival, mga programa at aktibidad ng barangay",
-      "Verified public notices via villasis.gov.ph": "Mga beripikadong pampublikong abiso mula sa villasis.gov.ph",
-      "Visit villasis.gov.ph": "Bisitahin ang villasis.gov.ph",
-      "Visit Official LGU Villasis Website (villasis.gov.ph)": "Bisitahin ang Opisyal na Website ng LGU Villasis (villasis.gov.ph)",
+      "Corn Festival, barangay programs & events": "Corn Festival, mga programa at aktibidad ng barangay",
+      "Verified public notices via santotomas-pangasinan.com": "Mga beripikadong pampublikong abiso mula sa santotomas-pangasinan.com",
+      "Visit santotomas-pangasinan.com": "Bisitahin ang santotomas-pangasinan.com",
+      "Visit Official LGU Santo Tomas Website (santotomas-pangasinan.com)": "Bisitahin ang Opisyal na Website ng LGU Santo Tomas (santotomas-pangasinan.com)",
       "Municipal Mayor · 2025–2028": "Punong Bayan · 2025–2028",
-      "Source: COMELEC 2025 / LGU Villasis": "Sanggunian: COMELEC 2025 / LGU Villasis",
+      "Source: COMELEC 2025 / LGU Santo Tomas": "Sanggunian: COMELEC 2025 / LGU Santo Tomas",
       "Vice Mayor · Presiding Officer (6th Term)": "Bise Alkalde · Tagapangulo (Ika-6 na Termino)",
-      "— Sangguniang Bayan Members, 17 Municipal Departments & 21 Barangays": "— Mga Miyembro ng Sangguniang Bayan, 17 Departamento at 21 Barangay",
+      "— Sangguniang Bayan Members, 17 Municipal Departments & 10 barangays": "— Mga Miyembro ng Sangguniang Bayan, 17 Departamento at 21 Barangay",
       "Peace & Order · 24/7 Dispatch": "Kapayapaan at Kaayusan · 24/7 Dispatch",
       "Fire Suppression & Rescue": "Pag-apula ng Sunog at Pagsagip",
       "Primary Health & Medical Response": "Pangunahing Kalusugan at Tugong Medikal",
-      "LGU Villasis Trunkline · Zone I, Poblacion": "Linya ng LGU Villasis · Zone I, Poblacion",
+      "LGU Santo Tomas Trunkline · Zone I, Poblacion": "Linya ng LGU Santo Tomas · Zone I, Poblacion",
       "Electric Cooperative & Power Outages": "Kooperatiba ng Kuryente at Abiso sa Brownout",
       "National Emergency Hotline": "Pambansang Hotline sa Emerhensiya",
       "24/7 Police, Fire, Medical & Rescue": "24/7 Pulis, Bumbero, Medikal at Pagsagip",
       "BUILT BY VOLUNTEERS": "GAWA NG MGA BOLUNTARYO",
-      "Cost to the people of Villasis: ₱0": "Gastos sa mamamayan ng Villasis: ₱0",
-      "BetterVillasis is open source and run by volunteers. Fix a page, add a photo, or help build the next feature.": "Ang BetterVillasis ay open source at pinapatakbo ng mga boluntaryo. Ayusin ang isang pahina, magdagdag ng larawan, o tumulong sa susunod na feature.",
+      "Cost to the people of Santo Tomas: ₱0": "Gastos sa mamamayan ng Santo Tomas: ₱0",
+      "BetterSantoTomas is open source and run by volunteers. Fix a page, add a photo, or help build the next feature.": "Ang BetterSantoTomas ay open source at pinapatakbo ng mga boluntaryo. Ayusin ang isang pahina, magdagdag ng larawan, o tumulong sa susunod na feature.",
       "Join us on Discord": "Sumali sa Discord",
       "Contribute on GitHub": "Mag-ambag sa GitHub",
       "Be Part of Something Greater": "Maging Bahagi ng Mas Malaking Layunin",
-      "Villasis, Pangasinan deserves a world-class digital government. Help us build it.": "Karapat-dapat ang Villasis, Pangasinan sa makabagong digital na pamahalaan. Tulungan kaming buuin ito.",
+      "Santo Tomas, Pangasinan deserves a world-class digital government. Help us build it.": "Karapat-dapat ang Santo Tomas, Pangasinan sa makabagong digital na pamahalaan. Tulungan kaming buuin ito.",
       "I Want to Volunteer": "Gusto Kong Magboluntaryo",
       "Maybe Later": "Mamaya Na",
       "Save offline emergency hotlines & LGU checklists on your home screen.": "I-save ang mga offline na hotline at checklist ng LGU sa iyong home screen.",
       "Install": "I-install",
       "Not now": "Hindi muna",
       "Municipal Geospatial Directory": "Direktoryo ng Mapa ng Munisipyo",
-      "Explore Villasis, Pangasinan": "Galugarin ang Villasis, Pangasinan",
+      "Explore Santo Tomas, Pangasinan": "Galugarin ang Santo Tomas, Pangasinan",
       "Full Map View": "Buong Mapa",
       "GIS explorer": "GIS Explorer",
       "Map layers": "Mga Layer ng Mapa",
       "Map legend": "Pananda ng Mapa",
-      "Villasis Typhoon, Flood & Emergency Hub": "Hub ng Bagyo, Baha at Emerhensiya ng Villasis",
+      "Santo Tomas Typhoon, Flood & Emergency Hub": "Hub ng Bagyo, Baha at Emerhensiya ng Santo Tomas",
       "24/7 Emergency & Utility Dispatch": "24/7 Emerhensiya at Utility Dispatch",
       "Official PAGASA Alert Reference": "Opisyal na Gabay ng Alerto ng PAGASA",
       "72-Hour Family Go-Bag Checklist": "72-Oras na Checklist ng Go-Bag ng Pamilya",
       "Senior Citizen, PWD & Solo Parent Benefits Guide": "Gabay sa Benepisyo ng Senior Citizen, PWD at Solo Parent",
       "Total Net Amount Payable": "Kabuuang Babayaran",
       "Total Savings": "Kabuuang Natipid",
-      "What do you need in Villasis today?": "Ano ang kailangan mo sa Villasis ngayon?",
+      "What do you need in Santo Tomas today?": "Ano ang kailangan mo sa Santo Tomas ngayon?",
       "Quick Service Finder": "Mabilis na Gabay sa Serbisyo",
       "Display": "Display",
       "High-Contrast Mode": "High-Contrast Mode",
@@ -19647,7 +19647,7 @@ const TranslationEngine = {
       "FOI & Records": "FOI at mga Rekord",
       "Print Checklist": "I-print ang Checklist",
       "Reset": "I-reset",
-      "Install BetterVillasis": "I-install ang BetterVillasis",
+      "Install BetterSantoTomas": "I-install ang BetterSantoTomas",
       'Emergency Hotlines': 'Mga Pang-emergency na Hotline',
       'Police:': 'Pulisya:',
       'BFP Fire:': 'BFP Bumbero:',
@@ -19656,36 +19656,36 @@ const TranslationEngine = {
       'Emergency:': 'Emerhensya:',
       'Gateway of the Ilocos Region': 'Pintuan ng Rehiyon ng Ilocos',
       'The Crossroads of Heritage and Progress': 'Ang Sangandaan ng Pamana at Pag-unlad',
-      'Strategically positioned at the end of TPLEX Phase 1 and the MacArthur Highway, Villasis is a 1st-class municipality spanning 21 barangays. Home to nearly 67,000 residents, it serves as the vibrant eastern gateway to the Ilocos Region. Whether you are craving the legendary tupig of Carmen, exploring centuries-old architecture, or investing in our rapidly growing commercial hubs, Villasis offers a perfect balance of rural charm and urban convenience.':
-        'Matatagpuan sa dulo ng TPLEX Phase 1 at MacArthur Highway, ang Villasis ay isang 1st-class na munisipalidad na binubuo ng 37 barangay. Tahanan ng halos 67,000 residente, ito ang masiglang silangang pintuan patungong Rehiyon ng Ilocos. Mula sa tanyag na tupig ng Carmen at makasaysayang arkitektura hanggang sa lumalagong sentro ng komersyo, pinagsasama ng Villasis ang ganda ng kanayunan at makabagong kaginhawahan.',
+      'Strategically positioned at the end of TPLEX Phase 1 and the MacArthur Highway, Santo Tomas is a 4th Class municipality spanning 10 barangays. Home to nearly 67,000 residents, it serves as the vibrant eastern gateway to the Ilocos Region. Whether you are craving the legendary tupig of Carmen, exploring centuries-old architecture, or investing in our rapidly growing commercial hubs, Santo Tomas offers a perfect balance of rural charm and urban convenience.':
+        'Matatagpuan sa dulo ng TPLEX Phase 1 at MacArthur Highway, ang Santo Tomas ay isang 4th Class na munisipalidad na binubuo ng 37 barangay. Tahanan ng halos 67,000 residente, ito ang masiglang silangang pintuan patungong Rehiyon ng Ilocos. Mula sa tanyag na tupig ng Carmen at makasaysayang arkitektura hanggang sa lumalagong sentro ng komersyo, pinagsasama ng Santo Tomas ang ganda ng kanayunan at makabagong kaginhawahan.',
       'Residents': 'Mga Residente',
       'Barangays': 'Mga Barangay',
       'Income Class': 'Klase ng Kita',
       'Land area': 'Lawak ng Lupa',
       'Pop. density': 'Densidad ng Pop.',
-      '1st Class': 'Unang Klase (1st Class)',
+      '4th Class': 'Unang Klase (4th Class)',
       'Official Source: PSA Census 2020': 'Opisyal na Sanggunian: PSA Census 2020',
       'Official Source: DILG / Comelec': 'Opisyal na Sanggunian: DILG / Comelec',
       'Official Source: Department of Finance': 'Opisyal na Sanggunian: Kagawaran ng Pananalapi (DOF)',
       'Official Source: MPDC Land Use Plan': 'Opisyal na Sanggunian: Plano sa Paggamit ng Lupa ng MPDC',
-      'Official Computed: 65,086 ÷ 66.39 km²': 'Opisyal na Kuwenta: 65,086 ÷ 66.39 km²',
+      'Official Computed: 14,894 ÷ 66.39 km²': 'Opisyal na Kuwenta: 14,894 ÷ 66.39 km²',
       'Open Government Data': 'Bukas na Datos ng Pamahalaan',
       'Transparency: Budget, Contracts & Audit': 'Transparency: Badyet, Kontrata at Audit',
-      'Financial accountability data for Villasis — budgets, procurement, infrastructure, and COA audit reports — all in one place.':
-        'Datos ng pananagutan sa pananalapi ng Villasis — badyet, pagbili, imprastraktura, at ulat ng COA — sa iisang lugar.',
+      'Financial accountability data for Santo Tomas — budgets, procurement, infrastructure, and COA audit reports — all in one place.':
+        'Datos ng pananagutan sa pananalapi ng Santo Tomas — badyet, pagbili, imprastraktura, at ulat ng COA — sa iisang lugar.',
       'View full transparency dashboard': 'Tingnan ang buong transparency dashboard',
       'View full transparency dashboard →': 'Tingnan ang buong transparency dashboard →',
       'PhilGEPS Award Notices': 'Mga Abiso ng Award sa PhilGEPS',
       '3 Entities': '3 Entidad',
       '6th District': 'Ika-6 na Distrito',
       'DPWH Infrastructure Projects': 'Mga Proyektong Imprastraktura ng DPWH',
-      '21 Barangays': '21 Barangay',
+      '10 barangays': '21 Barangay',
       'Annual COA Audit Coverage': 'Taunang Saklaw ng Audit ng COA',
       'Monthly Cost Trend': 'Buwanang Takbo ng Gastos',
       'Contract amounts over time • Jan 2018 – Dec 2025': 'Halaga ng mga kontrata sa paglipas ng panahon • Ene 2018 – Dis 2025',
       'Trend Highlights:': 'Mga Tampok sa Takbo:',
       'Tracked Entities:': 'Mga Sinusubaybayang Entidad:',
-      'Data Source: PhilGEPS Award Notices for the Municipality of Villasis': 'Pinagmulan ng Datos: Mga Abiso ng Award sa PhilGEPS para sa Munisipalidad ng Villasis',
+      'Data Source: PhilGEPS Award Notices for the Municipality of Santo Tomas': 'Pinagmulan ng Datos: Mga Abiso ng Award sa PhilGEPS para sa Munisipalidad ng Santo Tomas',
       'Search PhilGEPS Notices': 'Maghanap sa mga Abiso ng PhilGEPS',
       'Top Awardees & Contractors': 'Mga Nangungunang Kontratista at Awardee',
       'Disclosed procurement sectors via PhilGEPS': 'Mga inihayag na sektor ng pagbili sa PhilGEPS',
@@ -19693,17 +19693,17 @@ const TranslationEngine = {
       'Infrastructure & Construction': 'Imprastraktura at Konstruksyon',
       'Handling multi-purpose buildings and road works.': 'Namamahala sa mga gusaling pangmaramihan at gawaing kalsada.',
       'Medical & Laboratory Suppliers': 'Mga Tagapagtustos ng Medikal at Laboratoryo',
-      'Supplying essential hospital equipment and lab supplies to the Villasis Civic Regional Medical and Trauma Center.':
-        'Nagbibigay ng mahahalagang kagamitan sa ospital at laboratoryo para sa Villasis Civic Regional Medical and Trauma Center.',
+      'Supplying essential hospital equipment and lab supplies to the Santo Tomas Civic Regional Medical and Trauma Center.':
+        'Nagbibigay ng mahahalagang kagamitan sa ospital at laboratoryo para sa Santo Tomas Civic Regional Medical and Trauma Center.',
       'Heavy Equipment & Fleet Maintenance': 'Mabibigat na Kagamitan at Pagmimintina ng Sasakyan',
-      'Handling vehicle repairs and parts for the Villasis LGU and local irrigation administration.':
-        'Namamahala sa pagkukumpuni at piyesa ng mga sasakyan para sa LGU Villasis at lokal na irigasyon.',
+      'Handling vehicle repairs and parts for the Santo Tomas LGU and local irrigation administration.':
+        'Namamahala sa pagkukumpuni at piyesa ng mga sasakyan para sa LGU Santo Tomas at lokal na irigasyon.',
       'Agricultural Support': 'Suporta sa Agrikultura',
-      'Contractors providing seeds, fertilizers, and equipment for the Villasis agricultural sector.':
-        'Mga kontratistang nagbibigay ng binhi, pataba, at kagamitan para sa sektor ng agrikultura ng Villasis.',
+      'Contractors providing seeds, fertilizers, and equipment for the Santo Tomas agricultural sector.':
+        'Mga kontratistang nagbibigay ng binhi, pataba, at kagamitan para sa sektor ng agrikultura ng Santo Tomas.',
       'DPWH • Infrastructure': 'DPWH • Imprastraktura',
       '6th District · DPWH': 'Ika-6 na Distrito · DPWH',
-      'Agno River & Lagasit River Drainage Systems and Dikes':
+      'Eastern Pangasinan & Lagasit River Drainage Systems and Dikes':
         'Mga Sistema ng Paagusan at Dike ng Ilog Agno at Lagasit',
       'Brgy. Tumana West Multi-Purpose Building': 'Multi-Purpose Building ng Brgy. Tumana West',
       'Poblacion Multi-Purpose Building': 'Multi-Purpose Building ng Poblacion',
@@ -19724,27 +19724,27 @@ const TranslationEngine = {
       'Commission on Audit (COA) Reports': 'Mga Ulat ng Commission on Audit (COA)',
       'Annual Financial Audit Summaries': 'Buod ng Taunang Pagsusuri sa Pananalapi',
       'Public Audit': 'Pampublikong Audit',
-      'Municipality of Villasis': 'Munisipalidad ng Villasis',
+      'Municipality of Santo Tomas': 'Munisipalidad ng Santo Tomas',
       'LGU & IRA': 'LGU at IRA',
       'Executive Summaries and Financial Statements covering LGU revenue, Internal Revenue Allotment (IRA) utilization, and asset management.':
         'Mga Buod at Pahayag sa Pananalapi na sumasaklaw sa kita ng LGU, paggamit ng IRA, at pamamahala ng ari-arian.',
       'View LGU Financial Summaries': 'Tingnan ang mga Buod sa Pananalapi ng LGU',
-      'Villasis Water District': 'Villasis Water District',
+      'Santo Tomas Water District': 'Santo Tomas Water District',
       'Water & Sanitation': 'Tubig at Kalinisan',
       'Annual Audit Reports verifying water sanitation budgets and operational expenses.':
         'Mga Taunang Ulat ng Audit na sumusuri sa badyet sa tubig at gastusin sa operasyon.',
       'View Water District Audit Reports': 'Tingnan ang mga Ulat ng Audit ng Water District',
       'Barangay Audits': 'Mga Audit ng Barangay',
-      '21 Barangays & SK': '37 Barangay at SK',
-      'Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across the 21 barangays.':
+      '10 barangays & SK': '37 Barangay at SK',
+      'Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across the 10 barangays.':
         'Mga tagasubaybay ng pananagutan para sa pondo ng SK at pag-unlad ng 37 barangay.',
       'View 37 Barangay Trackers': 'Tingnan ang 37 Tagasubaybay ng Barangay',
       'Audited Entities': 'Mga Sinuring Entidad',
       'Barangay & SK Trackers': 'Mga Tagasubaybay ng Barangay at SK',
       'Annual': 'Taunan',
       'COA Financial Filings': 'Mga Paghahain sa Pananalapi ng COA',
-      'Note: BetterVillasis is an independent digital information tool relying on open government data, not a municipal booking platform.':
-        'Paalala: Ang BetterVillasis ay isang independiyenteng digital na gabay batay sa bukas na datos ng pamahalaan, at hindi opisyal na platform sa pag-book ng munisipyo.',
+      'Note: BetterSantoTomas is an independent digital information tool relying on open government data, not a municipal booking platform.':
+        'Paalala: Ang BetterSantoTomas ay isang independiyenteng digital na gabay batay sa bukas na datos ng pamahalaan, at hindi opisyal na platform sa pag-book ng munisipyo.',
       'Live meteorological conditions & municipal hall location • 15.8942°N, 120.6334°E':
         'Kasalukuyang lagay ng panahon at lokasyon ng munisipyo • 15.8942°N, 120.6334°E',
       'Open in Google Maps': 'Buksan sa Google Maps',
@@ -19762,15 +19762,15 @@ const TranslationEngine = {
       'Thunderstorm': 'Bagyo at kulog',
       'Present': 'Kasalukuyan',
       'Gateway of Eastern Pangasinan': 'Pintuan ng Silangang Pangasinan',
-      'Strategically connecting the provinces of Pangasinan, Tarlac, and Nueva Ecija, Villasis serves as the vital junction for regional travel, commerce, and agriculture.':
-        'Nag-uugnay sa mga lalawigan ng Pangasinan, Tarlac, at Nueva Ecija, ang Villasis ay mahalagang sangandaan ng paglalakbay, komersyo, at agrikultura.',
+      'Strategically connecting the provinces of Pangasinan, Tarlac, and Nueva Ecija, Santo Tomas serves as the vital junction for regional travel, commerce, and agriculture.':
+        'Nag-uugnay sa mga lalawigan ng Pangasinan, Tarlac, at Nueva Ecija, ang Santo Tomas ay mahalagang sangandaan ng paglalakbay, komersyo, at agrikultura.',
       'Modern Commercial Hub': 'Makabagong Sentro ng Komersyo',
       'Home to major commercial complexes, banking hubs, modern public markets, and premier health facilities serving over 67,000 residents and neighboring towns.':
         'Tahanan ng malalaking pamilihan, mga bangko, makabagong palengke, at mga pasilidad pangkalusugan na naglilingkod sa mahigit 67,000 residente at karatig-bayan.',
       'Official Facebook Page': 'Opisyal na Pahina sa Facebook',
       'Real-time updates, straight from our page': 'Mga napapanahong balita, direkta mula sa aming pahina',
-      'Follow the Official LGU Villasis Facebook Page for the latest announcements, advisories, events, and community updates as they happen.':
-        'Subaybayan ang Opisyal na Pahina sa Facebook ng LGU Villasis para sa mga pinakabagong anunsyo, abiso, at kaganapan sa komunidad.',
+      'Follow the Official LGU Santo Tomas Facebook Page for the latest announcements, advisories, events, and community updates as they happen.':
+        'Subaybayan ang Opisyal na Pahina sa Facebook ng LGU Santo Tomas para sa mga pinakabagong anunsyo, abiso, at kaganapan sa komunidad.',
       'Official announcements & advisories': 'Mga opisyal na anunsyo at abiso',
       'Events & community programs': 'Mga kaganapan at programang pangkomunidad',
       'Posted in real time, as it happens': 'Inilalathala sa totoong oras',
@@ -19778,8 +19778,8 @@ const TranslationEngine = {
       "Can't see the feed?": 'Hindi makita ang feed?',
       'Open it on Facebook': 'Buksan sa Facebook',
       'From our Facebook Page': 'Mula sa Aming Pahina sa Facebook',
-      'The latest posts published by the Official LGU Villasis Facebook Page.': 'Ang mga pinakabagong post mula sa Opisyal na Pahina sa Facebook ng LGU Villasis.',
-      'Visit the Official LGU Villasis Facebook Page': 'Bisitahin ang Opisyal na Pahina sa Facebook ng LGU Villasis',
+      'The latest posts published by the Official LGU Santo Tomas Facebook Page.': 'Ang mga pinakabagong post mula sa Opisyal na Pahina sa Facebook ng LGU Santo Tomas.',
+      'Visit the Official LGU Santo Tomas Facebook Page': 'Bisitahin ang Opisyal na Pahina sa Facebook ng LGU Santo Tomas',
       'Currently in office': 'Kasalukuyang Nanunungkulan',
       'Leadership': 'Pamunuan',
       'See the full Government Directory (Sangguniang Bayan & Department Heads)':
@@ -19810,16 +19810,16 @@ const TranslationEngine = {
       'General Feedback': 'Pangkalahatang Puna',
       'Page / Section': 'Pahina / Seksyon',
       'Submit Report / Information': 'Isumite ang Ulat / Impormasyon',
-      'Cost to the People of Villasis =': 'Gastos sa mga Mamamayan ng Villasis =',
+      'Cost to the People of Santo Tomas =': 'Gastos sa mga Mamamayan ng Santo Tomas =',
       'Volunteer with us': 'Magboluntaryo sa amin',
       'Contribute code with us': 'Mag-ambag ng code sa amin',
       'All public information sourced from official government portals.': 'Lahat ng pampublikong impormasyon ay mula sa mga opisyal na portal ng pamahalaan.',
       'View Services': 'Tingnan ang mga Serbisyo',
-      'Online Services via LGU Villasis Portal': 'Mga Online na Serbisyo sa LGU Villasis Portal',
-      'Villasis Public Market': 'Pamilihang Bayan ng Villasis',
-      'Villasis Slaughterhouse': 'Katayan ng Bayan ng Villasis',
+      'Online Services via LGU Santo Tomas Portal': 'Mga Online na Serbisyo sa LGU Santo Tomas Portal',
+      'Santo Tomas Public Market': 'Pamilihang Bayan ng Santo Tomas',
+      'Santo Tomas Slaughterhouse': 'Katayan ng Bayan ng Santo Tomas',
       'Approved Municipal Appropriations': 'Inaprubahang Pondo ng Munisipalidad',
-      'Villasis Annual Municipal Budgets': 'Taunang Badyet ng Munisipalidad ng Villasis',
+      'Santo Tomas Annual Municipal Budgets': 'Taunang Badyet ng Munisipalidad ng Santo Tomas',
       'Verified annual budget appropriations declared operative by the Sangguniang Panlalawigan of Pangasinan.':
         'Mga beripikadong taunang badyet na idineklarang epektibo ng Sangguniang Panlalawigan ng Pangasinan.',
       'FY 2026 Annual Budget': 'Taunang Badyet para sa FY 2026',
@@ -19831,13 +19831,13 @@ const TranslationEngine = {
       'Statutory Funds & Mandated Shares': 'Mga Itinakdang Pondo at Bahagi',
       'Public Financial Accountability': 'Pananagutan sa Pampublikong Pananalapi',
       'Official Budget, Procurement & Audit Portals': 'Mga Opisyal na Portal ng Badyet, Pagbili at Audit',
-      'Tracked Public Works in Villasis, Pangasinan': 'Mga Sinusubaybayang Proyektong Pampubliko sa Villasis, Pangasinan',
+      'Tracked Public Works in Santo Tomas, Pangasinan': 'Mga Sinusubaybayang Proyektong Pampubliko sa Santo Tomas, Pangasinan',
       'The Executive Branch': 'Ang Sangay Tagapagpaganap',
       'The central administration and executive offices of the municipality.':
         'Ang sentral na administrasyon at mga tanggapang tagapagpaganap ng munisipalidad.',
-      'Office of the Municipal Mayor, Villasis Municipal Hall': 'Tanggapan ng Alkalde ng Bayan, Villasis Municipal Hall',
-      'Office of the Vice Mayor, Villasis Municipal Hall': 'Tanggapan ng Bise Alkalde, Villasis Municipal Hall',
-      'Villasis Municipal Hall, Villasis': 'Villasis Municipal Hall, Villasis',
+      'Office of the Municipal Mayor, Santo Tomas Municipal Hall': 'Tanggapan ng Alkalde ng Bayan, Santo Tomas Municipal Hall',
+      'Office of the Vice Mayor, Santo Tomas Municipal Hall': 'Tanggapan ng Bise Alkalde, Santo Tomas Municipal Hall',
+      'Santo Tomas Municipal Hall, Santo Tomas': 'Santo Tomas Municipal Hall, Santo Tomas',
       'Municipal Vice Mayor · Presiding Officer': 'Bise Alkalde ng Bayan · Tagapangulo',
       'Sangguniang Bayan (Municipal Council)': 'Sangguniang Bayan (Konseho ng Bayan)',
       'The local legislative body responsible for passing ordinances, resolutions, and the municipal budget.':
@@ -19854,13 +19854,13 @@ const TranslationEngine = {
       'Sangguniang Kabataan · Ex-Officio': 'Sangguniang Kabataan · Ex-Officio',
       'Municipal Offices': 'Mga Tanggapan ng Munisipyo',
       'Executive Department Heads & Key Offices': 'Mga Pinuno ng Departamento at Pangunahing Tanggapan',
-      'The civil service departments driving the day-to-day operations and services of Villasis.':
-        'Ang mga departamento ng serbisyo sibil na nagpapatakbo ng pang-araw-araw na operasyon at serbisyo ng Villasis.',
+      'The civil service departments driving the day-to-day operations and services of Santo Tomas.':
+        'Ang mga departamento ng serbisyo sibil na nagpapatakbo ng pang-araw-araw na operasyon at serbisyo ng Santo Tomas.',
       'Public Employment Service Office': 'Tanggapan ng Serbisyong Pang-empleyo (PESO)',
       '· PESO Manager': '· Tagapamahala ng PESO',
       'Job placement, local recruitment activities, and employment facilitation.':
         'Paghahanap ng trabaho, lokal na pagre-recruit, at pagpapadali ng empleyo.',
-      'Zone IV Poblacion, Villasis Municipal Hall': 'Zone IV Poblacion, Villasis Municipal Hall',
+      'Zone IV Poblacion, Santo Tomas Municipal Hall': 'Zone IV Poblacion, Santo Tomas Municipal Hall',
       'Municipal Engineering Office': 'Tanggapan ng Inhenyeriya ng Munisipyo',
       '· In-Charge of Office': '· Tagapamahala ng Tanggapan',
       'Infrastructure planning, building permits, and public works maintenance.':
@@ -19892,9 +19892,9 @@ const TranslationEngine = {
         'Pangongolekta ng mga lokal na buwis, bayarin sa permit sa negosyo, at pamamahagi ng pondo ng munisipyo.',
       'Tax & Treasury': 'Buwis at Ingat-Yaman',
       'Barangay Units': 'Mga Yunit ng Barangay',
-      '21 Barangays of Villasis': '37 Barangay ng Villasis',
-      'Official political subdivisions of the Municipality of Villasis, Pangasinan (Source: DILG / COMELEC / PSA)':
-        'Mga opisyal na subdibisyong pampulitika ng Munisipalidad ng Villasis, Pangasinan (Sanggunian: DILG / COMELEC / PSA)',
+      '10 barangays of Santo Tomas': '37 Barangay ng Santo Tomas',
+      'Official political subdivisions of the Municipality of Santo Tomas, Pangasinan (Source: DILG / COMELEC / PSA)':
+        'Mga opisyal na subdibisyong pampulitika ng Munisipalidad ng Santo Tomas, Pangasinan (Sanggunian: DILG / COMELEC / PSA)',
       'All (37)': 'Lahat (37)',
       'Poblacion Zones (5)': 'Mga Sona ng Poblacion (5)',
       'Barangays (32)': 'Mga Barangay (32)',
@@ -19910,7 +19910,7 @@ const TranslationEngine = {
       'Direct delivery to': 'Direktang pagpapadala sa',
       'Add Missing Info': 'Magdagdag ng Kulang na Impormasyon',
       'Government Directory (Officials / SB)': 'Direktoryo ng Pamahalaan (Mga Opisyal / SB)',
-      '21 Barangays & Barangay Captains': '37 Barangay at mga Punong Barangay',
+      '10 barangays & Barangay Captains': '37 Barangay at mga Punong Barangay',
       'Municipal Offices & Department Heads': 'Mga Tanggapan ng Munisipyo at Pinuno ng Departamento',
       'Transparency / Budget / DPWH': 'Transparency / Badyet / DPWH',
       'Services & Requirements': 'Mga Serbisyo at Kinakailangan',
@@ -19955,7 +19955,7 @@ const TranslationEngine = {
       'Government': 'Pamahalaan',
       'News': 'Balita',
       'Civic Leadership Archive': 'Arkibo ng Pamunuang Sibiko',
-      'Mayors of Villasis, Pangasinan': 'Mga Alkalde ng Villasis, Pangasinan',
+      'Mayors of Santo Tomas, Pangasinan': 'Mga Alkalde ng Santo Tomas, Pangasinan',
       'Chronological transitions of municipal leadership and notable milestones from the post-war era to the present.':
         'Kronolohikal na paglipat ng pamunuan ng munisipalidad at mahahalagang yugto mula pagkatapos ng digmaan hanggang sa kasalukuyan.',
       'Modern and Recent Mayors (2000s to Present)': 'Makabago at Kamakailang mga Alkalde (2000s hanggang Kasalukuyan)',
@@ -19969,20 +19969,20 @@ const TranslationEngine = {
       'Longest-Serving': 'Pinakamatagal na Naglingkod',
       'Prior to 1954': 'Bago ang 1954',
       'Governor & DAR Secretary': 'Gobernador at Kalihim ng DAR',
-      'The incumbent mayor of Villasis. First elected in 2022 and ran unopposed in the 2025 midterm elections, overseeing continuing commercial growth and infrastructure expansion along the TPLEX corridor.':
-        'Ang kasalukuyang alkalde ng Villasis. Unang nahalal noong 2022 at tumakbong walang kalaban sa 2025 midterm elections, pinamumunuan ang patuloy na paglago ng komersyo at imprastraktura sa kahabaan ng TPLEX corridor.',
-      'Served the maximum three consecutive terms, guiding Villasis through rapid modernization, business expansion including SM City Villasis, COVID-19 response, and Typhoon Pepeng flood recovery.':
-        'Naglingkod ng tatlong magkakasunod na termino, ginabayan ang Villasis sa mabilis na modernisasyon, paglawak ng negosyo kabilang ang SM City Villasis, pagtugon sa COVID-19, at pagbangon mula sa Bagyong Pepeng.',
+      'The incumbent mayor of Santo Tomas. First elected in 2022 and ran unopposed in the 2025 midterm elections, overseeing continuing commercial growth and infrastructure expansion along the TPLEX corridor.':
+        'Ang kasalukuyang alkalde ng Santo Tomas. Unang nahalal noong 2022 at tumakbong walang kalaban sa 2025 midterm elections, pinamumunuan ang patuloy na paglago ng komersyo at imprastraktura sa kahabaan ng TPLEX corridor.',
+      'Served the maximum three consecutive terms, guiding Santo Tomas through rapid modernization, business expansion including SM City Santo Tomas, COVID-19 response, and Typhoon Pepeng flood recovery.':
+        'Naglingkod ng tatlong magkakasunod na termino, ginabayan ang Santo Tomas sa mabilis na modernisasyon, paglawak ng negosyo kabilang ang SM City Santo Tomas, pagtugon sa COVID-19, at pagbangon mula sa Bagyong Pepeng.',
       'A retired police major whose 2004 victory ended a 37-year political stronghold. Over three terms, he spearheaded the major renovation of the historic 1924 Presidencia and modernized agricultural and local infrastructure.':
         'Isang retiradong police major na nagwakas sa 37-taong pamumuno noong 2004. Sa loob ng tatlong termino, pinangunahan niya ang malawakang pagkukumpuni ng makasaysayang 1924 Presidencia at modernisasyon ng agrikultura at imprastraktura.',
-      'Elected at the turn of the millennium as the first female mayor of Villasis, succeeding long-time local chief executive Remigio Yu.':
-        'Nahalal sa pagpasok ng bagong milenyo bilang kauna-unahang babaeng alkalde ng Villasis, na humalili sa matagal nang alkalde na si Remigio Yu.',
-      'Began his public service as Mayor of Villasis, helping restore St. Anthony of Padua Parish after the 1946 tornado before serving as Pangasinan Governor (1954–1963) and Agrarian Reform Secretary/Minister (1971–1986).':
-        'Nagsimula ang kanyang paglilingkod publiko bilang Alkalde ng Villasis, tumulong sa pagpapanumbalik ng Parokya ng San Antonio ng Padua matapos ang buhawi noong 1946 bago nagsilbi bilang Gobernador ng Pangasinan (1954–1963) at Kalihim/Ministro ng Repormang Agraryo (1971–1986).',
+      'Elected at the turn of the millennium as the first female mayor of Santo Tomas, succeeding long-time local chief executive Remigio Yu.':
+        'Nahalal sa pagpasok ng bagong milenyo bilang kauna-unahang babaeng alkalde ng Santo Tomas, na humalili sa matagal nang alkalde na si Remigio Yu.',
+      'Began his public service as Mayor of Santo Tomas, helping restore St. Anthony of Padua Parish after the 1946 tornado before serving as Pangasinan Governor (1954–1963) and Agrarian Reform Secretary/Minister (1971–1986).':
+        'Nagsimula ang kanyang paglilingkod publiko bilang Alkalde ng Santo Tomas, tumulong sa pagpapanumbalik ng Parokya ng San Antonio ng Padua matapos ang buhawi noong 1946 bago nagsilbi bilang Gobernador ng Pangasinan (1954–1963) at Kalihim/Ministro ng Repormang Agraryo (1971–1986).',
       'Tourism & Heritage': 'Turismo at Pamana',
-      'Landmarks & Points of Interest in Villasis': 'Mga Palatandaan at Pasyalan sa Villasis',
-      'Explore historical landmarks, photo markers, tranquil nature spots in Acop, and local waypoints strictly within the Municipality of Villasis.':
-        'Tuklasin ang mga makasaysayang palatandaan, mga lugar pangkuhanan ng litrato, tahimik na kalikasan sa Acop, at mga lokal na daanan sa loob ng Munisipalidad ng Villasis.',
+      'Landmarks & Points of Interest in Santo Tomas': 'Mga Palatandaan at Pasyalan sa Santo Tomas',
+      'Explore historical landmarks, photo markers, tranquil nature spots in Acop, and local waypoints strictly within the Municipality of Santo Tomas.':
+        'Tuklasin ang mga makasaysayang palatandaan, mga lugar pangkuhanan ng litrato, tahimik na kalikasan sa Acop, at mga lokal na daanan sa loob ng Munisipalidad ng Santo Tomas.',
       'All (10)': 'Lahat (10)',
       'Historical & Cultural (2)': 'Makasaysayan at Kultura (2)',
       'Photo & Markers (3)': 'Larawan at Palatandaan (3)',
@@ -20003,16 +20003,16 @@ const TranslationEngine = {
       'Route Waypoint': 'Waypoint ng Ruta',
       'Founded: Nov 28, 1852': 'Itinatag: Nob 28, 1852',
       'Town Fiesta: June 13 (St. Anthony of Padua)': 'Kapistahan: Hunyo 13 (San Antonio de Padua)',
-      'ZIP Code: 2427': 'ZIP Code: 2427',
-      '6th District · PSGC 0105547000': 'Ika-6 na Distrito · PSGC 0105547000',
+      'ZIP Code: 2426': 'ZIP Code: 2426',
+      '6th District · PSGC 0105540000': 'Ika-6 na Distrito · PSGC 0105540000',
       'View full municipal statistics & demographics': 'Tingnan ang buong estadistika at demograpiya ng bayan',
-      'Prepare Your Requirements Before Visiting Villasis Municipal Hall': 'Ihanda ang Iyong mga Dokumento Bago Bumisita sa Presidencia',
+      'Prepare Your Requirements Before Visiting Santo Tomas Municipal Hall': 'Ihanda ang Iyong mga Dokumento Bago Bumisita sa Presidencia',
       'Check step-by-step checklists, fees, processing times, and office hours (Mon–Fri, 8:00 AM – 5:00 PM) across all 16 municipal offices.': 'Tingnan ang kumpletong listahan ng requirements, bayarin, oras ng proseso, at oras ng opisina (Lun–Biy, 8:00 AM – 5:00 PM) sa 16 na tanggapan ng munisipyo.',
       'Browse 50+ Services': 'Tingnan ang 50+ Serbisyo',
       'Office Hours & Contacts': 'Oras ng Opisina at Kontak',
       'Citizen Service Directory': 'Direktoryo ng Serbisyo para sa Mamamayan',
       'Municipal Services & Citizen Guides': 'Mga Serbisyo ng Munisipyo at Gabay sa Mamamayan',
-      'Direct step-by-step requirements, fees, and office locations for the most requested LGU Villasis transactions.': 'Direktang gabay sa mga kailangan, bayarin, at lokasyon ng opisina para sa mga pangunahing transaksyon sa LGU Villasis.',
+      'Direct step-by-step requirements, fees, and office locations for the most requested LGU Santo Tomas transactions.': 'Direktang gabay sa mga kailangan, bayarin, at lokasyon ng opisina para sa mga pangunahing transaksyon sa LGU Santo Tomas.',
       'View all 50+ services': 'Tingnan lahat ng 50+ serbisyo',
       'Certificates & Civil Registry': 'Mga Sertipiko at Civil Registry',
       'Business Permits & Licensing': 'Business Permit at Lisensya',
@@ -20030,16 +20030,16 @@ const TranslationEngine = {
       'Hubs & Gateways (2)': 'Sentro at Lagusan (2)',
       'Hubs & Gateways': 'Sentro at Lagusan',
       'Carmen Bridge & Tupig Strip': 'Tulay ng Carmen at Hilera ng Tupig',
-      'SM City Villasis & Carmen Bus Hub': 'SM City Villasis at Terminal ng Bus sa Carmen',
-      'TPLEX Villasis / Carmen Interchange': 'TPLEX Villasis / Carmen Interchange',
-      'PNP Villasis Police Station': 'Himpilan ng Pulisya ng PNP Villasis',
-      'BFP Villasis Fire Station': 'Himpilan ng Bumbero ng BFP Villasis',
+      'SM City Santo Tomas & Carmen Bus Hub': 'SM City Santo Tomas at Terminal ng Bus sa Carmen',
+      'TPLEX Santo Tomas / Carmen Interchange': 'TPLEX Santo Tomas / Carmen Interchange',
+      'PNP Santo Tomas Police Station': 'Himpilan ng Pulisya ng PNP Santo Tomas',
+      'BFP Santo Tomas Fire Station': 'Himpilan ng Bumbero ng BFP Santo Tomas',
       'Disaster & Emergency Response': 'Pagtugon sa Sakuna at Emerhensya',
-      'Villasis RHU Hospital & RHU': 'Ospital ng Villasis RHU at RHU',
+      'Santo Tomas RHU Hospital & RHU': 'Ospital ng Santo Tomas RHU at RHU',
       'PANELCO III (Tomana & Carmen)': 'PANELCO III (Tomana at Carmen)',
-      'Official LGU Villasis Public Email': 'Opisyal na Pampublikong Email ng LGU Villasis',
-      'Villasis Municipal Hall (Municipal Hall)': 'Ang Presidencia (Munisipyo)',
-      'Help Keep BetterVillasis Accurate': 'Tulungang Panatilihing Wasto ang BetterVillasis',
+      'Official LGU Santo Tomas Public Email': 'Opisyal na Pampublikong Email ng LGU Santo Tomas',
+      'Santo Tomas Municipal Hall (Municipal Hall)': 'Ang Presidencia (Munisipyo)',
+      'Help Keep BetterSantoTomas Accurate': 'Tulungang Panatilihing Wasto ang BetterSantoTomas',
       'Spot outdated details or missing barangay and office info?': 'May napansing lumang detalye o kulang na impormasyon sa barangay at opisina?',
       'Submit a Correction or Update': 'Magpadala ng Pagwawasto o Update',
       'Service Guides & Charter': 'Gabay sa Serbisyo at Charter',
@@ -20079,37 +20079,37 @@ const TranslationEngine = {
       "Special Education Funds": "Pondo ti Espesial nga Edukasion",
       "Procurement": "Panaggatang (Procurement)",
       "DPWH Projects": "Dagiti Proyekto ti DPWH",
-      "Vegetable Bowl of Pangasinan": "Hardin ti Nateng ti Pangasinan",
-      "Thriving Along the Agno River and MacArthur Highway": "Dumurdur-as iti Igid ti Karayan Agno ken MacArthur Highway",
-      "Founded: March 4, 1748": "Naipasdek: Marso 4, 1748",
-      "Talong Festival · St. Anthony Abbot Parish": "Talong Festival · Parokia ni San Antonio Abad",
-      "5th District · PSGC 0105547000": "Maika-5 a Distrito · PSGC 0105547000",
-      "Take Villasis Heritage Quiz": "Sungbatan ti Villasis Heritage Quiz",
-      "Read full About Villasis guide": "Basaen ti kompleto a giya maipanggep iti Villasis",
+      "Corn Capital of Eastern Pangasinan": "Hardin ti Nateng ti Pangasinan",
+      "Thriving Along the the 5th Congressional District of Pangasinan": "Dumurdur-as iti Igid ti Karayan Agno ken MacArthur Highway",
+      "Founded: February 10, 1908": "Naipasdek: Pebrero 10, 1908",
+      "Corn Festival · St. Thomas Aquinas Parish": "Corn Festival · Parokia ni Santo Tomas de Aquino",
+      "5th District · PSGC 0105540000": "Maika-5 a Distrito · PSGC 0105540000",
+      "Take Santo Tomas Heritage Quiz": "Sungbatan ti Santo Tomas Heritage Quiz",
+      "Read full About Santo Tomas guide": "Basaen ti kompleto a giya maipanggep iti Santo Tomas",
       "Official Source: PSA 2024 POPCEN": "Opisial a Nagtaudan: PSA 2024 POPCEN",
-      "Official Source: PSA PSGC 0105547000": "Opisial a Nagtaudan: PSA PSGC 0105547000",
+      "Official Source: PSA PSGC 0105540000": "Opisial a Nagtaudan: PSA PSGC 0105540000",
       "Official Source: DOF / BLGF": "Opisial a Nagtaudan: DOF / BLGF",
       "Official Source: PSA / LMB": "Opisial a Nagtaudan: PSA / LMB",
-      "Official Computed: 65,086 ÷ 75.83 km²": "Opisial a Kuwenta: 65,086 ÷ 75.83 km²",
-      "21 Barangays": "21 a Barangay",
-      "Chronological transitions of municipal leadership in the Municipality of Villasis from 2001 to the present.": "Kronolohikal a panagsisinnublat dagiti lider ti Munisipalidad ti Villasis manipud 2001 agingga ita.",
+      "Official Computed: 14,894 ÷ 12.99 km²": "Opisial a Kuwenta: 14,894 ÷ 12.99 km²",
+      "10 barangays": "10 a barangay",
+      "Chronological transitions of municipal leadership in the Municipality of Santo Tomas from 2001 to the present.": "Kronolohikal a panagsisinnublat dagiti lider ti Munisipalidad ti Santo Tomas manipud 2001 agingga ita.",
       "Modern Municipal Leadership (2001 – Present)": "Baro a Panagturay ti Munisipio (2001 – Agdama)",
       "2025 – Present": "2025 – Agdama",
       "Incumbent": "Agdama nga Agserserbi",
       "2 Consecutive Terms": "2 nga Agsaruno a Termino",
       "3 Consecutive Terms": "3 nga Agsaruno a Termino",
-      "Incumbent Municipal Mayor of Villasis elected in the May 12, 2025 elections (19,958 votes), continuing local governance, agricultural market modernization, and community services.": "Agdama a Mayor ti Villasis a nabutosan idi Mayo 12, 2025 (19,958 a botos), mangitultuloy iti lokal a panagturay, modernisasion ti tiendaan ti agrikultura, ken serbisio iti komunidad.",
-      "Served three consecutive terms leading Villasis through public infrastructure upgrades, COVID-19 response, and growth of the Villasis Bagsakan agricultural trading hub.": "Nagserbi iti tallo nga agsaruno a termino a nangidaulo iti panagpasayaat ti imprastraktura, panagsungbat iti COVID-19, ken panagdakkel ti Villasis Bagsakan.",
-      "Served two terms as Municipal Mayor, advancing social services, education support, and annual Talong Festival agro-tourism promotions.": "Nagserbi iti dua a termino kas Mayor ti Munisipio, nangipangruna iti serbisio sosial, suporta iti edukasion, ken tinawen a Talong Festival.",
-      "Served three consecutive terms at the start of the 2000s, modernizing municipal facilities and positioning Villasis as Pangasinan’s premier vegetable trading center.": "Nagserbi iti tallo nga agsaruno a termino iti rugi ti dekada 2000, nangmodernisa kadagiti pasilidad ti munisipio ken nangipuesto iti Villasis kas kangrunaan a sentro ti komersio ti nateng iti Pangasinan.",
+      "Incumbent Municipal Mayor of Santo Tomas elected in the May 12, 2025 elections (19,958 votes), continuing local governance, agricultural market modernization, and community services.": "Agdama a Mayor ti Santo Tomas a nabutosan idi Mayo 12, 2025 (19,958 a botos), mangitultuloy iti lokal a panagturay, modernisasion ti tiendaan ti agrikultura, ken serbisio iti komunidad.",
+      "Served three consecutive terms leading Santo Tomas through public infrastructure upgrades, COVID-19 response, and growth of the Santo Tomas Public Market agricultural trading hub.": "Nagserbi iti tallo nga agsaruno a termino a nangidaulo iti panagpasayaat ti imprastraktura, panagsungbat iti COVID-19, ken panagdakkel ti Santo Tomas Public Market.",
+      "Served two terms as Municipal Mayor, advancing social services, education support, and annual Corn Festival agro-tourism promotions.": "Nagserbi iti dua a termino kas Mayor ti Munisipio, nangipangruna iti serbisio sosial, suporta iti edukasion, ken tinawen a Corn Festival.",
+      "Served three consecutive terms at the start of the 2000s, modernizing municipal facilities and positioning Santo Tomas as Pangasinan’s premier vegetable trading center.": "Nagserbi iti tallo nga agsaruno a termino iti rugi ti dekada 2000, nangmodernisa kadagiti pasilidad ti munisipio ken nangipuesto iti Santo Tomas kas kangrunaan a sentro ti komersio ti nateng iti Pangasinan.",
       "Check step-by-step checklists, fees, processing times, and office hours (Mon–Fri, 8:00 AM – 5:00 PM) across all 17 municipal offices.": "Kitaen dagiti checklist, bayad, oras ti proseso, ken oras ti opisina (Lun–Biy, 8:00 AM – 5:00 PM) kadagiti amin a 17 nga opisina ti munisipio.",
       "Birth, marriage, and death certificates, late registration, and clerical corrections at the Local Civil Registrar.": "Dagiti sertipiko ti pannakayanak, kasar, ken ipupusay, naladaw a rehistrasion, ken panagatur iti Local Civil Registrar.",
       "New business registration, annual BPLS renewals, Public Market & Slaughterhouse clearances, and tricycle franchises.": "Baro a rehistrasion ti negosio, tinawen a BPLS renewal, clearance iti Tiendaan ken Pagpartian, ken prangkisa ti traysikel.",
       "Real Property Tax (RPT) payments, Community Tax Certificate (Cedula), and tax declarations at the Treasurer & Assessor.": "Panagbayad ti Amilyar (RPT), Sedula (Community Tax Certificate), ken tax declaration iti Tesorero ken Assessor.",
       "Senior Citizen & PWD IDs, Solo Parent ID, Certificate of Indigency, social case studies, and AICS assistance.": "ID ti Senior Citizen ken PWD, Solo Parent ID, Certificate of Indigency, social case study, ken tulong nga AICS.",
-      "Rural Health Unit consultations, maternal & child immunization across 21 barangays, and Villasis RHU I & birthing facility info.": "Konsultasion iti Rural Health Unit, bakuna para kadagiti inna ken ubbing iti 21 a barangay, ken impormasion ti Villasis RHU I ken birthing facility.",
+      "Rural Health Unit consultations, maternal & child immunization across 10 barangays, and Santo Tomas RHU I & birthing facility info.": "Konsultasion iti Rural Health Unit, bakuna para kadagiti inna ken ubbing iti 10 a barangay, ken impormasion ti Santo Tomas RHU I ken birthing facility.",
       "Verified 2023–2026 Municipal Ordinances and Sangguniang Bayan resolutions reviewed by the Sangguniang Panlalawigan.": "Dagiti beripikado nga Ordinansa ti Munisipio ken resolusion ti Sangguniang Bayan (2023–2026) a sinukimat ti Sangguniang Panlalawigan.",
-      "Financial accountability data for Villasis — CY 2026 appropriations, BLGF fiscal outturn, DPWH Pangasinan 3rd DEO infrastructure, and COA audit reports — all in one place.": "Datos ti panagsungbat iti pinansia ti Villasis — badyet ti CY 2026, report ti BLGF, imprastraktura ti DPWH Pangasinan 3rd DEO, ken report ti COA — iti maymaysa a lugar.",
+      "Financial accountability data for Santo Tomas — CY 2026 appropriations, BLGF fiscal outturn, DPWH Pangasinan 3rd DEO infrastructure, and COA audit reports — all in one place.": "Datos ti panagsungbat iti pinansia ti Santo Tomas — badyet ti CY 2026, report ti BLGF, imprastraktura ti DPWH Pangasinan 3rd DEO, ken report ti COA — iti maymaysa a lugar.",
       "CY 2026 Budget (SP Res. 40-2026)": "Badyet ti CY 2026 (SP Res. 40-2026)",
       "DPWH Pangasinan 5th District": "DPWH Pangasinan Maika-5 a Distrito",
       "Municipal Fiscal & Procurement Overview": "Pakabuklan ti Pinansia ken Panaggatang ti Munisipio",
@@ -20119,25 +20119,25 @@ const TranslationEngine = {
       "Procurement & Public Works Sectors": "Dagiti Sektor ti Panaggatang ken Obra Publiko",
       "Disclosed procurement categories via PhilGEPS": "Dagiti naipakaammo a kategoria ti panaggatang iti PhilGEPS",
       "Roads & Public Infrastructure": "Dagiti Kalsada ken Imprastraktura ti Publiko",
-      "Municipal road improvements, multi-purpose buildings, and Agno River flood-control works via DPWH Pangasinan 3rd DEO.": "Panagpasayaat ti kalsada, multi-purpose buildings, ken proyekto ti panagkontrol ti layus iti Karayan Agno babaen ti DPWH Pangasinan 3rd DEO.",
+      "Municipal road improvements, multi-purpose buildings, and Eastern Pangasinan flood-control works via DPWH Pangasinan 3rd DEO.": "Panagpasayaat ti kalsada, multi-purpose buildings, ken proyekto ti panagkontrol ti layus iti Karayan Agno babaen ti DPWH Pangasinan 3rd DEO.",
       "Public Market & Bagsakan Facilities": "Tiendaan ti Ili ken Pasilidad ti Bagsakan",
-      "Upgrades, sanitation, and operations supporting the Villasis Bagsakan Market and municipal economic enterprises.": "Panagpasayaat, kinadalus, ken operasion a mangsuporta iti Villasis Bagsakan Market ken lokal a negosio.",
+      "Upgrades, sanitation, and operations supporting the Santo Tomas Municipal Public Market and municipal economic enterprises.": "Panagpasayaat, kinadalus, ken operasion a mangsuporta iti Santo Tomas Municipal Public Market ken lokal a negosio.",
       "Health & Social Welfare Supplies": "Dagiti Ramit ti Salun-at ken Serbisio Sosial",
-      "Medicines, RHU medical supplies, and disaster preparedness kits for the Villasis Rural Health Unit and MDRRMO.": "Dagiti agas, ramit medikal ti RHU, ken kit ti panagsagana iti didigra para iti Villasis RHU ken MDRRMO.",
-      "Seeds, farm inputs, and irrigation support programs for Villasis’s vegetable and rice farming communities.": "Dagiti bin-i, ramit ti panagtalon, ken suporta iti irigasion para kadagiti mannalon ti nateng ken pagay ti Villasis.",
+      "Medicines, RHU medical supplies, and disaster preparedness kits for the Santo Tomas Rural Health Unit and MDRRMO.": "Dagiti agas, ramit medikal ti RHU, ken kit ti panagsagana iti didigra para iti Santo Tomas RHU ken MDRRMO.",
+      "Seeds, farm inputs, and irrigation support programs for Santo Tomas’s vegetable and rice farming communities.": "Dagiti bin-i, ramit ti panagtalon, ken suporta iti irigasion para kadagiti mannalon ti nateng ken pagay ti Santo Tomas.",
       "5th District · DPWH Pangasinan 3rd DEO": "Maika-5 a Distrito · DPWH Pangasinan 3rd DEO",
       "Public Works and Highway Projects implemented by DPWH Pangasinan 3rd District Engineering Office — select a project area to locate it on the map.": "Dagiti proyekto ti kalsada ken imprastraktura ti DPWH Pangasinan 3rd DEO — pumili ti proyekto tapno makita iti mapa.",
-      "View 21 Barangay Trackers": "Kitaen dagiti 21 a Barangay Tracker",
+      "View 21 Barangay Trackers": "Kitaen dagiti 10 a barangay Tracker",
       "Destinations & Barangays": "Dagiti Destinasion ken Barangay",
       "EXPLORE BY BARANGAY": "SUKIMATEN BABAEN TI BARANGAY",
       "Click any barangay on the map to view its local landmarks, schools, clinics, and public facilities.": "I-click ti aniaman a barangay iti mapa tapno makita dagiti pagilasinan, eskuelaan, klinika, ken pasilidad ti publiko.",
       "VIEW DESTINATION & DIRECTIONS": "KITAEN TI DESTINASION KEN DIREKSION",
-      "ALL 21 BARANGAYS & DESTINATIONS": "AMIN A 21 A BARANGAY KEN DESTINASION",
-      "21 BARANGAYS": "21 A BARANGAY",
-      "Navigate through Villasis’s 21 barangays, municipal facilities, schools, RHU & clinics, and public landmarks. Click any pin to view details and get live turn-by-turn directions.": "Sukimaten dagiti 21 a barangay ti Villasis, pasilidad ti munisipio, eskuelaan, RHU ken klinika, ken pagilasinan. I-click ti aniaman a pin para iti detalye ken direksion.",
+      "ALL 10 barangays & DESTINATIONS": "AMIN A 10 a barangay KEN DESTINASION",
+      "10 barangays": "10 a barangay",
+      "Navigate through Santo Tomas’s 10 barangays, municipal facilities, schools, RHU & clinics, and public landmarks. Click any pin to view details and get live turn-by-turn directions.": "Sukimaten dagiti 10 a barangay ti Santo Tomas, pasilidad ti munisipio, eskuelaan, RHU ken klinika, ken pagilasinan. I-click ti aniaman a pin para iti detalye ken direksion.",
       "Reference only. Not live safety guidance.": "Reperensia laeng. Saan a live a giya ti kinatalged.",
       "Explore": "Sukimaten",
-      "Villasis Municipal Boundary": "Beddeng ti Munisipio ti Villasis",
+      "Santo Tomas Municipal Boundary": "Beddeng ti Munisipio ti Santo Tomas",
       "Municipal Gov & Emergency": "Gobierno ken Emerhensia",
       "Municipal Gov & Safety": "Gobierno ken Kinatalged",
       "Barangays & Halls": "Dagiti Barangay ken Hall",
@@ -20148,14 +20148,14 @@ const TranslationEngine = {
       "Street Map (OpenStreetMap)": "Mapa ti Kalsada (OpenStreetMap)",
       "Clean Light (Esri)": "Nalawag a Mapa (Esri)",
       "FULL MAP": "KOMPLETO A MAPA",
-      "Live meteorological conditions & municipal hall location • 15.9015°N, 120.5883°E · ZIP 2427": "Agdama a kasasaad ti paniempo ken lokasion ti munisipio • 15.9015°N, 120.5883°E · ZIP 2427",
+      "Live meteorological conditions & municipal hall location • 15.8792°N, 120.5883°E · ZIP 2426": "Agdama a kasasaad ti paniempo ken lokasion ti munisipio • 15.8792°N, 120.5883°E · ZIP 2426",
       "Live Typhoon Radar (Windy)": "Live a Radar ti Bagyo (Windy)",
       "Street Map": "Mapa ti Kalsada",
       "Emergency Hub": "Hub ti Emerhensia",
       "Wind & Typhoon": "Angin ken Bagyo",
       "Rain & Thunder": "Tudo ken Gurruod",
       "Clouds": "Dagiti Ulep",
-      "Explore civic heritage, agricultural hubs, cultural festivals, and waypoints within the Municipality of Villasis, Pangasinan.": "Sukimaten ti tawid a sibiko, sentro ti agrikultura, ken pampubliko a parke iti Munisipalidad ti Villasis, Pangasinan.",
+      "Explore civic heritage, agricultural hubs, cultural festivals, and waypoints within the Municipality of Santo Tomas, Pangasinan.": "Sukimaten ti tawid a sibiko, sentro ti agrikultura, ken pampubliko a parke iti Munisipalidad ti Santo Tomas, Pangasinan.",
       "All (4)": "Amin (4)",
       "Historical & Civic (2)": "Pakasaritaan ken Sibiko (2)",
       "Markets & Agriculture (1)": "Tiendaan ken Agrikultura (1)",
@@ -20166,66 +20166,66 @@ const TranslationEngine = {
       "Catholic Parish": "Parokia a Katoliko",
       "Public Park": "Pampubliko a Parke",
       "Parks & Plazas": "Dagiti Parke ken Plaza",
-      "Featured Civic Landmark · Founded March 4, 1748": "Naisangsangayan a Pagilasinan · Naipasdek Marso 4, 1748",
-      "The seat of local governance for the Municipality of Villasis along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza, civic monuments, and public service offices.": "Ti sentro ti lokal a gobierno ti Munisipalidad ti Villasis iti igid ti MacArthur Highway iti Zone I, Poblacion, a nalawlaw iti Town Plaza ken dagiti opisina ti serbisio publiko.",
+      "Featured Civic Landmark · Founded February 10, 1908": "Naisangsangayan a Pagilasinan · Naipasdek Pebrero 10, 1908",
+      "The seat of local governance for the Municipality of Santo Tomas along MacArthur Highway in Zone I, Poblacion, surrounded by the Town Plaza, civic monuments, and public service offices.": "Ti sentro ti lokal a gobierno ti Munisipalidad ti Santo Tomas iti igid ti MacArthur Highway iti Zone I, Poblacion, a nalawlaw iti Town Plaza ken dagiti opisina ti serbisio publiko.",
       "Houses executive, legislative, treasury, and civil registry offices": "Yanna dagiti opisina ti ehekutibo, lehislatibo, tesoreria, ken civil registry",
-      "Directly accessible along MacArthur Highway (ZIP 2427)": "Direkta a madanon iti igid ti MacArthur Highway (ZIP 2427)",
+      "Directly accessible along MacArthur Highway (ZIP 2426)": "Direkta a madanon iti igid ti MacArthur Highway (ZIP 2426)",
       "One of Pangasinan’s largest wholesale agricultural trading centers, connecting local vegetable and crop farmers directly with buyers across Luzon.": "Maysa kadagiti kadakkelan a bagsakan ken sentro ti komersio ti nateng iti Pangasinan a mangikonekta kadagiti mannalon ken gumatgatang iti intero a Luzon.",
       "Fresh farm-gate produce including eggplant, pinakbet vegetables, and corn": "Presko nga apit manipud iti talon a kas iti tarong, nateng a pang-pinakbet, ken mais",
-      "Regulated under the Updated Villasis Market Code (Mun. Ord. 168-050922)": "Iturturong babaen ti Updated Villasis Market Code (Mun. Ord. 168-050922)",
-      "The historic spiritual landmark of Villasis in the heart of Poblacion, anchoring the town’s patronal devotion and community heritage for generations.": "Ti pakasaritaan a simbaan iti puso ti Poblacion a sentro ti pammati ken tawid ti komunidad ti Villasis iti adun a kaputotan.",
-      "Located beside the Villasis Town Plaza and Municipal Hall": "Masarakan iti abay ti Villasis Town Plaza ken Munisipio",
+      "Regulated under the Updated Santo Tomas Market Code (Mun. Ord. 168-050922)": "Iturturong babaen ti Updated Santo Tomas Market Code (Mun. Ord. 168-050922)",
+      "The historic spiritual landmark of Santo Tomas in the heart of Poblacion, anchoring the town’s patronal devotion and community heritage for generations.": "Ti pakasaritaan a simbaan iti puso ti Poblacion a sentro ti pammati ken tawid ti komunidad ti Santo Tomas iti adun a kaputotan.",
+      "Located beside the Santo Tomas Town Plaza and Municipal Hall": "Masarakan iti abay ti Santo Tomas Town Plaza ken Munisipio",
       "Center of annual town fiesta and religious celebrations": "Sentro ti tinawen a piesta ti ili ken narelihiosuan a rambak",
-      "Villasis’s vibrant civic town plaza and landscaped park beside the Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and family gathering spaces.": "Ti naragsak a pampubliko a parke ken plaza ti Villasis iti abay ti Munisipio, nga addaan iti nasilawan a fountain iti rabii, napintas a pagnaan, ken pagpasiaran ti pamilia.",
+      "Santo Tomas’s vibrant civic town plaza and landscaped park beside the Municipal Hall, featuring an illuminated evening fountain, palm-lined walkways, and family gathering spaces.": "Ti naragsak a pampubliko a parke ken plaza ti Santo Tomas iti abay ti Munisipio, nga addaan iti nasilawan a fountain iti rabii, napintas a pagnaan, ken pagpasiaran ti pamilia.",
       "Illuminated evening fountain and open-air community promenade": "Nasilawan a fountain iti rabii ken nalawa a pagpasiaran ti komunidad",
-      "Directly fronting Villasis Town Hall in Zone I, Poblacion": "Mismo iti sango ti Villasis Town Hall iti Zone I, Poblacion",
-      "Recent headlines about Villasis, Pangasinan, gathered from Google News.": "Dagiti kabaruan a damag maipanggep iti Villasis, Pangasinan manipud iti Google News.",
-      "View All Villasis Headlines & LGU Updates": "Kitaen Amin a Damag ken Update ti LGU Villasis",
+      "Directly fronting Santo Tomas Town Hall in Zone I, Poblacion": "Mismo iti sango ti Santo Tomas Town Hall iti Zone I, Poblacion",
+      "Recent headlines about Santo Tomas, Pangasinan, gathered from Google News.": "Dagiti kabaruan a damag maipanggep iti Santo Tomas, Pangasinan manipud iti Google News.",
+      "View All Santo Tomas Headlines & LGU Updates": "Kitaen Amin a Damag ken Update ti LGU Santo Tomas",
       "Official LGU Portal & Updates": "Opisial a Portal ken Update ti LGU",
-      "Official announcements from LGU Villasis": "Dagiti opisial a pakaammo manipud iti LGU Villasis",
-      "Stay informed with official advisories, municipal ordinances, public notices, and community programs from the Municipality of Villasis, Pangasinan.": "Agbalin nga updated kadagiti opisial nga abiso, ordinansa, pampubliko a pakaammo, ken programa ti Munisipalidad ti Villasis, Pangasinan.",
+      "Official announcements from LGU Santo Tomas": "Dagiti opisial a pakaammo manipud iti LGU Santo Tomas",
+      "Stay informed with official advisories, municipal ordinances, public notices, and community programs from the Municipality of Santo Tomas, Pangasinan.": "Agbalin nga updated kadagiti opisial nga abiso, ordinansa, pampubliko a pakaammo, ken programa ti Munisipalidad ti Santo Tomas, Pangasinan.",
       "Official municipal announcements & advisories": "Dagiti opisial a pakaammo ken abiso ti munisipio",
-      "Talong Festival, barangay programs & events": "Talong Festival, dagiti programa ken aktibidad ti barangay",
-      "Verified public notices via villasis.gov.ph": "Dagiti beripikado a pampubliko a pakaammo manipud iti villasis.gov.ph",
-      "Visit villasis.gov.ph": "Bisitaen ti villasis.gov.ph",
-      "Visit Official LGU Villasis Website (villasis.gov.ph)": "Bisitaen ti Opisial a Website ti LGU Villasis (villasis.gov.ph)",
+      "Corn Festival, barangay programs & events": "Corn Festival, dagiti programa ken aktibidad ti barangay",
+      "Verified public notices via santotomas-pangasinan.com": "Dagiti beripikado a pampubliko a pakaammo manipud iti santotomas-pangasinan.com",
+      "Visit santotomas-pangasinan.com": "Bisitaen ti santotomas-pangasinan.com",
+      "Visit Official LGU Santo Tomas Website (santotomas-pangasinan.com)": "Bisitaen ti Opisial a Website ti LGU Santo Tomas (santotomas-pangasinan.com)",
       "Municipal Mayor · 2025–2028": "Mayor ti Ili · 2025–2028",
-      "Source: COMELEC 2025 / LGU Villasis": "Nagtaudan: COMELEC 2025 / LGU Villasis",
+      "Source: COMELEC 2025 / LGU Santo Tomas": "Nagtaudan: COMELEC 2025 / LGU Santo Tomas",
       "Vice Mayor · Presiding Officer (6th Term)": "Bise Mayor · Mangidaulo (Maika-6 a Termino)",
-      "— Sangguniang Bayan Members, 17 Municipal Departments & 21 Barangays": "— Dagiti Kameng ti Sangguniang Bayan, 17 a Departamento ken 21 a Barangay",
+      "— Sangguniang Bayan Members, 17 Municipal Departments & 10 barangays": "— Dagiti Kameng ti Sangguniang Bayan, 17 a Departamento ken 10 a barangay",
       "Peace & Order · 24/7 Dispatch": "Kappia ken Urnos · 24/7 Dispatch",
       "Fire Suppression & Rescue": "Panagsebseb ti Uram ken Panagsalbar",
       "Primary Health & Medical Response": "Kangrunaan a Salun-at ken Sungbat a Medikal",
-      "LGU Villasis Trunkline · Zone I, Poblacion": "Linia ti LGU Villasis · Zone I, Poblacion",
+      "LGU Santo Tomas Trunkline · Zone I, Poblacion": "Linia ti LGU Santo Tomas · Zone I, Poblacion",
       "Electric Cooperative & Power Outages": "Kooperatiba ti Koriente ken Abiso ti Brownout",
       "National Emergency Hotline": "Nailian a Hotline ti Emerhensia",
       "24/7 Police, Fire, Medical & Rescue": "24/7 Pulis, Bumbero, Medikal ken Panagsalbar",
       "BUILT BY VOLUNTEERS": "INARAMID DAGITI BOLUNTARIO",
-      "Cost to the people of Villasis: ₱0": "Gastos dagiti umili ti Villasis: ₱0",
-      "BetterVillasis is open source and run by volunteers. Fix a page, add a photo, or help build the next feature.": "Ti BetterVillasis ket open source ken iturturong dagiti boluntario. Tarimaanen ti maysa a panid, agnayon ti ladawan, wenno tumulong iti sumaruno a feature.",
+      "Cost to the people of Santo Tomas: ₱0": "Gastos dagiti umili ti Santo Tomas: ₱0",
+      "BetterSantoTomas is open source and run by volunteers. Fix a page, add a photo, or help build the next feature.": "Ti BetterSantoTomas ket open source ken iturturong dagiti boluntario. Tarimaanen ti maysa a panid, agnayon ti ladawan, wenno tumulong iti sumaruno a feature.",
       "Join us on Discord": "Makipagtipon iti Discord",
       "Contribute on GitHub": "Agtulong iti GitHub",
       "Be Part of Something Greater": "Agbalin a Paset ti Dakdakkel a Panggep",
-      "Villasis, Pangasinan deserves a world-class digital government. Help us build it.": "Maikari ti Villasis, Pangasinan iti moderno a digital a gobierno. Tulongannakami a mangbangon iti daytoy.",
+      "Santo Tomas, Pangasinan deserves a world-class digital government. Help us build it.": "Maikari ti Santo Tomas, Pangasinan iti moderno a digital a gobierno. Tulongannakami a mangbangon iti daytoy.",
       "I Want to Volunteer": "Kayatko ti Agboluntario",
       "Maybe Later": "Inton Madamdama",
       "Save offline emergency hotlines & LGU checklists on your home screen.": "Idulin dagiti offline a hotline ken checklist ti LGU iti home screen-mo.",
       "Install": "I-install",
       "Not now": "Saan pay",
       "Municipal Geospatial Directory": "Direktorio ti Mapa ti Munisipio",
-      "Explore Villasis, Pangasinan": "Sukisoken ti Villasis, Pangasinan",
+      "Explore Santo Tomas, Pangasinan": "Sukisoken ti Santo Tomas, Pangasinan",
       "Full Map View": "Pakabuklan a Mapa",
       "GIS explorer": "GIS Explorer",
       "Map layers": "Dagiti Layer ti Mapa",
       "Map legend": "Pagilasinan ti Mapa",
-      "Villasis Typhoon, Flood & Emergency Hub": "Hub ti Bagyo, Layus ken Emerhensia ti Villasis",
+      "Santo Tomas Typhoon, Flood & Emergency Hub": "Hub ti Bagyo, Layus ken Emerhensia ti Santo Tomas",
       "24/7 Emergency & Utility Dispatch": "24/7 Emerhensia ken Utility Dispatch",
       "Official PAGASA Alert Reference": "Opisial a Tarabay ti Alerto ti PAGASA",
       "72-Hour Family Go-Bag Checklist": "72-Oras a Checklist ti Go-Bag ti Pamilia",
       "Senior Citizen, PWD & Solo Parent Benefits Guide": "Tarabay kadagiti Benepisio ti Senior Citizen, PWD ken Solo Parent",
       "Total Net Amount Payable": "Dagup a Mabayadan",
       "Total Savings": "Dagup a Nasalinan",
-      "What do you need in Villasis today?": "Ania ti kasapulam ditoy Villasis ita?",
+      "What do you need in Santo Tomas today?": "Ania ti kasapulam ditoy Santo Tomas ita?",
       "Quick Service Finder": "Napardas a Panagbirok ti Serbisio",
       "Display": "Display",
       "High-Contrast Mode": "High-Contrast Mode",
@@ -20244,7 +20244,7 @@ const TranslationEngine = {
       "FOI & Records": "FOI ken Rekord",
       "Print Checklist": "I-print ti Checklist",
       "Reset": "I-reset",
-      "Install BetterVillasis": "I-install ti BetterVillasis",
+      "Install BetterSantoTomas": "I-install ti BetterSantoTomas",
       'Emergency Hotlines': 'Dagiti Pang-emerhensia a Hotline',
       'On this page:': 'Iti daytoy a panid:',
       'Municipal Offices (17)': 'Dagiti Opisina ti Munisipio (17)',
@@ -20261,16 +20261,16 @@ const TranslationEngine = {
       'Open Estimator': 'Luktan ti Calculator',
       'Founded: Nov 28, 1852': 'Naipasdek: Nob 28, 1852',
       'Town Fiesta: June 13 (St. Anthony of Padua)': 'Piesta ti Ili: Hunio 13 (San Antonio de Padua)',
-      'ZIP Code: 2427': 'ZIP Code: 2427',
-      '6th District · PSGC 0105547000': 'Maika-6 a Distrito · PSGC 0105547000',
+      'ZIP Code: 2426': 'ZIP Code: 2426',
+      '6th District · PSGC 0105540000': 'Maika-6 a Distrito · PSGC 0105540000',
       'View full municipal statistics & demographics': 'Kitaen ti pakabuklan nga estadistika ken demograpia ti ili',
-      'Prepare Your Requirements Before Visiting Villasis Municipal Hall': 'Isagana Dagiti Kasapulam Sakbay a Mapanka idiay Presidencia',
+      'Prepare Your Requirements Before Visiting Santo Tomas Municipal Hall': 'Isagana Dagiti Kasapulam Sakbay a Mapanka idiay Presidencia',
       'Check step-by-step checklists, fees, processing times, and office hours (Mon–Fri, 8:00 AM – 5:00 PM) across all 16 municipal offices.': 'Kitaen dagiti addang a kasapulan, bayad, oras ti panagproseso, ken oras ti opisina (Lun–Bie, 8:00 AM – 5:00 PM) iti amin a 16 nga opisina ti munisipio.',
       'Browse 50+ Services': 'Kitaen ti 50+ a Serbisio',
       'Office Hours & Contacts': 'Oras ti Opisina ken Kontak',
       'Citizen Service Directory': 'Direktorio ti Serbisio para kadagiti Umili',
       'Municipal Services & Citizen Guides': 'Dagiti Serbisio ti Munisipio ken Tarabay kadagiti Umili',
-      'Direct step-by-step requirements, fees, and office locations for the most requested LGU Villasis transactions.': 'Direkta a tarabay kadagiti kasapulan, bayad, ken ayan ti opisina para kadagiti kangrunaan a transaksion iti LGU Villasis.',
+      'Direct step-by-step requirements, fees, and office locations for the most requested LGU Santo Tomas transactions.': 'Direkta a tarabay kadagiti kasapulan, bayad, ken ayan ti opisina para kadagiti kangrunaan a transaksion iti LGU Santo Tomas.',
       'View all 50+ services': 'Kitaen amin a 50+ a serbisio',
       'Certificates & Civil Registry': 'Dagiti Sertipiko ken Civil Registry',
       'Business Permits & Licensing': 'Business Permit ken Lisensia',
@@ -20288,16 +20288,16 @@ const TranslationEngine = {
       'Hubs & Gateways (2)': 'Sentro ken Ruangan (2)',
       'Hubs & Gateways': 'Sentro ken Ruangan',
       'Carmen Bridge & Tupig Strip': 'Rangtay ti Carmen ken Pagsursuran ti Tupig',
-      'SM City Villasis & Carmen Bus Hub': 'SM City Villasis ken Terminal ti Bus idiay Carmen',
-      'TPLEX Villasis / Carmen Interchange': 'TPLEX Villasis / Carmen Interchange',
-      'PNP Villasis Police Station': 'Estasion ti Polisia ti PNP Villasis',
-      'BFP Villasis Fire Station': 'Estasion ti Bombero ti BFP Villasis',
+      'SM City Santo Tomas & Carmen Bus Hub': 'SM City Santo Tomas ken Terminal ti Bus idiay Carmen',
+      'TPLEX Santo Tomas / Carmen Interchange': 'TPLEX Santo Tomas / Carmen Interchange',
+      'PNP Santo Tomas Police Station': 'Estasion ti Polisia ti PNP Santo Tomas',
+      'BFP Santo Tomas Fire Station': 'Estasion ti Bombero ti BFP Santo Tomas',
       'Disaster & Emergency Response': 'Panagsungbat iti Didigra ken Emerhensia',
-      'Villasis RHU Hospital & RHU': 'Ospital ti Villasis RHU ken RHU',
+      'Santo Tomas RHU Hospital & RHU': 'Ospital ti Santo Tomas RHU ken RHU',
       'PANELCO III (Tomana & Carmen)': 'PANELCO III (Tomana ken Carmen)',
-      'Official LGU Villasis Public Email': 'Opisial a Publiko nga Email ti LGU Villasis',
-      'Villasis Municipal Hall (Municipal Hall)': 'Ti Presidencia (Munisipio)',
-      'Help Keep BetterVillasis Accurate': 'Tumulong a Pagtalinaeden nga Umiso ti BetterVillasis',
+      'Official LGU Santo Tomas Public Email': 'Opisial a Publiko nga Email ti LGU Santo Tomas',
+      'Santo Tomas Municipal Hall (Municipal Hall)': 'Ti Presidencia (Munisipio)',
+      'Help Keep BetterSantoTomas Accurate': 'Tumulong a Pagtalinaeden nga Umiso ti BetterSantoTomas',
       'Spot outdated details or missing barangay and office info?': 'Adda kadi nadlawmo a daan a detalye wenno kurang nga impormasion ti barangay ken opisina?',
       'Submit a Correction or Update': 'Mangipatulod iti Panangatur wenno Update',
       'Service Guides & Charter': 'Tarabay iti Serbisio ken Charter',
@@ -20309,36 +20309,36 @@ const TranslationEngine = {
       'Emergency:': 'Emerhensia:',
       'Gateway of the Ilocos Region': 'Ruangan ti Rehion ti Ilocos',
       'The Crossroads of Heritage and Progress': 'Ti Nagsasabtan ti Tawid ken Panagrang-ay',
-      'Strategically positioned at the end of TPLEX Phase 1 and the MacArthur Highway, Villasis is a 1st-class municipality spanning 21 barangays. Home to nearly 67,000 residents, it serves as the vibrant eastern gateway to the Ilocos Region. Whether you are craving the legendary tupig of Carmen, exploring centuries-old architecture, or investing in our rapidly growing commercial hubs, Villasis offers a perfect balance of rural charm and urban convenience.':
-        'Masarakan iti ungto ti TPLEX Phase 1 ken MacArthur Highway, ti Villasis ket maysa a 1st-class a munisipalidad nga addaan iti 37 a barangay. Pagtaengan ti agarup 67,000 nga umili, daytoy ti naragsak a daya a ruangan ti Rehion ti Ilocos. Manipud iti nalatak a tupig ti Carmen ken kadaanan nga arkitektura agingga iti dumurdur-as a sentro ti komersio, pagtitiponen ti Villasis ti pintas ti away ken moderno a nam-ay.',
+      'Strategically positioned at the end of TPLEX Phase 1 and the MacArthur Highway, Santo Tomas is a 4th Class municipality spanning 10 barangays. Home to nearly 67,000 residents, it serves as the vibrant eastern gateway to the Ilocos Region. Whether you are craving the legendary tupig of Carmen, exploring centuries-old architecture, or investing in our rapidly growing commercial hubs, Santo Tomas offers a perfect balance of rural charm and urban convenience.':
+        'Masarakan iti ungto ti TPLEX Phase 1 ken MacArthur Highway, ti Santo Tomas ket maysa a 4th Class a munisipalidad nga addaan iti 37 a barangay. Pagtaengan ti agarup 67,000 nga umili, daytoy ti naragsak a daya a ruangan ti Rehion ti Ilocos. Manipud iti nalatak a tupig ti Carmen ken kadaanan nga arkitektura agingga iti dumurdur-as a sentro ti komersio, pagtitiponen ti Santo Tomas ti pintas ti away ken moderno a nam-ay.',
       'Residents': 'Dagiti Umili',
       'Barangays': 'Dagiti Barangay',
       'Income Class': 'Klase ti Sapul',
       'Land area': 'Kalawa ti Daga',
       'Pop. density': 'Densidad ti Pop.',
-      '1st Class': 'Umuna a Klase (1st Class)',
+      '4th Class': 'Umuna a Klase (4th Class)',
       'Official Source: PSA Census 2020': 'Opisial a Gubuayan: PSA Census 2020',
       'Official Source: DILG / Comelec': 'Opisial a Gubuayan: DILG / Comelec',
       'Official Source: Department of Finance': 'Opisial a Gubuayan: Departamento ti Pinansia (DOF)',
       'Official Source: MPDC Land Use Plan': 'Opisial a Gubuayan: Plano ti Panagusar ti Daga ti MPDC',
-      'Official Computed: 65,086 ÷ 66.39 km²': 'Opisial a Kuentada: 65,086 ÷ 66.39 km²',
+      'Official Computed: 14,894 ÷ 66.39 km²': 'Opisial a Kuentada: 14,894 ÷ 66.39 km²',
       'Open Government Data': 'Silulukat a Datos ti Gobierno',
       'Transparency: Budget, Contracts & Audit': 'Transparency: Badyet, Kontrata ken Audit',
-      'Financial accountability data for Villasis — budgets, procurement, infrastructure, and COA audit reports — all in one place.':
-        'Datos ti sungsungbatan iti pinansia ti Villasis — badyet, panaggatang, imprastraktura, ken report ti COA — iti maymaysa a lugar.',
+      'Financial accountability data for Santo Tomas — budgets, procurement, infrastructure, and COA audit reports — all in one place.':
+        'Datos ti sungsungbatan iti pinansia ti Santo Tomas — badyet, panaggatang, imprastraktura, ken report ti COA — iti maymaysa a lugar.',
       'View full transparency dashboard': 'Kitaen ti sibubukel a transparency dashboard',
       'View full transparency dashboard →': 'Kitaen ti sibubukel a transparency dashboard →',
       'PhilGEPS Award Notices': 'Dagiti Pakaammo ti Award iti PhilGEPS',
       '3 Entities': '3 nga Entidad',
       '6th District': 'Maika-6 a Distrito',
       'DPWH Infrastructure Projects': 'Dagiti Proyekto nga Imprastraktura ti DPWH',
-      '21 Barangays': '21 a Barangay',
+      '10 barangays': '10 a barangay',
       'Annual COA Audit Coverage': 'Tinawen a Sakop ti Audit ti COA',
       'Monthly Cost Trend': 'Binulan a Panaggunay ti Gastos',
       'Contract amounts over time • Jan 2018 – Dec 2025': 'Gatad dagiti kontrata iti panaglabas ti panawen • Ene 2018 – Dis 2025',
       'Trend Highlights:': 'Dagiti Tampok ti Panaggunay:',
       'Tracked Entities:': 'Dagiti Masipsiput nga Entidad:',
-      'Data Source: PhilGEPS Award Notices for the Municipality of Villasis': 'Gubuayan ti Datos: Dagiti Pakaammo ti Award iti PhilGEPS para iti Munisipalidad ti Villasis',
+      'Data Source: PhilGEPS Award Notices for the Municipality of Santo Tomas': 'Gubuayan ti Datos: Dagiti Pakaammo ti Award iti PhilGEPS para iti Munisipalidad ti Santo Tomas',
       'Search PhilGEPS Notices': 'Agsapul kadagiti Pakaammo ti PhilGEPS',
       'Top Awardees & Contractors': 'Dagiti Kangrunaan a Kontratista ken Awardee',
       'Disclosed procurement sectors via PhilGEPS': 'Dagiti naipakaammo a sektor ti panaggatang babaen ti PhilGEPS',
@@ -20346,17 +20346,17 @@ const TranslationEngine = {
       'Infrastructure & Construction': 'Imprastraktura ken Konstruksion',
       'Handling multi-purpose buildings and road works.': 'Agimaton kadagiti multi-purpose a pasdek ken trabaho ti kalsada.',
       'Medical & Laboratory Suppliers': 'Dagiti Agsuplay ti Medikal ken Laboratorio',
-      'Supplying essential hospital equipment and lab supplies to the Villasis Civic Regional Medical and Trauma Center.':
-        'Mangipapaay kadagiti napateg a ramit ti ospital ken laboratorio para iti Villasis Civic Regional Medical and Trauma Center.',
+      'Supplying essential hospital equipment and lab supplies to the Santo Tomas Civic Regional Medical and Trauma Center.':
+        'Mangipapaay kadagiti napateg a ramit ti ospital ken laboratorio para iti Santo Tomas Civic Regional Medical and Trauma Center.',
       'Heavy Equipment & Fleet Maintenance': 'Dadakkel a Ramit ken Panagtarimaan ti Lugan',
-      'Handling vehicle repairs and parts for the Villasis LGU and local irrigation administration.':
-        'Agimaton iti panagtarimaan ken piesa dagiti lugan para iti LGU Villasis ken lokal a padanum.',
+      'Handling vehicle repairs and parts for the Santo Tomas LGU and local irrigation administration.':
+        'Agimaton iti panagtarimaan ken piesa dagiti lugan para iti LGU Santo Tomas ken lokal a padanum.',
       'Agricultural Support': 'Suporta iti Agrikultura',
-      'Contractors providing seeds, fertilizers, and equipment for the Villasis agricultural sector.':
-        'Dagiti kontratista a mangipapaay ti bin-i, abono, ken ramit para iti sektor ti agrikultura ti Villasis.',
+      'Contractors providing seeds, fertilizers, and equipment for the Santo Tomas agricultural sector.':
+        'Dagiti kontratista a mangipapaay ti bin-i, abono, ken ramit para iti sektor ti agrikultura ti Santo Tomas.',
       'DPWH • Infrastructure': 'DPWH • Imprastraktura',
       '6th District · DPWH': 'Maika-6 a Distrito · DPWH',
-      'Agno River & Lagasit River Drainage Systems and Dikes':
+      'Eastern Pangasinan & Lagasit River Drainage Systems and Dikes':
         'Dagiti Sistema ti Pagayusan ken Dike ti Karayan Agno ken Lagasit',
       'Brgy. Tumana West Multi-Purpose Building': 'Multi-Purpose Building ti Brgy. Tumana West',
       'Poblacion Multi-Purpose Building': 'Multi-Purpose Building ti Poblacion',
@@ -20377,27 +20377,27 @@ const TranslationEngine = {
       'Commission on Audit (COA) Reports': 'Dagiti Report ti Commission on Audit (COA)',
       'Annual Financial Audit Summaries': 'Tinawen a Pakabuklan ti Audit ti Pinansia',
       'Public Audit': 'Publiko nga Audit',
-      'Municipality of Villasis': 'Munisipalidad ti Villasis',
+      'Municipality of Santo Tomas': 'Munisipalidad ti Santo Tomas',
       'LGU & IRA': 'LGU ken IRA',
       'Executive Summaries and Financial Statements covering LGU revenue, Internal Revenue Allotment (IRA) utilization, and asset management.':
         'Dagiti Pakabuklan ken Pahayag ti Pinansia a mangsaklaw iti sapul ti LGU, panagusar ti IRA, ken panangimaton kadagiti sanikua.',
       'View LGU Financial Summaries': 'Kitaen dagiti Pakabuklan ti Pinansia ti LGU',
-      'Villasis Water District': 'Villasis Water District',
+      'Santo Tomas Water District': 'Santo Tomas Water District',
       'Water & Sanitation': 'Danum ken Kinadalus',
       'Annual Audit Reports verifying water sanitation budgets and operational expenses.':
         'Dagiti Tinawen a Report ti Audit a mangsursur iti badyet ti danum ken gastos ti operasion.',
       'View Water District Audit Reports': 'Kitaen dagiti Report ti Audit ti Water District',
       'Barangay Audits': 'Dagiti Audit ti Barangay',
-      '21 Barangays & SK': '37 a Barangay ken SK',
-      'Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across the 21 barangays.':
+      '10 barangays & SK': '37 a Barangay ken SK',
+      'Accountability trackers for the SK (Sangguniang Kabataan) and Barangay-level development funds across the 10 barangays.':
         'Dagiti mangsipsiput ti sungsungbatan para iti pondo ti SK ken panagrang-ay dagiti 37 a barangay.',
       'View 37 Barangay Trackers': 'Kitaen ti 37 a Mangsipsiput ti Barangay',
       'Audited Entities': 'Dagiti Nasukimat nga Entidad',
       'Barangay & SK Trackers': 'Dagiti Mangsipsiput ti Barangay ken SK',
       'Annual': 'Tinawen',
       'COA Financial Filings': 'Dagiti Naidatag a Pinansia ti COA',
-      'Note: BetterVillasis is an independent digital information tool relying on open government data, not a municipal booking platform.':
-        'Palagip: Ti BetterVillasis ket maysa nga independiyente a digital a giya a naibatay iti silulukat a datos ti gobierno, ken saan a plataforma ti panag-book ti munisipio.',
+      'Note: BetterSantoTomas is an independent digital information tool relying on open government data, not a municipal booking platform.':
+        'Palagip: Ti BetterSantoTomas ket maysa nga independiyente a digital a giya a naibatay iti silulukat a datos ti gobierno, ken saan a plataforma ti panag-book ti munisipio.',
       'Live meteorological conditions & municipal hall location • 15.8942°N, 120.6334°E':
         'Agdama a kasasaad ti panawen ken lokasion ti munisipio • 15.8942°N, 120.6334°E',
       'Open in Google Maps': 'Lukatan iti Google Maps',
@@ -20415,15 +20415,15 @@ const TranslationEngine = {
       'Thunderstorm': 'Bagio ken gurruod',
       'Present': 'Agdama',
       'Gateway of Eastern Pangasinan': 'Ruangan ti Daya a Pangasinan',
-      'Strategically connecting the provinces of Pangasinan, Tarlac, and Nueva Ecija, Villasis serves as the vital junction for regional travel, commerce, and agriculture.':
-        'Mangisilpo kadagiti probinsia ti Pangasinan, Tarlac, ken Nueva Ecija, ti Villasis ti napateg a nagsasabtan ti panagbiahe, komersio, ken agrikultura.',
+      'Strategically connecting the provinces of Pangasinan, Tarlac, and Nueva Ecija, Santo Tomas serves as the vital junction for regional travel, commerce, and agriculture.':
+        'Mangisilpo kadagiti probinsia ti Pangasinan, Tarlac, ken Nueva Ecija, ti Santo Tomas ti napateg a nagsasabtan ti panagbiahe, komersio, ken agrikultura.',
       'Modern Commercial Hub': 'Moderno a Sentro ti Komersio',
       'Home to major commercial complexes, banking hubs, modern public markets, and premier health facilities serving over 67,000 residents and neighboring towns.':
         'Pagtaengan dagiti dadakkel a pagtagilakuan, banko, moderno a tiendaan, ken pasilidad ti salun-at nga agserserbi iti nasurok a 67,000 nga umili.',
       'Official Facebook Page': 'Opisial a Panid iti Facebook',
       'Real-time updates, straight from our page': 'Dagiti agdama a damag, direkta manipud iti panidmi',
-      'Follow the Official LGU Villasis Facebook Page for the latest announcements, advisories, events, and community updates as they happen.':
-        'Suroten ti Opisial a Panid iti Facebook ti LGU Villasis para kadagiti kaudian nga anunsio, pakaammo, ken pasken ti komunidad.',
+      'Follow the Official LGU Santo Tomas Facebook Page for the latest announcements, advisories, events, and community updates as they happen.':
+        'Suroten ti Opisial a Panid iti Facebook ti LGU Santo Tomas para kadagiti kaudian nga anunsio, pakaammo, ken pasken ti komunidad.',
       'Official announcements & advisories': 'Dagiti opisial nga anunsio ken pakaammo',
       'Events & community programs': 'Dagiti pasken ken programa ti komunidad',
       'Posted in real time, as it happens': 'Maipablaak iti agdama nga oras',
@@ -20431,8 +20431,8 @@ const TranslationEngine = {
       "Can't see the feed?": 'Saan a makita ti feed?',
       'Open it on Facebook': 'Lukatan iti Facebook',
       'From our Facebook Page': 'Manipud iti Panidmi iti Facebook',
-      'The latest posts published by the Official LGU Villasis Facebook Page.': 'Dagiti kaudian a post manipud iti Opisial a Panid iti Facebook ti LGU Villasis.',
-      'Visit the Official LGU Villasis Facebook Page': 'Bisitaen ti Opisial a Panid iti Facebook ti LGU Villasis',
+      'The latest posts published by the Official LGU Santo Tomas Facebook Page.': 'Dagiti kaudian a post manipud iti Opisial a Panid iti Facebook ti LGU Santo Tomas.',
+      'Visit the Official LGU Santo Tomas Facebook Page': 'Bisitaen ti Opisial a Panid iti Facebook ti LGU Santo Tomas',
       'Currently in office': 'Agdama nga Agserserbi',
       'Leadership': 'Panangidaulo',
       'See the full Government Directory (Sangguniang Bayan & Department Heads)':
@@ -20463,16 +20463,16 @@ const TranslationEngine = {
       'General Feedback': 'Sapasap a Komento',
       'Page / Section': 'Panid / Seksion',
       'Submit Report / Information': 'Isumite ti Report / Impormasion',
-      'Cost to the People of Villasis =': 'Gastos kadagiti Umili ti Villasis =',
+      'Cost to the People of Santo Tomas =': 'Gastos kadagiti Umili ti Santo Tomas =',
       'Volunteer with us': 'Agboluntario kadakami',
       'Contribute code with us': 'Agidonar ti code kadakami',
       'All public information sourced from official government portals.': 'Amin a publiko nga impormasion ket nagtaud kadagiti opisial a portal ti gobierno.',
       'View Services': 'Kitaen dagiti Serbisio',
-      'Online Services via LGU Villasis Portal': 'Dagiti Online a Serbisio iti LGU Villasis Portal',
-      'Villasis Public Market': 'Publiko a Tiendaan ti Villasis',
-      'Villasis Slaughterhouse': 'Pagpartian ti Villasis',
+      'Online Services via LGU Santo Tomas Portal': 'Dagiti Online a Serbisio iti LGU Santo Tomas Portal',
+      'Santo Tomas Public Market': 'Publiko a Tiendaan ti Santo Tomas',
+      'Santo Tomas Slaughterhouse': 'Pagpartian ti Santo Tomas',
       'Approved Municipal Appropriations': 'Naaprobaran a Pondo ti Munisipalidad',
-      'Villasis Annual Municipal Budgets': 'Tinawen a Badyet ti Munisipalidad ti Villasis',
+      'Santo Tomas Annual Municipal Budgets': 'Tinawen a Badyet ti Munisipalidad ti Santo Tomas',
       'Verified annual budget appropriations declared operative by the Sangguniang Panlalawigan of Pangasinan.':
         'Dagiti naberipika a tinawen a badyet nga inaprobaran ti Sangguniang Panlalawigan ti Pangasinan.',
       'FY 2026 Annual Budget': 'Tinawen a Badyet ti FY 2026',
@@ -20484,13 +20484,13 @@ const TranslationEngine = {
       'Statutory Funds & Mandated Shares': 'Dagiti Nailatang a Pondo ken Bingay',
       'Public Financial Accountability': 'Sungsungbatan iti Publiko a Pinansia',
       'Official Budget, Procurement & Audit Portals': 'Dagiti Opisial a Portal ti Badyet, Panaggatang ken Audit',
-      'Tracked Public Works in Villasis, Pangasinan': 'Dagiti Masipsiput a Publiko a Proyekto iti Villasis, Pangasinan',
+      'Tracked Public Works in Santo Tomas, Pangasinan': 'Dagiti Masipsiput a Publiko a Proyekto iti Santo Tomas, Pangasinan',
       'The Executive Branch': 'Ti Sanga ti Ehekutibo',
       'The central administration and executive offices of the municipality.':
         'Ti sentral nga administrasion ken dagiti opisina nga ehekutibo ti munisipalidad.',
-      'Office of the Municipal Mayor, Villasis Municipal Hall': 'Opisina ti Mayor ti Ili, Villasis Municipal Hall',
-      'Office of the Vice Mayor, Villasis Municipal Hall': 'Opisina ti Bise Mayor, Villasis Municipal Hall',
-      'Villasis Municipal Hall, Villasis': 'Villasis Municipal Hall, Villasis',
+      'Office of the Municipal Mayor, Santo Tomas Municipal Hall': 'Opisina ti Mayor ti Ili, Santo Tomas Municipal Hall',
+      'Office of the Vice Mayor, Santo Tomas Municipal Hall': 'Opisina ti Bise Mayor, Santo Tomas Municipal Hall',
+      'Santo Tomas Municipal Hall, Santo Tomas': 'Santo Tomas Municipal Hall, Santo Tomas',
       'Municipal Vice Mayor · Presiding Officer': 'Bise Mayor ti Ili · Mangidaulo nga Opisial',
       'Sangguniang Bayan (Municipal Council)': 'Sangguniang Bayan (Konseho ti Ili)',
       'The local legislative body responsible for passing ordinances, resolutions, and the municipal budget.':
@@ -20507,13 +20507,13 @@ const TranslationEngine = {
       'Sangguniang Kabataan · Ex-Officio': 'Sangguniang Kabataan · Ex-Officio',
       'Municipal Offices': 'Dagiti Opisina ti Munisipio',
       'Executive Department Heads & Key Offices': 'Dagiti Pangulo ti Departamento ken Kangrunaan nga Opisina',
-      'The civil service departments driving the day-to-day operations and services of Villasis.':
-        'Dagiti departamento ti serbisio sibil a mangpatpataray iti inaldaw nga operasion ken serbisio ti Villasis.',
+      'The civil service departments driving the day-to-day operations and services of Santo Tomas.':
+        'Dagiti departamento ti serbisio sibil a mangpatpataray iti inaldaw nga operasion ken serbisio ti Santo Tomas.',
       'Public Employment Service Office': 'Opisina ti Serbisio ti Pang-empleyo (PESO)',
       '· PESO Manager': '· Mangimaton ti PESO',
       'Job placement, local recruitment activities, and employment facilitation.':
         'Panagbirok ti trabaho, lokal a panagrekrut, ken panangpalaka ti empleyo.',
-      'Zone IV Poblacion, Villasis Municipal Hall': 'Zone IV Poblacion, Villasis Municipal Hall',
+      'Zone IV Poblacion, Santo Tomas Municipal Hall': 'Zone IV Poblacion, Santo Tomas Municipal Hall',
       'Municipal Engineering Office': 'Opisina ti Inhenieria ti Munisipio',
       '· In-Charge of Office': '· Mangimaton ti Opisina',
       'Infrastructure planning, building permits, and public works maintenance.':
@@ -20545,9 +20545,9 @@ const TranslationEngine = {
         'Panagkolekta kadagiti lokal a buis, bayad ti permit ti negosio, ken panangibunong ti pondo ti munisipio.',
       'Tax & Treasury': 'Buis ken Tesoreria',
       'Barangay Units': 'Dagiti Yunit ti Barangay',
-      '21 Barangays of Villasis': '37 a Barangay ti Villasis',
-      'Official political subdivisions of the Municipality of Villasis, Pangasinan (Source: DILG / COMELEC / PSA)':
-        'Dagiti opisial a politikal a subdibision ti Munisipalidad ti Villasis, Pangasinan (Gubuayan: DILG / COMELEC / PSA)',
+      '10 barangays of Santo Tomas': '37 a Barangay ti Santo Tomas',
+      'Official political subdivisions of the Municipality of Santo Tomas, Pangasinan (Source: DILG / COMELEC / PSA)':
+        'Dagiti opisial a politikal a subdibision ti Munisipalidad ti Santo Tomas, Pangasinan (Gubuayan: DILG / COMELEC / PSA)',
       'All (37)': 'Amin (37)',
       'Poblacion Zones (5)': 'Dagiti Sona ti Poblacion (5)',
       'Barangays (32)': 'Dagiti Barangay (32)',
@@ -20563,7 +20563,7 @@ const TranslationEngine = {
       'Direct delivery to': 'Direkta a pannakaipatulod iti',
       'Add Missing Info': 'Agnayon ti Kurang nga Impormasion',
       'Government Directory (Officials / SB)': 'Direktoria ti Gobierno (Dagiti Opisial / SB)',
-      '21 Barangays & Barangay Captains': '37 a Barangay ken dagiti Punong Barangay',
+      '10 barangays & Barangay Captains': '37 a Barangay ken dagiti Punong Barangay',
       'Municipal Offices & Department Heads': 'Dagiti Opisina ti Munisipio ken Pangulo ti Departamento',
       'Transparency / Budget / DPWH': 'Transparency / Badyet / DPWH',
       'Services & Requirements': 'Dagiti Serbisio ken Kasapulan',
@@ -20608,7 +20608,7 @@ const TranslationEngine = {
       'Government': 'Gobierno',
       'News': 'Damag',
       'Civic Leadership Archive': 'Arkibo ti Panangidaulo a Sibiko',
-      'Mayors of Villasis, Pangasinan': 'Dagiti Mayor ti Villasis, Pangasinan',
+      'Mayors of Santo Tomas, Pangasinan': 'Dagiti Mayor ti Santo Tomas, Pangasinan',
       'Chronological transitions of municipal leadership and notable milestones from the post-war era to the present.':
         'Kronolohikal a panagsinnublat ti panangidaulo ti munisipalidad ken dagiti napateg a pasamak manipud kalpasan ti gubat agingga iti agdama.',
       'Modern and Recent Mayors (2000s to Present)': 'Moderno ken Kaudian a Mayor (2000s agingga iti Agdama)',
@@ -20622,20 +20622,20 @@ const TranslationEngine = {
       'Longest-Serving': 'Kapautan a Nagserbi',
       'Prior to 1954': 'Sakbay ti 1954',
       'Governor & DAR Secretary': 'Gobernador ken Sekretario ti DAR',
-      'The incumbent mayor of Villasis. First elected in 2022 and ran unopposed in the 2025 midterm elections, overseeing continuing commercial growth and infrastructure expansion along the TPLEX corridor.':
-        'Ti agdama a mayor ti Villasis. Umuna a nabutosan idi 2022 ken nagtaray nga awan kalabanna iti 2025 midterm elections, a mangimaton iti agtultuloy a panagrang-ay ti komersio ken imprastraktura iti igid ti TPLEX corridor.',
-      'Served the maximum three consecutive terms, guiding Villasis through rapid modernization, business expansion including SM City Villasis, COVID-19 response, and Typhoon Pepeng flood recovery.':
-        'Nagserbi iti tallo a nagsasaruno a termino, a nangidalan iti Villasis iti napardas a modernisasion, panagdur-as ti negosio agraman ti SM City Villasis, panagtignay iti COVID-19, ken panagbangon manipud Bagio Pepeng.',
+      'The incumbent mayor of Santo Tomas. First elected in 2022 and ran unopposed in the 2025 midterm elections, overseeing continuing commercial growth and infrastructure expansion along the TPLEX corridor.':
+        'Ti agdama a mayor ti Santo Tomas. Umuna a nabutosan idi 2022 ken nagtaray nga awan kalabanna iti 2025 midterm elections, a mangimaton iti agtultuloy a panagrang-ay ti komersio ken imprastraktura iti igid ti TPLEX corridor.',
+      'Served the maximum three consecutive terms, guiding Santo Tomas through rapid modernization, business expansion including SM City Santo Tomas, COVID-19 response, and Typhoon Pepeng flood recovery.':
+        'Nagserbi iti tallo a nagsasaruno a termino, a nangidalan iti Santo Tomas iti napardas a modernisasion, panagdur-as ti negosio agraman ti SM City Santo Tomas, panagtignay iti COVID-19, ken panagbangon manipud Bagio Pepeng.',
       'A retired police major whose 2004 victory ended a 37-year political stronghold. Over three terms, he spearheaded the major renovation of the historic 1924 Presidencia and modernized agricultural and local infrastructure.':
         'Retirado a police major a nangipatingga iti 37-tawen a panangituray idi 2004. Iti uneg ti tallo a termino, indauluanna ti panagtarimaan ti historikal a 1924 Presidencia ken modernisasion ti agrikultura ken imprastraktura.',
-      'Elected at the turn of the millennium as the first female mayor of Villasis, succeeding long-time local chief executive Remigio Yu.':
-        'Nabutosan iti rugi ti baro a milenio kas kaunaan a babai a mayor ti Villasis, a simmukat iti nabayag a mayor a ni Remigio Yu.',
-      'Began his public service as Mayor of Villasis, helping restore St. Anthony of Padua Parish after the 1946 tornado before serving as Pangasinan Governor (1954–1963) and Agrarian Reform Secretary/Minister (1971–1986).':
-        'Nangrugi ti publiko a panagserbina kas Mayor ti Villasis, a timmulong iti pannakaisubli ti Parokia ni San Antonio ti Padua kalpasan ti alipugpog idi 1946 sakbay a nagserbi kas Gobernador ti Pangasinan (1954–1963) ken Sekretario/Ministro ti Agrarian Reform (1971–1986).',
+      'Elected at the turn of the millennium as the first female mayor of Santo Tomas, succeeding long-time local chief executive Remigio Yu.':
+        'Nabutosan iti rugi ti baro a milenio kas kaunaan a babai a mayor ti Santo Tomas, a simmukat iti nabayag a mayor a ni Remigio Yu.',
+      'Began his public service as Mayor of Santo Tomas, helping restore St. Anthony of Padua Parish after the 1946 tornado before serving as Pangasinan Governor (1954–1963) and Agrarian Reform Secretary/Minister (1971–1986).':
+        'Nangrugi ti publiko a panagserbina kas Mayor ti Santo Tomas, a timmulong iti pannakaisubli ti Parokia ni San Antonio ti Padua kalpasan ti alipugpog idi 1946 sakbay a nagserbi kas Gobernador ti Pangasinan (1954–1963) ken Sekretario/Ministro ti Agrarian Reform (1971–1986).',
       'Tourism & Heritage': 'Turismo ken Tawid',
-      'Landmarks & Points of Interest in Villasis': 'Dagiti Pagilasinan ken Pasiaran iti Villasis',
-      'Explore historical landmarks, photo markers, tranquil nature spots in Acop, and local waypoints strictly within the Municipality of Villasis.':
-        'Sukisoken dagiti historikal a pagilasinan, pagalaan ti retrato, natalna a nakaparsuaan idiay Acop, ken dagiti lokal a pagilasinan iti uneg ti Munisipalidad ti Villasis.',
+      'Landmarks & Points of Interest in Santo Tomas': 'Dagiti Pagilasinan ken Pasiaran iti Santo Tomas',
+      'Explore historical landmarks, photo markers, tranquil nature spots in Acop, and local waypoints strictly within the Municipality of Santo Tomas.':
+        'Sukisoken dagiti historikal a pagilasinan, pagalaan ti retrato, natalna a nakaparsuaan idiay Acop, ken dagiti lokal a pagilasinan iti uneg ti Munisipalidad ti Santo Tomas.',
       'All (10)': 'Amin (10)',
       'Historical & Cultural (2)': 'Historikal ken Kultura (2)',
       'Photo & Markers (3)': 'Retrato ken Pagilasinan (3)',

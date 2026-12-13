@@ -1,7 +1,7 @@
 /**
  * Transparency Dashboard Interactive Module
  * Powers the DPWH Pangasinan 3rd District Engineering Office interactive Leaflet map
- * for Villasis (5th Congressional District of Pangasinan).
+ * for the Municipality of Santo Tomas (5th Congressional District of Pangasinan).
  */
 (function () {
   'use strict';
@@ -13,32 +13,32 @@
 
     const areas = [
       {
-        id: 'road-24ai0078',
-        name: 'Improvement of Road, Villasis, Pangasinan (Contract 24AI0078 · ₱19,305,948.43)',
+        id: 'road-poblacion-corridor',
+        name: 'Poblacion East & West Road Concreting & Upgrading Corridor',
         category: 'Roadways',
-        location: 'Villasis, Pangasinan · DPWH Pangasinan 3rd DEO',
-        coords: [15.9015, 120.5883]
+        location: 'Poblacion, Santo Tomas · DPWH Pangasinan 3rd DEO',
+        coords: [15.8792, 120.5883]
       },
       {
-        id: 'bldg-barangobong',
-        name: 'Construction of Multi-Purpose Building, Brgy. Barangobong (₱7,500,000)',
+        id: 'bldg-municipal-mpb',
+        name: 'Barangay Multi-Purpose Buildings & Municipal Civic Facilities',
         category: 'Buildings',
-        location: 'Brgy. Barangobong, Villasis',
-        coords: [15.881198, 120.562118]
+        location: 'Poblacion & Rural Barangays, Santo Tomas',
+        coords: [15.8804, 120.5868]
       },
       {
-        id: 'flood-agno',
-        name: 'Agno River Flood-Control & Dike Protection Works',
+        id: 'flood-drainage-mitigation',
+        name: 'Monsoon Drainage & Flood Mitigation Infrastructure',
         category: 'Flood Control',
-        location: 'Agno River Corridor, Villasis',
-        coords: [15.8962, 120.5945]
+        location: 'Low-lying Agricultural & Barangay Corridors, Santo Tomas',
+        coords: [15.8748, 120.5924]
       },
       {
-        id: 'road-macarthur',
-        name: 'MacArthur Highway & Villasis Bagsakan Corridor Works',
+        id: 'road-farm-to-market',
+        name: 'San Antonio – Salvacion – San Jose Farm-to-Market Roads',
         category: 'Roadways',
-        location: 'Zone I – Puelay Corridor, Villasis',
-        coords: [15.9052, 120.5858]
+        location: 'Agricultural Corn Plains, Santo Tomas',
+        coords: [15.8838, 120.5812]
       }
     ];
 
@@ -50,8 +50,8 @@
     if (typeof L !== 'undefined') {
       mapEl.innerHTML = '';
       map = L.map(mapEl, {
-        center: [15.9015, 120.5883],
-        zoom: 13,
+        center: [15.8792, 120.5883],
+        zoom: 14,
         scrollWheelZoom: false
       });
 
@@ -72,7 +72,7 @@
       }
       const marker = markersById[areaId];
       if (panToMap && map && marker) {
-        map.setView(marker.getLatLng(), 14, { animate: true });
+        map.setView(marker.getLatLng(), 15, { animate: true });
         marker.openPopup();
       }
     }
@@ -119,7 +119,7 @@
         filtered.forEach((a) => {
           const marker = L.circleMarker(a.coords, {
             radius: 8,
-            fillColor: '#146c43',
+            fillColor: '#157347',
             color: '#ffffff',
             weight: 2.5,
             opacity: 1,
@@ -141,7 +141,7 @@
           const bounds = L.latLngBounds(filtered.map((a) => a.coords));
           map.fitBounds(bounds, { padding: [36, 36], maxZoom: 14 });
         } else if (filtered.length === 1) {
-          map.setView(filtered[0].coords, 14);
+          map.setView(filtered[0].coords, 15);
         }
       }
     }

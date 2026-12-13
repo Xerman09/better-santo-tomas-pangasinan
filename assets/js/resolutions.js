@@ -1,4 +1,4 @@
-/* BetterVillasis - Resolution Table JavaScript */
+/* BetterSantoTomas - Resolution Table JavaScript */
 
 /**
  * Fetches resolution data from the JSON file

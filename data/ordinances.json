@@ -1,24 +1,34 @@
 {
   "ordinances": [
     {
-      "ordinanceNo": "Mun. Ord. 197-200524",
-      "title": "An Ordinance Amending Municipal Ordinance No. 132-150920 (Comprehensive Traffic Ordinance of the Municipality of Villasis, Pangasinan) — Reviewed and Declared Valid under Pangasinan SP Resolution No. 687-2024",
-      "sessionDate": "2024-05-20"
+      "ordinanceNo": "Appro. Ord. No. 01, S-2026",
+      "title": "CY 2026 Supplemental Budget No. 01 of the Municipality of Santo Tomas, Pangasinan Appropriating ₱6,892,705.12 (Declared Operative via Pangasinan SP Resolution No. 1225-2026, Nov. 9, 2026)",
+      "sessionDate": "2026-11-09"
     },
     {
-      "ordinanceNo": "Mun. Ord. 168-050922",
-      "title": "The Updated Villasis Market Code of 2022 — Regulating the Operation, Administration, Leasing, and Sanitation of the Villasis Public Market and Bagsakan Market (Reviewed under Pangasinan SP Resolution No. 903-2022)",
-      "sessionDate": "2022-09-05"
+      "ordinanceNo": "Mun. Ord. No. 01, S-2025",
+      "title": "An Ordinance Regulating Speed Limit and Distancing of All Vehicles Passing Within the Municipality of Santo Tomas, Pangasinan (Declared Valid via Pangasinan SP Resolution No. 626-2026, May 18, 2026)",
+      "sessionDate": "2025-10-01"
     },
     {
-      "ordinanceNo": "Mun. Ord. 132-150920",
-      "title": "Comprehensive Traffic Ordinance of the Municipality of Villasis, Pangasinan — Establishing Traffic Management, Parking Regulations, Public Transport Rules, and Penalties",
-      "sessionDate": "2020-09-15"
+      "ordinanceNo": "Appro. Ord. No. 04, S-2024",
+      "title": "CY 2025 Annual Budget of the Municipality of Santo Tomas, Pangasinan Appropriating ₱108,776,697.00 (Including ₱103.57M NTA and ₱20.11M 20% Development Fund — Declared Operative via Pangasinan SP Resolution No. 298-2025, March 3, 2025)",
+      "sessionDate": "2024-12-01"
     },
     {
-      "ordinanceNo": "Mun. Ord. 121-060818",
-      "title": "Gender and Development (GAD) Code of the Municipality of Villasis, Pangasinan — Institutionalizing Gender-Responsive Governance, Protection, and Programs (Reviewed under Pangasinan SP Resolution No. 117-2019)",
-      "sessionDate": "2018-08-06"
+      "ordinanceNo": "Mun. Ord. No. 03, S-2024",
+      "title": "Municipal Tourism Code of the Municipality of Santo Tomas, Pangasinan (Declared Valid by Pangasinan Sangguniang Panlalawigan, March 31, 2025)",
+      "sessionDate": "2024-11-15"
+    },
+    {
+      "ordinanceNo": "Mun. Ord. No. 02, S-2024",
+      "title": "An Ordinance Adopting Republic Act No. 9482 (Anti-Rabies Act of 2007) in the Municipality of Santo Tomas, Pangasinan (Declared Valid by Pangasinan Sangguniang Panlalawigan, March 3, 2025)",
+      "sessionDate": "2024-10-15"
+    },
+    {
+      "ordinanceNo": "Mun. Ord. No. 01-SS-2024",
+      "title": "Updated Revenue Code of the Municipality of Santo Tomas, Pangasinan (Declared Valid via Pangasinan SP Resolution No. 577-2025, June 9, 2025)",
+      "sessionDate": "2024-09-01"
     }
   ]
 }

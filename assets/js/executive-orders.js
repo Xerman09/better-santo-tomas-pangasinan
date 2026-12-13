@@ -1,5 +1,5 @@
 /**
- * BetterVillasis Executive Orders Renderer (legislative/index.html)
+ * BetterSantoTomas Executive Orders Renderer (legislative/index.html)
  * Safely renders verified Office of the Municipal Mayor Executive Orders using textContent.
  */
 (function () {

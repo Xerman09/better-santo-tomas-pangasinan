@@ -1,4 +1,4 @@
-/* BetterVillasis - Ordinance Table JavaScript */
+/* BetterSantoTomas - Ordinance Table JavaScript */
 
 /**
  * Fetches ordinance data from the JSON file

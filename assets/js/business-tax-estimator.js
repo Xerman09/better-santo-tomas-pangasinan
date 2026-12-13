@@ -218,3 +218,17 @@
     initEstimator();
   }
 })();
+
+// QA Fix #10: Live PHP currency thousands-separator preview
+document.addEventListener('DOMContentLoaded', function () {
+  var input = document.getElementById('bte-gross');
+  var preview = document.getElementById('bte-gross-preview');
+  if (!input || !preview) return;
+  var fmt = new Intl.NumberFormat('en-PH', { style: 'currency', currency: 'PHP' });
+  function updatePreview() {
+    var val = parseFloat(input.value);
+    preview.textContent = isNaN(val) || val < 0 ? 'Enter gross annual sales in PHP' : 'Formatted: ' + fmt.format(val);
+  }
+  input.addEventListener('input', updatePreview);
+  updatePreview();
+});

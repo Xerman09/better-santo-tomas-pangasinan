@@ -10131,3 +10131,45 @@ body.gis-fs-lock {
   margin-top: auto;
   padding-top: 12px;
 }
+
+/* ==========================================================================
+   QA Fix #10: Formatted Peso Currency Input & Live Preview
+   ========================================================================== */
+.currency-input-wrap {
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #ffffff;
+}
+.currency-input-wrap:focus-within {
+  border-color: #157347;
+  box-shadow: 0 0 0 3px rgba(21, 115, 71, 0.14);
+}
+.currency-prefix {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 700;
+  border-right: 1px solid #e2e8f0;
+  font-variant-numeric: tabular-nums;
+}
+.currency-input-wrap .currency-input {
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  flex: 1 1 auto;
+  font-variant-numeric: tabular-nums;
+}
+.currency-preview {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #475569;
+  font-variant-numeric: tabular-nums;
+}

@@ -332,15 +332,21 @@
 
               <div class="bte-field" id="bte-gross-field">
                 <label for="bte-gross" class="bte-label">Preceding Year Gross Annual Sales / Receipts (₱)</label>
-                <input
-                  type="number"
-                  id="bte-gross"
-                  class="bte-input"
-                  min="0"
-                  step="1000"
-                  value="500000"
-                  placeholder="e.g., 500000"
-                />
+                <div class="currency-input-wrap">
+                  <span class="currency-prefix" aria-hidden="true">₱</span>
+                  <input
+                    type="number"
+                    inputmode="decimal"
+                    id="bte-gross"
+                    class="bte-input currency-input"
+                    min="0"
+                    step="1000"
+                    value="500000"
+                    placeholder="e.g., 500,000"
+                    aria-describedby="bte-gross-preview"
+                  />
+                </div>
+                <span id="bte-gross-preview" class="currency-preview" aria-live="polite">Formatted: ₱500,000.00</span>
                 <div class="bte-presets" aria-label="Quick gross sales presets">
                   <button type="button" class="bte-preset-btn" data-bte-preset="250000">₱250,000</button>
                   <button type="button" class="bte-preset-btn" data-bte-preset="500000">₱500,000</button>

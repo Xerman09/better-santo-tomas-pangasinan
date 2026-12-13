@@ -1572,26 +1572,36 @@
 }
 
 .td-pill {
-  border: 1px solid #e2e8f0;
-  background: #f8fafc;
-  color: #475569;
-  font-size: 0.75rem;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.78rem;
   font-weight: 600;
-  padding: 4px 11px;
+  padding: 6px 13px;
   border-radius: 999px;
   cursor: pointer;
-  transition: all 0.15s ease;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
 }
 
 .td-pill:hover {
-  border-color: #cbd5e1;
+  border-color: #157347;
   color: #0f172a;
+  box-shadow: 0 2px 6px rgba(21, 115, 71, 0.12);
+  transform: translateY(-1px);
 }
 
-.td-pill.is-active {
-  background: #146c43;
-  border-color: #146c43;
+.td-pill:focus-visible {
+  outline: 2px solid #157347;
+  outline-offset: 2px;
+}
+
+.td-pill.is-active,
+.td-pill.active {
+  background: #157347;
+  border-color: #157347;
   color: #ffffff;
+  box-shadow: 0 2px 6px rgba(21, 115, 71, 0.24);
 }
 
 .td-trend-footer {
@@ -1806,10 +1816,10 @@
 .entity-chip {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #0f172a;
+  color: #334155;
   background: #f1f5f9;
-  border: 1px solid #e2e8f0;
-  padding: 2px 9px;
+  border: none;
+  padding: 3px 9px;
   border-radius: 6px;
 }
 

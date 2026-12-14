@@ -467,8 +467,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540001 · PSA 2024 Pop: 903 · Area ~0.727 km²",
-      "lat": 15.874,
-      "lon": 120.5952
+      "lat": 15.8743,
+      "lon": 120.578
     },
     {
       "id": "gis-24",
@@ -485,8 +485,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540005 · PSA 2020 Pop: 1,570 · Santo Tomas 2426",
-      "lat": 15.8745,
-      "lon": 120.585
+      "lat": 15.8791,
+      "lon": 120.5873
     },
     {
       "id": "gis-26",
@@ -494,8 +494,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540006 · PSA 2024 Pop: 4,365 (Largest Barangay, 1,207 HH)",
-      "lat": 15.86175,
-      "lon": 120.56352
+      "lat": 15.86159,
+      "lon": 120.56412
     },
     {
       "id": "gis-27",
@@ -512,8 +512,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540008 · PSA 2024 Pop: 893 · Agricultural Barangay",
-      "lat": 15.8844,
-      "lon": 120.5876
+      "lat": 15.8759,
+      "lon": 120.5805
     },
     {
       "id": "gis-29",
@@ -521,8 +521,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540009 · PSA 2020 Pop: 1,584 · Santo Tomas 2426",
-      "lat": 15.8698,
-      "lon": 120.5885
+      "lat": 15.8721,
+      "lon": 120.5724
     },
     {
       "id": "gis-30",
@@ -530,8 +530,8 @@
       "category": "barangay",
       "categoryLabel": "Barangay",
       "subtitle": "Rural Barangay · PSGC 0105540010 · PSA 2024 Pop: 1,250 · Agricultural Barangay",
-      "lat": 15.8768,
-      "lon": 120.5988
+      "lat": 15.8682,
+      "lon": 120.5697
     }
   ]
 }

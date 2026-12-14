@@ -46,7 +46,8 @@
                       15.8616,
                       120.5641
                 ],
-                "source": "dpwh.gov.ph (Contract 24AI0066)"
+                "source": "dpwh.gov.ph (Contract 24AI0066)",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/24AI0066"
           },
           {
                 "id": "dpwh-23ai0199",
@@ -58,7 +59,8 @@
                       15.8736,
                       120.5751
                 ],
-                "source": "dpwh.gov.ph (Contract 23AI0199)"
+                "source": "dpwh.gov.ph (Contract 23AI0199)",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/23AI0199"
           },
           {
                 "id": "dpwh-bridge-connector",
@@ -70,7 +72,8 @@
                       15.8814,
                       120.592
                 ],
-                "source": "pia.gov.ph / dpwh.gov.ph"
+                "source": "pia.gov.ph / dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20Bridge"
           },
           {
                 "id": "road-poblacion-east",
@@ -82,7 +85,8 @@
                       15.8785,
                       120.5831
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20Poblacion%20East%20Road"
           },
           {
                 "id": "bldg-san-agustin",
@@ -94,7 +98,8 @@
                       15.8791,
                       120.5873
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20San%20Agustin%20Multi-Purpose"
           },
           {
                 "id": "flood-san-jose",
@@ -106,7 +111,8 @@
                       15.8703,
                       120.569
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20San%20Jose%20Drainage"
           },
           {
                 "id": "road-san-marcos",
@@ -118,7 +124,8 @@
                       15.8759,
                       120.5805
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20San%20Marcos%20Road"
           },
           {
                 "id": "flood-la-luna",
@@ -130,7 +137,8 @@
                       15.8743,
                       120.578
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20La%20Luna"
           },
           {
                 "id": "bldg-santo-domingo",
@@ -142,7 +150,8 @@
                       15.8721,
                       120.5724
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20Santo%20Domingo"
           },
           {
                 "id": "flood-santo-nino",
@@ -154,7 +163,8 @@
                       15.8682,
                       120.5697
                 ],
-                "source": "dpwh.gov.ph"
+                "source": "dpwh.gov.ph",
+                "url": "https://www.dpwh.gov.ph/dpwh/search/node/Santo%20Tomas%20Pangasinan%20Santo%20Nino"
           }
     ];
 
@@ -263,7 +273,7 @@
               </div>
               <strong style="display:block;margin-bottom:4px;color:#0f172a;">${a.name}</strong>
               <div style="font-size:12px;color:#475569;margin-bottom:6px;">${a.category} · ${a.location}</div>
-              <a href="https://www.dpwh.gov.ph/" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;font-weight:700;color:#157347;text-decoration:none;">Verify on dpwh.gov.ph &rarr;</a>
+              <a href="${a.url}" target="_blank" rel="noopener noreferrer" style="font-size:11.5px;font-weight:700;color:#157347;text-decoration:none;">Open Project on DPWH &rarr;</a>
             </div>`
           );
 

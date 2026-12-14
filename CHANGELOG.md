@@ -1,5 +1,8 @@
 # Changelog — BetterSantoTomas.org
 
+## [1.0.6] - 2026-12-14
+- Wired direct per-project DPWH record URLs (`dpwh.gov.ph/dpwh/search/node/...`, including direct Contract IDs `24AI0066` and `23AI0199`) into all 10 projects across `data/dpwh-projects.json`, `assets/js/transparency-dashboard.js` map popups, and `budget/index.html` project cards.
+
 ## [1.0.5] - 2026-12-14
 - Added status-coded teardrop Leaflet map pins, status badges (`Completed`, `Ongoing`, `Not Yet Started`, `Verify on DPWH`), and a bottom-right floating Status Legend to the DPWH Infrastructure explorer (`assets/js/transparency-dashboard.js`, `data/dpwh-projects.json`, `budget/index.html`, `assets/css/ui-enhancements.css`), incorporating verified DPWH Contracts `24AI0066` and `23AI0199`.
 

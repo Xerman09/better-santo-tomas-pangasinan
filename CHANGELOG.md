@@ -1,5 +1,8 @@
 # Changelog — BetterSantoTomas.org
 
+## [1.0.4] - 2026-12-14
+- Expanded the DPWH Pangasinan 3rd DEO infrastructure explorer in `assets/js/transparency-dashboard.js`, `data/dpwh-projects.json`, `index.html`, and `budget/index.html` from 4 corridors to 10 barangay-wide corridors (4 Roadways, 3 Buildings, 3 Flood Control) covering all 10 official barangays of Santo Tomas with scrollable list UI in `assets/css/ui-enhancements.css`.
+
 ## [1.0.3] - 2026-12-14
 - Point-in-polygon verified all 30 GIS pins in `data/santotomas-gis.json`, all barangay destinations in `data/santotomas-barangays-map.json`, and all 4 DPWH corridors in `assets/js/transparency-dashboard.js` so zero markers fall outside the official Santo Tomas municipal boundary.
 

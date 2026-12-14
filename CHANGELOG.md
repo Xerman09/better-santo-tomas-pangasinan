@@ -1,5 +1,8 @@
 # Changelog — BetterSantoTomas.org
 
+## [1.0.3] - 2026-12-14
+- Point-in-polygon verified all 30 GIS pins in `data/santotomas-gis.json`, all barangay destinations in `data/santotomas-barangays-map.json`, and all 4 DPWH corridors in `assets/js/transparency-dashboard.js` so zero markers fall outside the official Santo Tomas municipal boundary.
+
 ## [1.0.2] - 2026-12-14
 - Replaced schematic barangay rectangles in `data/santotomas-barangays-map.json` with 10 barangay polygons clipped directly to the official 62-vertex OpenStreetMap municipal boundary silhouette of Santo Tomas, Pangasinan using verified OSM/PhilAtlas barangay coordinates, synced coordinates in `data/santotomas-gis.json`, and improved SVG label legibility in `assets/css/ui-enhancements.css`.
 

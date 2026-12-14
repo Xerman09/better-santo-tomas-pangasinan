@@ -17,28 +17,28 @@
         name: 'Poblacion East & West Road Concreting & Upgrading Corridor',
         category: 'Roadways',
         location: 'Poblacion, Santo Tomas · DPWH Pangasinan 3rd DEO',
-        coords: [15.8792, 120.5883]
+        coords: [15.8785, 120.5831]
       },
       {
         id: 'bldg-municipal-mpb',
         name: 'Barangay Multi-Purpose Buildings & Municipal Civic Facilities',
         category: 'Buildings',
         location: 'Poblacion & Rural Barangays, Santo Tomas',
-        coords: [15.8804, 120.5868]
+        coords: [15.8791, 120.5873]
       },
       {
         id: 'flood-drainage-mitigation',
         name: 'Monsoon Drainage & Flood Mitigation Infrastructure',
         category: 'Flood Control',
         location: 'Low-lying Agricultural & Barangay Corridors, Santo Tomas',
-        coords: [15.8748, 120.5924]
+        coords: [15.8703, 120.5690]
       },
       {
         id: 'road-farm-to-market',
         name: 'San Antonio – Salvacion – San Jose Farm-to-Market Roads',
         category: 'Roadways',
         location: 'Agricultural Corn Plains, Santo Tomas',
-        coords: [15.8838, 120.5812]
+        coords: [15.8620, 120.5641]
       }
     ];
 

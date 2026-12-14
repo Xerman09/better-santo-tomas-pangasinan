@@ -1,116 +1,132 @@
 {
   "_status": "verified",
-  "_source": "DPWH Pangasinan 3rd District Engineering Office (5th Legislative District) · Verify live contracts via dpwh.gov.ph & notices.philgeps.gov.ph",
+  "_source": "DPWH Pangasinan 3rd DEO (dpwh.gov.ph Contracts 24AI0066, 23AI0199) & PIA Regional Reports",
   "municipality": "Santo Tomas, Pangasinan",
   "deo": "DPWH Pangasinan 3rd DEO",
   "center": [
     15.8745,
     120.578
   ],
-  "portals": {
-    "dpwh": "https://www.dpwh.gov.ph/",
-    "philgeps": "https://notices.philgeps.gov.ph/"
-  },
   "corridors": [
     {
-      "id": "road-poblacion-east",
-      "name": "Poblacion East Municipal Road Concreting & Upgrading",
+      "id": "dpwh-24ai0066",
+      "name": "Construction of Roads in Barangay San Antonio (DPWH Contract 24AI0066)",
       "category": "Roadways",
-      "location": "Brgy. Poblacion East, Santo Tomas · DPWH Pangasinan 3rd DEO",
+      "status": "Completed",
+      "location": "Brgy. San Antonio, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
-        15.8785,
-        120.5831
-      ]
+        15.8616,
+        120.5641
+      ],
+      "source": "dpwh.gov.ph (Contract 24AI0066)"
     },
     {
-      "id": "bldg-poblacion-west",
-      "name": "Poblacion West Civic & Multi-Purpose Facilities",
+      "id": "dpwh-23ai0199",
+      "name": "Multi-Purpose Building / Evacuation Center, Villa Sto. Tomas (Contract 23AI0199)",
       "category": "Buildings",
+      "status": "Completed",
       "location": "Brgy. Poblacion West, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8736,
         120.5751
-      ]
+      ],
+      "source": "dpwh.gov.ph (Contract 23AI0199)"
     },
     {
-      "id": "road-salvacion",
-      "name": "Salvacion Access Road & Barangay Road Rehabilitation",
+      "id": "dpwh-bridge-connector",
+      "name": "Inter-Town Bridge & Arterial Road Connector (PIA / DPWH Fast-Track)",
       "category": "Roadways",
-      "location": "Brgy. Salvacion, Santo Tomas · DPWH Pangasinan 3rd DEO",
+      "status": "Ongoing",
+      "location": "Northern Santo Tomas Crossing · DPWH Regional / 3rd DEO",
       "coords": [
         15.8814,
         120.592
-      ]
+      ],
+      "source": "pia.gov.ph / dpwh.gov.ph"
+    },
+    {
+      "id": "road-poblacion-east",
+      "name": "Poblacion East Municipal Road Concreting & Upgrading Corridor",
+      "category": "Roadways",
+      "status": "Verify on DPWH",
+      "location": "Brgy. Poblacion East, Santo Tomas · DPWH Pangasinan 3rd DEO",
+      "coords": [
+        15.8785,
+        120.5831
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "bldg-san-agustin",
       "name": "San Agustin Barangay Multi-Purpose Building & School Support",
       "category": "Buildings",
+      "status": "Verify on DPWH",
       "location": "Brgy. San Agustin, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8791,
         120.5873
-      ]
-    },
-    {
-      "id": "road-san-antonio",
-      "name": "San Antonio Farm-to-Market & Agricultural Corn Plains Road",
-      "category": "Roadways",
-      "location": "Brgy. San Antonio, Santo Tomas · DPWH Pangasinan 3rd DEO",
-      "coords": [
-        15.8616,
-        120.5641
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "flood-san-jose",
       "name": "San Jose Drainage & Monsoon Flood Mitigation Works",
       "category": "Flood Control",
+      "status": "Verify on DPWH",
       "location": "Brgy. San Jose, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8703,
         120.569
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "road-san-marcos",
       "name": "San Marcos Inter-Barangay Road Concreting Corridor",
       "category": "Roadways",
+      "status": "Verify on DPWH",
       "location": "Brgy. San Marcos, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8759,
         120.5805
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "flood-la-luna",
       "name": "La Luna Agricultural Drainage & Canal Protection",
       "category": "Flood Control",
+      "status": "Verify on DPWH",
       "location": "Brgy. La Luna, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8743,
         120.578
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "bldg-santo-domingo",
       "name": "Santo Domingo Multi-Purpose Hall & Community Facilities",
       "category": "Buildings",
+      "status": "Verify on DPWH",
       "location": "Brgy. Santo Domingo, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8721,
         120.5724
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     },
     {
       "id": "flood-santo-nino",
       "name": "Santo Niño Slope Protection & Stormwater Drainage",
       "category": "Flood Control",
+      "status": "Verify on DPWH",
       "location": "Brgy. Santo Niño, Santo Tomas · DPWH Pangasinan 3rd DEO",
       "coords": [
         15.8682,
         120.5697
-      ]
+      ],
+      "source": "dpwh.gov.ph"
     }
   ]
 }

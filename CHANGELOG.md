@@ -1,5 +1,8 @@
 # Changelog — BetterSantoTomas.org
 
+## [1.0.5] - 2026-12-14
+- Added status-coded teardrop Leaflet map pins, status badges (`Completed`, `Ongoing`, `Not Yet Started`, `Verify on DPWH`), and a bottom-right floating Status Legend to the DPWH Infrastructure explorer (`assets/js/transparency-dashboard.js`, `data/dpwh-projects.json`, `budget/index.html`, `assets/css/ui-enhancements.css`), incorporating verified DPWH Contracts `24AI0066` and `23AI0199`.
+
 ## [1.0.4] - 2026-12-14
 - Expanded the DPWH Pangasinan 3rd DEO infrastructure explorer in `assets/js/transparency-dashboard.js`, `data/dpwh-projects.json`, `index.html`, and `budget/index.html` from 4 corridors to 10 barangay-wide corridors (4 Roadways, 3 Buildings, 3 Flood Control) covering all 10 official barangays of Santo Tomas with scrollable list UI in `assets/css/ui-enhancements.css`.
 
